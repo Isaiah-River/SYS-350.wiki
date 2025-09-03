@@ -54,7 +54,12 @@ After this I navigated to `datastore2-super27 > Datastore browser`, and I create
 
 <img width="379" height="130" alt="{38914349-8C0B-49AF-8806-58547460CA54}" src="https://github.com/user-attachments/assets/12d8ab96-0189-4e09-b6b8-7cebb627cbc8" />
 
-I then uploaded a `pfsense` and a `xubuntu` ISO into this created directory. 
+I then uploaded a `pfsense` and a `xubuntu` ISO into this created directory. I then took a screenshot for my second deliverable. 
+
+<img width="532" height="132" alt="{30A2098B-940B-4B33-8DE8-122ACB15F6E6}" src="https://github.com/user-attachments/assets/d7d99872-81cc-4df8-9823-6d52a36293ca" />
+
+<img width="1007" height="238" alt="{090A07D7-1F99-458C-94EE-6D604AB20AD3}" src="https://github.com/user-attachments/assets/667023e2-d85f-4490-8858-0b2194943c70" />
+
 
 ## Deliverables
 
