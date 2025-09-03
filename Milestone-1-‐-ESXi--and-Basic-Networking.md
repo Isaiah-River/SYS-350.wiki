@@ -36,10 +36,13 @@ Finally, I set my DNS prefix to `cyber.local`.
 
 <img width="555" height="206" alt="{BF64496C-09DF-4D72-A6D9-C075343A8EE3}" src="https://github.com/user-attachments/assets/9730372d-2c03-4126-bfd9-09c56cd664c5" />
 
-I then saved and exited out of the configuration menu.
+Finally I made sure to enable my correct network adapter. I then saved and exited out of the configuration menu.
 
 <img width="334" height="149" alt="{665932DF-366A-46AC-B1CF-EEA27FC1A915}" src="https://github.com/user-attachments/assets/bf3b5676-144a-43fc-bd81-0c6d9e4af532" />
 
+I was then able to reach my host at `192.168.3.227`, I took a screenshot for my first deliverable.
+
+<img width="1226" height="786" alt="{EA2A180E-52C1-4233-A386-067D7A6EA038}" src="https://github.com/user-attachments/assets/06fed095-719e-460b-9f06-edf5ceb94246" />
 
 
 ## Deliverables
