@@ -17,6 +17,9 @@ Upon completion of the course, students will be able to:
 * Provide users with single sign-on access to systems and applications located across organizations
 
 ## IP Address Assignments 
+| IPMI          | Host  (esxi, OpenStack, HyperV) | fw- eth0     | fw- eth1  | xubuntu-wan (MGMT) | vcenter-350x | dc1       | fw-bluex(eth0) 480-WAN | fw-bluex(eth1) BLUEX-LAN |
+|---------------|---------------------------------|--------------|-----------|--------------------|--------------|-----------|------------------------|--------------------------|
+| 192.168.3.177 | 192.168.3.227                   | 192.168.3.37 | 10.0.17.2 | 10.0.17.100        | 10.0.17.3    | 10.0.17.4 | 10.0.17.200            | 10.0.5.2                 |
 
 ## Course Progression
 
