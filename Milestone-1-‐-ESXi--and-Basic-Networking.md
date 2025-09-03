@@ -74,6 +74,12 @@ I then took a screenshot of my port group with its connected vSwitch for my thir
 
 <img width="1031" height="273" alt="{F9612848-7026-4488-AAA8-A004036C7E4D}" src="https://github.com/user-attachments/assets/d4f27617-552b-41f7-9e26-3b26c7cd4b8b" />
 
+### Part 04 - Creating the pfSense VM
+
+I went on to create the first VM on my host. To do so I navigated to `Host > Create/Register VM`. Here I chose to create a new virtual machine, and then gave it a name of `pf-super27`, and an `ESXI 7.0 virtual machine` compatibility, a guest OS family of `Other` and a Guest OS version of `FreeBSD 11 (64-bit)`.
+
+<img width="664" height="260" alt="{8D663EB0-C0B4-4A10-AF11-87BD6303FAE3}" src="https://github.com/user-attachments/assets/39e6d060-02dc-40f1-a408-8b2aaf3162a7" />
+
 
 ## Deliverables
 
