@@ -60,6 +60,15 @@ I then uploaded a `pfsense` and a `xubuntu` ISO into this created directory. I t
 
 <img width="1007" height="238" alt="{090A07D7-1F99-458C-94EE-6D604AB20AD3}" src="https://github.com/user-attachments/assets/667023e2-d85f-4490-8858-0b2194943c70" />
 
+### Part 03 - Configuring vSwitches
+
+Next I went on to configure a new internal switch. To do so, I navigated to `Networking > Virtual switches > Add standard virtual switch`. Here I removed the `Uplink 1` entry, and set a name of `350-internal`
+
+<img width="791" height="346" alt="{19D375B9-E635-4FF4-B9FF-0EC6C64C2C1E}" src="https://github.com/user-attachments/assets/c5c3b7f0-394c-477b-9b73-ed171b954d68" />
+
+After this, I navigated to `Port groups > Add port group`, giving it a name of `350-internal` and ensuring it was on the `350-internal` vSwitch. 
+
+<img width="476" height="301" alt="{6F82CB0A-4ACE-40C9-803C-616B0B9C15DA}" src="https://github.com/user-attachments/assets/2437bc03-2c0c-464f-8388-787ef8ba5ae4" />
 
 ## Deliverables
 
