@@ -30,7 +30,12 @@ After reimaging my server, I pressed `f2` to customize my system, and I then nav
 
 After this I set the DNS configuration, giving it a primary DNS server of `192.168.4.4`, and hostname of `super27`
 
-<img width="623" height="268" alt="{48DDD712-C78E-4BD3-8D81-0F08B1C1D699}" src="https://github.com/user-attachments/assets/eb5bdb64-c97a-4b67-82db-819ae238d65f" />
+<img width="619" height="273" alt="{203066D7-79FE-46A8-9381-845A69841993}" src="https://github.com/user-attachments/assets/edcc46bb-c002-4021-a670-41437f4eca0f" />
+
+Finally, I set my DNS prefix to `cyber.local`.
+
+<img width="555" height="206" alt="{BF64496C-09DF-4D72-A6D9-C075343A8EE3}" src="https://github.com/user-attachments/assets/9730372d-2c03-4126-bfd9-09c56cd664c5" />
+
 
 
 
