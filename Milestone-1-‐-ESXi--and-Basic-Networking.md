@@ -98,6 +98,16 @@ After finishing my installation, I removed my ISO disk, and booted my VM. When i
 <img width="453" height="108" alt="{D781E9AE-C7AE-4EDB-9943-BEC29D53971F}" src="https://github.com/user-attachments/assets/22890859-22a0-4afd-88dc-3d79490cb290" />
  
 ### Part 05 - Creating the MGMT VM
+I went on to create my MGMT box. To do so I once again went to `Host > Create/Register VM`. Here I chose to create a new virtual machine, and then gave it a name of `mgmt-01`, and an `ESXI 7.0 virtual machine compatibility`, a guest OS family of `Linux` and a Guest OS version of `Ubuntu Linux (64-bit)`. Once again, I selected to put it on `datastore2-super27`, and I gave the VM the following specs:
+
+| Component          | Value                                                       | Notes                                                 |
+|--------------------|-------------------------------------------------------------|-------------------------------------------------------|
+| CPU                | 2                                                           |                                                       |
+| Memory             | 5120                                                        |                                                       |
+| Hard Disk          | 30                                                          | Ensure that thin provisioning is enabled.             |
+| CD/DVD             | [datastore2-super27] ISOs/xubuntu-22.04.1-desktop-amd64.iso | Ensure to select the xubuntu ISO we uploaded earlier. |
+| Network Adapter 1  | VM Network                                                  |                                                       |
+
 
 
 
