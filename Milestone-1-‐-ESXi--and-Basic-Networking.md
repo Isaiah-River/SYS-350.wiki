@@ -24,9 +24,9 @@ After the install, I removed my USB and gave it a reboot, and my server has been
 
 ### Part 02 - Configuring network
 
-After reimaging my server, I pressed `f2` to customize my system, and I then navigated to `Configure Management Network > IPv4 Configuration`. Here I set it to use a static IP of `192.168.3.277`, a subnet mask of `255.255.255.0` and a default gateway of `192.168.3.250`.
+After reimaging my server, I pressed `f2` to customize my system, and I then navigated to `Configure Management Network > IPv4 Configuration`. Here I set it to use a static IP of `192.168.3.227`, a subnet mask of `255.255.255.0` and a default gateway of `192.168.3.250`.
 
-<img width="619" height="298" alt="{7C0521DB-5EB7-48DD-9830-808CEF5CA1ED}" src="https://github.com/user-attachments/assets/7e1f65bb-6556-4bd0-b80e-718bb70f682b" />
+<img width="624" height="301" alt="{BFFA63DE-0841-40A8-91DA-2F06A16E2C93}" src="https://github.com/user-attachments/assets/9a4f42a7-9c61-4c67-8dda-5ad55d2421a7" />
 
 After this I set the DNS configuration, giving it a primary DNS server of `192.168.4.4`, and hostname of `super27`
 
