@@ -8,7 +8,14 @@
 
 ## Objectives
 ## Completing the lab
-### Part 01 - 
+### Part 01 - Creating a bootable drive
+
+I started by installing Rufus, and flashing a drive with the ESXI ISO which we were provided. After a brief minute, I had a bootable drive.
+
+<img width="469" height="582" alt="{6C4F6EBC-4CE8-45AE-9B2C-26309E519C54}" src="https://github.com/user-attachments/assets/09d44d90-2834-4009-a2d7-a8e04e5cbb93" />
+
+
+### Part 02 - 
 
 
 ## Deliverables
