@@ -70,6 +70,11 @@ After this, I navigated to `Port groups > Add port group`, giving it a name of `
 
 <img width="476" height="301" alt="{6F82CB0A-4ACE-40C9-803C-616B0B9C15DA}" src="https://github.com/user-attachments/assets/2437bc03-2c0c-464f-8388-787ef8ba5ae4" />
 
+I then took a screenshot of my port group with its connected vSwitch for my third deliverable.
+
+<img width="1031" height="273" alt="{F9612848-7026-4488-AAA8-A004036C7E4D}" src="https://github.com/user-attachments/assets/d4f27617-552b-41f7-9e26-3b26c7cd4b8b" />
+
+
 ## Deliverables
 
 My submission for this lab can be viewed [here]().
