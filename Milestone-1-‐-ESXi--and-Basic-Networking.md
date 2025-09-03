@@ -97,6 +97,8 @@ After finishing my installation, I removed my ISO disk, and booted my VM. When i
 
 <img width="453" height="108" alt="{D781E9AE-C7AE-4EDB-9943-BEC29D53971F}" src="https://github.com/user-attachments/assets/22890859-22a0-4afd-88dc-3d79490cb290" />
  
+### Part 05 - Creating the MGMT VM
+
 
 
 ## Deliverables
