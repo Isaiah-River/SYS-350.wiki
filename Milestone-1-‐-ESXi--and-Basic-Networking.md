@@ -44,6 +44,17 @@ I was then able to reach my host at `192.168.3.227`, I took a screenshot for my 
 
 <img width="1226" height="786" alt="{EA2A180E-52C1-4233-A386-067D7A6EA038}" src="https://github.com/user-attachments/assets/06fed095-719e-460b-9f06-edf5ceb94246" />
 
+### Part 03 -  Creating a datastore 
+
+When into my web terminal for my host, I navigated to `Storage > Datastores > New datastore`, I then ran through the wizard, naming it `datastore2-super27`.
+
+<img width="933" height="589" alt="{7016C40F-2552-41AF-93C5-51310ABF62FE}" src="https://github.com/user-attachments/assets/d386386f-b366-428d-bc6f-685527474c02" />
+
+After this I navigated to `datastore2-super27 > Datastore browser`, and I created a new directory for ISOs.
+
+<img width="379" height="130" alt="{38914349-8C0B-49AF-8806-58547460CA54}" src="https://github.com/user-attachments/assets/12d8ab96-0189-4e09-b6b8-7cebb627cbc8" />
+
+I then uploaded a `pfsense` and a `xubuntu` ISO into this created directory. 
 
 ## Deliverables
 
