@@ -80,6 +80,19 @@ I went on to create the first VM on my host. To do so I navigated to `Host > Cre
 
 <img width="664" height="260" alt="{8D663EB0-C0B4-4A10-AF11-87BD6303FAE3}" src="https://github.com/user-attachments/assets/39e6d060-02dc-40f1-a408-8b2aaf3162a7" />
 
+Ensuring I put the VM on `datastore2`, I continued, giving my VM the following specifications:
+
+| Component          | Value                                                        | Notes                                                 |
+|--------------------|--------------------------------------------------------------|-------------------------------------------------------|
+| CPU                | 1                                                            |                                                       |
+| Memory             | 2048                                                         |                                                       |
+| Hard Disk          | 8                                                            | Ensure that thin provisioning is enabled.             |
+| CD/DVD             | [datastore2-super27] ISOs/pfSense-CE-2.7.0-RELEASE-amd64.iso | Ensure to select the pfSense ISO we uploaded earlier. |
+| Network Adapter 1  | 350-internal                                                 |                                                       |
+| Network Adapter 2  | VM Network                                                   | Ensure to add a new network adapter.                  |
+
+I then created the VM & powered it on. 
+
 
 ## Deliverables
 
