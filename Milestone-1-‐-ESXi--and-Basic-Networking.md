@@ -91,7 +91,12 @@ Ensuring I put the VM on `datastore2`, I continued, giving my VM the following s
 | Network Adapter 1  | 350-internal                                                 |                                                       |
 | Network Adapter 2  | VM Network                                                   | Ensure to add a new network adapter.                  |
 
-I then created the VM & powered it on. 
+I then created the VM & powered it on, running through the pfSense installation process, keeping the default options throughout the wizard.
+
+After finishing my installation, I removed my ISO disk, and booted my VM. When in, I set my WAN interface to the `vmx0` and my LAN to `vmx1`.
+
+<img width="453" height="108" alt="{D781E9AE-C7AE-4EDB-9943-BEC29D53971F}" src="https://github.com/user-attachments/assets/22890859-22a0-4afd-88dc-3d79490cb290" />
+ 
 
 
 ## Deliverables
