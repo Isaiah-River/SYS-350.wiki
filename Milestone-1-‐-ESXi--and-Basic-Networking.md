@@ -96,8 +96,17 @@ I then created the VM & powered it on, running through the pfSense installation 
 After finishing my installation, I removed my ISO disk, and booted my VM. When in, I set my WAN interface to the `vmx0` and my LAN to `vmx1`.
 
 <img width="453" height="108" alt="{D781E9AE-C7AE-4EDB-9943-BEC29D53971F}" src="https://github.com/user-attachments/assets/22890859-22a0-4afd-88dc-3d79490cb290" />
- 
+
+After configuring, I went `Set interface(s) IP address`. Here I selected not to use DHCP, and set the IP to `192.168.3.37`, a subnet of `24`, and a gateway of `192.168.3.250`, ensuring to set it as the default gateway. I skipped past IPv6 addresses, and ensured not to enable a DHCP server on the WAN, and selected to "no" to reverting to HTTP as the webConfiguration protocol.
+
+<img width="657" height="405" alt="{FF17417E-7309-4326-A736-6458EFB5F3C1}" src="https://github.com/user-attachments/assets/3b08d4e1-4639-44f1-aa2b-4b8de51d713b" />
+
+After this I configured the LAN interface, selecting not to configure it through DHCP, giving it an IP of `10.0.17.2`, a subnet mask of `24` and a skipping past the upstream gateway, and skipping past the rest of the selections.
+
+<img width="560" height="80" alt="{B8E8E7D4-FADE-40FA-9327-9CB7A43AB390}" src="https://github.com/user-attachments/assets/64d340d2-0403-42d3-9f49-4d719678fb4f" />
+
 ### Part 05 - Creating the MGMT VM
+
 I went on to create my MGMT box. To do so I once again went to `Host > Create/Register VM`. Here I chose to create a new virtual machine, and then gave it a name of `mgmt-01`, and an `ESXI 7.0 virtual machine compatibility`, a guest OS family of `Linux` and a Guest OS version of `Ubuntu Linux (64-bit)`. Once again, I selected to put it on `datastore2-super27`, and I gave the VM the following specs:
 
 | Component          | Value                                                       | Notes                                                 |
