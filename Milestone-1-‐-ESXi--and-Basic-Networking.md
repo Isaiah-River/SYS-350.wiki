@@ -24,9 +24,9 @@ After the install, I removed my USB and gave it a reboot, and my server has been
 
 ### Part 02 - Configuring network
 
-After reimaging my server, I pressed `f2` to customize my system, and I then navigated to `Configure Management Network > IPv4 Configuration`. Here I set it to use a static IP of `192.168.3.177`, a subnet mask of `255.255.255.0` and a default gateway of `192.168.3.250`.
+After reimaging my server, I pressed `f2` to customize my system, and I then navigated to `Configure Management Network > IPv4 Configuration`. Here I set it to use a static IP of `192.168.3.277`, a subnet mask of `255.255.255.0` and a default gateway of `192.168.3.250`.
 
-<img width="624" height="300" alt="{DD622FA4-A60D-49B5-901D-A1D3A1F63A0A}" src="https://github.com/user-attachments/assets/b7cb14bf-0d5f-4c45-82f3-12df8fad1a35" />
+<img width="619" height="298" alt="{7C0521DB-5EB7-48DD-9830-808CEF5CA1ED}" src="https://github.com/user-attachments/assets/7e1f65bb-6556-4bd0-b80e-718bb70f682b" />
 
 After this I set the DNS configuration, giving it a primary DNS server of `192.168.4.4`, and hostname of `super27`
 
@@ -36,6 +36,9 @@ Finally, I set my DNS prefix to `cyber.local`.
 
 <img width="555" height="206" alt="{BF64496C-09DF-4D72-A6D9-C075343A8EE3}" src="https://github.com/user-attachments/assets/9730372d-2c03-4126-bfd9-09c56cd664c5" />
 
+I then saved and exited out of the configuration menu.
+
+<img width="334" height="149" alt="{665932DF-366A-46AC-B1CF-EEA27FC1A915}" src="https://github.com/user-attachments/assets/bf3b5676-144a-43fc-bd81-0c6d9e4af532" />
 
 
 
