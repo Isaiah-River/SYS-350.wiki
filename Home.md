@@ -1,4 +1,6 @@
 <p 
+IPMI username:
+ADMIN
 IPMI password: 
 YKHGYFQCHX 
 ></p>
