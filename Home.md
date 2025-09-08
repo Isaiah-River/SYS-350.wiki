@@ -38,13 +38,9 @@ Upon completion of the course, students will be able to:
 
 ## Course Progression
 
-### Module 1:
-
-## Course Progression
-
 ### Module 01:
-* [Course Intro]()
-* [Introduction to Hypervisors & vSphere]()
+* [Course Intro](https://github.com/user-attachments/files/22218032/_SYS350.-.Milestone.1.-.Hypervisor.Setup.-.FA25.pdf)
+* [Introduction to Hypervisors & vSphere](https://github.com/user-attachments/files/22218043/SYS-350-Module1-Introduction.Continued.pdf)
 #### [Milestone 01 ‐ ESXi and Basic Networking](https://github.com/Isaiah-River/SYS-350/wiki/Milestone-01-%E2%80%90-ESXi--and-Basic-Networking)
 > **Overview:**
 >
