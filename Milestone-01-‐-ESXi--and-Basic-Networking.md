@@ -181,7 +181,7 @@ I took a screenshot for my fourth deliverable:
 
 ## Deliverables
 
-My submission for this lab can be viewed [here]().
+My submission for this lab can be viewed [here](https://github.com/user-attachments/files/22218130/SYS-350.-.Milestone.1.-.ESXi.and.Basic.Networking.pdf).
 
 #### Deliverable 01: ESXi Host Access
 **Screenshot showing successful login to your ESXi host**
