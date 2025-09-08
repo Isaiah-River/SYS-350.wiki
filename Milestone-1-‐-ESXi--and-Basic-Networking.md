@@ -105,6 +105,8 @@ After this I configured the LAN interface, selecting not to configure it through
 
 <img width="560" height="80" alt="{B8E8E7D4-FADE-40FA-9327-9CB7A43AB390}" src="https://github.com/user-attachments/assets/64d340d2-0403-42d3-9f49-4d719678fb4f" />
 
+At this point, I took a pause from configuring my pfSense box, to configure my MGMT box so I'd be able to access the web portal.
+
 ### Part 05 - Creating the MGMT VM
 
 I went on to create my MGMT box. To do so I once again went to `Host > Create/Register VM`. Here I chose to create a new virtual machine, and then gave it a name of `mgmt-01`, and an `ESXI 7.0 virtual machine compatibility`, a guest OS family of `Linux` and a Guest OS version of `Ubuntu Linux (64-bit)`. Once again, I selected to put it on `datastore2-super27`, and I gave the VM the following specs:
@@ -118,6 +120,17 @@ I went on to create my MGMT box. To do so I once again went to `Host > Create/Re
 | Network Adapter 1  | VM Network                                                  |                                                       |
 
 After this I booted on my `mgmt-01` VM, and ran through the installation process. I chose the default options for most of the entries, and set my username and password. After the install finished, I removed my ISO and powered on my VM. Once connected to my VM, I went to my IPv4 settings and gave it an IP address of `10.0.17.100`, a subnet mask of `24`, and default gateway of `10.0.17.2`, and a DNS of `1.1.1.1`.
+
+With my MGMT box networked, I was able to finish my configuration on pfSense.
+
+### Part 06 - Finish configuring pfSense
+
+I started on configuring pfSense by disabling HTTPS only mode on Firefox by navigating to `Settings > Privacy & Security > Disable HTTPS only`.
+
+<img alt="image" src="https://github.com/user-attachments/assets/2969762d-dfdf-4af7-8408-1c661b6d586a" />
+
+I then navigated to `http://10.0.17.2.` to pull up the pfSense web portal.
+
 
 ## Deliverables
 
