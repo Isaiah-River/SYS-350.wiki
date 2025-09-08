@@ -40,5 +40,12 @@ Upon completion of the course, students will be able to:
 
 ### Module 1:
 
+## Course Progression
 
+### Week 1:
+* []()
+#### []()
+> **Overview:**
+>
+> In this [lab](https://github.com/user-attachments/files/18445539/Lab.1.1.-.Routing.and.DMZ.pdf), we began setting up an infrastructure for an enterprise that we will be building throughout the semester.
 
