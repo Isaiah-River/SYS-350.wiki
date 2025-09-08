@@ -45,8 +45,8 @@ Upon completion of the course, students will be able to:
 ### Module 01:
 * [Course Intro]()
 * [Introduction to Hypervisors & vSphere]()
-#### [Milestone 1 ‐ ESXi and Basic Networking](https://github.com/Isaiah-River/SYS-350/wiki/Milestone-1-%E2%80%90-ESXi--and-Basic-Networking)
+#### [Milestone 01 ‐ ESXi and Basic Networking](https://github.com/Isaiah-River/SYS-350/wiki/Milestone-01-%E2%80%90-ESXi--and-Basic-Networking)
 > **Overview:**
 >
-> In this [lab](https://github.com/user-attachments/files/22217834/_SYS350.-.Milestone.1.-.Hypervisor.Setup.-.FA25.pdf), I successfully deployed a complete virtual infrastructure on a physical SuperMicro server. The exercise involved installing ESXi 8.x on bare metal hardware, configuring network infrastructure, and establishing a virtualized environment with internal networking capabilities. I created a pfSense firewall VM to handle routing between internal and external networks, along with a management workstation running Xubuntu.
+> In this [lab](https://github.com/user-attachments/files/22217834/_SYS350.-.Milestone.01.-.Hypervisor.Setup.-.FA25.pdf), I successfully deployed a complete virtual infrastructure on a physical SuperMicro server. The exercise involved installing ESXi 8.x on bare metal hardware, configuring network infrastructure, and establishing a virtualized environment with internal networking capabilities. I created a pfSense firewall VM to handle routing between internal and external networks, along with a management workstation running Xubuntu.
 
