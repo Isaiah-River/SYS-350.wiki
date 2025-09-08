@@ -138,7 +138,22 @@ I then navigated to `http://10.0.17.2` to pull up the pfSense web portal. I logg
 
 **Primary DNS Server**: `1.1.1.1`
 
-I also ensured to uncheck Unblock RFC1918 Private Networks, and secured the admin password.
+I also ensured to uncheck Unblock RFC1918 Private Networks, and secured the admin password, and finished the wizard.
+
+<img src="https://github.com/user-attachments/assets/c448eb52-aaa3-409c-8bb9-44f3dfb2af78" />
+
+I then adjusted my MGMT box to user the internal network, and ran the following commands:
+
+```
+# Show IP configuration
+ip a
+# Ensure the VM has connectivity 
+ping google.com -c 1
+```
+
+I took a screenshot for my fourth deliverable:
+
+<img src="https://github.com/user-attachments/assets/bb967795-dd0a-4303-9b55-2afa2b567a66" />
 
 
 
