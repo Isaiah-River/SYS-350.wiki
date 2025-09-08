@@ -10,13 +10,14 @@
     * [Part 06 - Creating the MGMT VM](#part-06---creating-the-mgmt-vm)
     * [Part 07 - Finish configuring pfSense](#part-07---finish-configuring-pfsense)
 * [Deliverables](#deliverables)
-    * [Deliverable 1: ESXi Host Access](#deliverable-1-esxi-host-access)
-    * [Deliverable 2: Datastore Configuration](#deliverable-2-datastore-configuration)
-    * [Deliverable 3: Virtual Network Infrastructure](#deliverable-3-virtual-network-infrastructure)
-    * [Deliverable 4: Network Connectivity Verification](#deliverable-4-network-connectivity-verification)
+    * [Deliverable 01: ESXi Host Access](#deliverable-1-esxi-host-access)
+    * [Deliverable 02: Datastore Configuration](#deliverable-2-datastore-configuration)
+    * [Deliverable 03: Virtual Network Infrastructure](#deliverable-3-virtual-network-infrastructure)
+    * [Deliverable 04: Network Connectivity Verification](#deliverable-4-network-connectivity-verification)
 
 ## Overview
-In this milestone lab, I successfully deployed a complete virtual infrastructure on a physical SuperMicro server. The exercise involved installing ESXi 8.x on bare metal hardware, configuring network infrastructure, and establishing a virtualized environment with internal networking capabilities. I created a pfSense firewall VM to handle routing between internal and external networks, along with a management workstation running Xubuntu. This lab demonstrated the fundamentals of enterprise virtualization including hypervisor installation, datastore configuration, virtual switch creation, and multi-tier network architecture implementation.
+In this [lab](https://github.com/user-attachments/files/22217834/_SYS350.-.Milestone.1.-.Hypervisor.Setup.-.FA25.pdf), I successfully deployed a complete virtual infrastructure on a physical SuperMicro server. The exercise involved installing ESXi 8.x on bare metal hardware, configuring network infrastructure, and establishing a virtualized environment with internal networking capabilities. I created a pfSense firewall VM to handle routing between internal and external networks, along with a management workstation running Xubuntu. This lab demonstrated the fundamentals of enterprise virtualization including hypervisor installation, datastore configuration, virtual switch creation, and multi-tier network architecture implementation.
+
 
 ## Objectives
 * Install ESXi 8.x on SuperMicro physical server hardware via iKVM
@@ -182,17 +183,34 @@ I took a screenshot for my fourth deliverable:
 
 My submission for this lab can be viewed [here]().
 
-#### Deliverable 1: ESXi Host Access
-Screenshot showing successful login to your ESXi host via web interface at the configured static IP address (192.168.3.227).
+#### Deliverable 01: ESXi Host Access
+**Screenshot showing successful login to your ESXi host**
 
-#### Deliverable 2: Datastore Configuration  
-Screenshot showing configured datastores with datastore2-super27 containing an ISOs directory with both pfSense and Xubuntu ISO files uploaded and accessible.
+> The screenshot below shows a successful login to my ESXI host.
+> 
+> <img width="1226" height="786" alt="{EA2A180E-52C1-4233-A386-067D7A6EA038}" src="https://github.com/user-attachments/assets/06fed095-719e-460b-9f06-edf5ceb94246" />
 
-#### Deliverable 3: Virtual Network Infrastructure
-Screenshot displaying the configured virtual switch (350-internal) and its associated port group, demonstrating the internal network infrastructure setup for VM communication.
+#### Deliverable 02: Datastore Configuration
+**Screenshot showing your two datastores, where the second one has a directory of two iso files**
 
-#### Deliverable 4: Network Connectivity Verification
-Screenshot from the mgmt-01 workstation showing successful assignment of 10.0.17.100 IP address and successful ping connectivity to an external internet host, proving end-to-end network functionality through the pfSense firewall.
+> This screenshot shows my two datastores, one of which has the two ISO files I uploaded.
+> 
+> <img width="1007" height="238" alt="{090A07D7-1F99-458C-94EE-6D604AB20AD3}" src="https://github.com/user-attachments/assets/667023e2-d85f-4490-8858-0b2194943c70" />
+
+#### Deliverable 03: Virtual Network Infrastructure
+**Screenshot showing your virtual switch and associated port group**
+
+> This screenshot shows my 350-internal port group and vSwitch.
+> 
+> <img width="1031" height="273" alt="{F9612848-7026-4488-AAA8-A004036C7E4D}" src="https://github.com/user-attachments/assets/d4f27617-552b-41f7-9e26-3b26c7cd4b8b" />
+
+#### Deliverable 04: Network Connectivity Verification
+**Screenshot from your mgmt1 box showing your 10.0.17.0/24 address as well as your successful ping to an internet host**
+
+> Below is a screenshot showing my 10.0.17.100 IP address, as well as a successful ping to google.com from my mgmt01 VM.
+> 
+> <img src="https://github.com/user-attachments/assets/bb967795-dd0a-4303-9b55-2afa2b567a66" />
+
 
 <!--Back to Top button-->
 <p align="center";>
