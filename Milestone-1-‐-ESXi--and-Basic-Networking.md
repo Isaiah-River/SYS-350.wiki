@@ -10,10 +10,10 @@
     * [Part 06 - Creating the MGMT VM](#part-06---creating-the-mgmt-vm)
     * [Part 07 - Finish configuring pfSense](#part-07---finish-configuring-pfsense)
 * [Deliverables](#deliverables)
-    * [Deliverable 01: ESXi Host Access](#deliverable-1-esxi-host-access)
-    * [Deliverable 02: Datastore Configuration](#deliverable-2-datastore-configuration)
-    * [Deliverable 03: Virtual Network Infrastructure](#deliverable-3-virtual-network-infrastructure)
-    * [Deliverable 04: Network Connectivity Verification](#deliverable-4-network-connectivity-verification)
+    * [Deliverable 01: ESXi Host Access](#deliverable-01-esxi-host-access)
+    * [Deliverable 02: Datastore Configuration](#deliverable-02-datastore-configuration)
+    * [Deliverable 03: Virtual Network Infrastructure](#deliverable-03-virtual-network-infrastructure)
+    * [Deliverable 04: Network Connectivity Verification](#deliverable-04-network-connectivity-verification)
 
 ## Overview
 In this [lab](https://github.com/user-attachments/files/22217834/_SYS350.-.Milestone.1.-.Hypervisor.Setup.-.FA25.pdf), I successfully deployed a complete virtual infrastructure on a physical SuperMicro server. The exercise involved installing ESXi 8.x on bare metal hardware, configuring network infrastructure, and establishing a virtualized environment with internal networking capabilities. I created a pfSense firewall VM to handle routing between internal and external networks, along with a management workstation running Xubuntu. This lab demonstrated the fundamentals of enterprise virtualization including hypervisor installation, datastore configuration, virtual switch creation, and multi-tier network architecture implementation.
