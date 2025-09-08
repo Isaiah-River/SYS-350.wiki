@@ -16,7 +16,7 @@
     * [Deliverable 04: Network Connectivity Verification](#deliverable-04-network-connectivity-verification)
 
 ## Overview
-In this [lab](https://github.com/user-attachments/files/22217834/_SYS350.-.Milestone.1.-.Hypervisor.Setup.-.FA25.pdf), I successfully deployed a complete virtual infrastructure on a physical SuperMicro server. The exercise involved installing ESXi 8.x on bare metal hardware, configuring network infrastructure, and establishing a virtualized environment with internal networking capabilities. I created a pfSense firewall VM to handle routing between internal and external networks, along with a management workstation running Xubuntu. This lab demonstrated the fundamentals of enterprise virtualization including hypervisor installation, datastore configuration, virtual switch creation, and multi-tier network architecture implementation.
+In this [lab](https://github.com/user-attachments/files/22217834/_SYS350.-.Milestone.1.-.Hypervisor.Setup.-.FA25.pdf), I successfully deployed a complete virtual infrastructure on a physical SuperMicro server. The exercise involved installing ESXi 8.x on bare metal hardware, configuring network infrastructure, and establishing a virtualized environment with internal networking capabilities. I created a pfSense firewall VM to handle routing between internal and external networks, along with a management workstation running Xubuntu.
 
 
 ## Objectives
