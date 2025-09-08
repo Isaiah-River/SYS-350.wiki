@@ -12,6 +12,13 @@ YKHGYFQCHX
 ░░░░███████║░░░██║░░░███████║░░░░░██████╔╝███████║╚██████╔╝░░░░
 ░░░░╚══════╝░░░╚═╝░░░╚══════╝░░░░░╚═════╝░╚══════╝░╚═════╝░░░░░
 ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+# Navigation
+* [Course Description](#course-description)
+* [Course Outcomes](#course-outcomes)
+* [IP Address Assignments](#ip-address-assignments)
+* [Course Progression](#course-progression)
+    * [Module 01](#module-01)
+        * [Milestone 01 - ESXi and Basic Networking](#milestone-01--esxi-and-basic-networking)
 
 ## Course Description:
 
@@ -46,3 +53,7 @@ Upon completion of the course, students will be able to:
 >
 > In this [lab](https://github.com/user-attachments/files/22217834/_SYS350.-.Milestone.01.-.Hypervisor.Setup.-.FA25.pdf), I successfully deployed a complete virtual infrastructure on a physical SuperMicro server. The exercise involved installing ESXi 8.x on bare metal hardware, configuring network infrastructure, and establishing a virtualized environment with internal networking capabilities. I created a pfSense firewall VM to handle routing between internal and external networks, along with a management workstation running Xubuntu.
 
+<!--Back to Top button-->
+<p align="center";>
+<a href="#"><img alt="Static Badge" src="https://img.shields.io/badge/Back%20to%20Top%20-%20Back%20to%20Top?style=flat&color=%23555"></a>
+</p>
