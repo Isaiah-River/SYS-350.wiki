@@ -2,11 +2,27 @@
 * [Overview](#overview)
 * [Objectives](#objectives)
 * [Completing the lab](#completing-the-lab)
-* [Deliverables](#deliverables)
+    * [Part 01 - Creating a bootable drive & flashing ESXi](#part-01---creating-a-bootable-drive--flashing-esxi)
+    * [Part 02 - Configuring network](#part-02---configuring-network)
+    * [Part 03 - Creating a datastore](#part-03---creating-a-datastore)
+    * [Part 04 - Configuring vSwitches](#part-04---configuring-vswitches)
+    * [Part 05 - Creating the pfSense VM](#part-05---creating-the-pfsense-vm)
+    * [Part 06 - Creating the MGMT VM](#part-06---creating-the-mgmt-vm)
+    * [Part 07 - Finish configuring pfSense](#part-07---finish-configuring-pfsense)
 
 ## Overview
+In this milestone lab, I successfully deployed a complete virtual infrastructure on a physical SuperMicro server. The exercise involved installing ESXi 8.x on bare metal hardware, configuring network infrastructure, and establishing a virtualized environment with internal networking capabilities. I created a pfSense firewall VM to handle routing between internal and external networks, along with a management workstation running Xubuntu. This lab demonstrated the fundamentals of enterprise virtualization including hypervisor installation, datastore configuration, virtual switch creation, and multi-tier network architecture implementation.
 
 ## Objectives
+* Install ESXi 8.x on SuperMicro physical server hardware via iKVM
+* Configure static IP networking and DNS settings for ESXi management
+* Create and configure datastores for VM storage and ISO repositories
+* Establish internal virtual networking using vSwitches and port groups
+* Deploy pfSense firewall VM with dual network interfaces (WAN/LAN)
+* Create management workstation VM running Xubuntu Linux
+* Configure network routing between internal 10.0.17.0/24 network and external networks
+* Verify end-to-end connectivity from internal management VM to internet hosts
+
 ## Completing the lab
 ### Part 01 - Creating a bootable drive & flashing ESXI
 
@@ -160,9 +176,18 @@ I took a screenshot for my fourth deliverable:
 ## Deliverables
 
 My submission for this lab can be viewed [here]().
-In this [lab](https://github.com/user-attachments/files/18445539/Lab.1.1.-.Routing.and.DMZ.pdf),
 
-#### Deliverable 1:
+#### Deliverable 1: ESXi Host Access
+Screenshot showing successful login to your ESXi host via web interface at the configured static IP address (192.168.3.227).
+
+#### Deliverable 2: Datastore Configuration  
+Screenshot showing configured datastores with datastore2-super27 containing an ISOs directory with both pfSense and Xubuntu ISO files uploaded and accessible.
+
+#### Deliverable 3: Virtual Network Infrastructure
+Screenshot displaying the configured virtual switch (350-internal) and its associated port group, demonstrating the internal network infrastructure setup for VM communication.
+
+#### Deliverable 4: Network Connectivity Verification
+Screenshot from the mgmt-01 workstation showing successful assignment of 10.0.17.100 IP address and successful ping connectivity to an external internet host, proving end-to-end network functionality through the pfSense firewall.
 
 <!--Back to Top button-->
 <p align="center";>
