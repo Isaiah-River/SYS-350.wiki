@@ -129,7 +129,7 @@ I started on configuring pfSense by disabling HTTPS only mode on Firefox by navi
 
 <img alt="image" src="https://github.com/user-attachments/assets/2969762d-dfdf-4af7-8408-1c661b6d586a" />
 
-I then navigated to `http://10.0.17.2.` to pull up the pfSense web portal.
+I then navigated to `http://10.0.17.2` to pull up the pfSense web portal.
 
 
 ## Deliverables
