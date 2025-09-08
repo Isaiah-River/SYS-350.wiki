@@ -117,8 +117,7 @@ I went on to create my MGMT box. To do so I once again went to `Host > Create/Re
 | CD/DVD             | [datastore2-super27] ISOs/xubuntu-22.04.1-desktop-amd64.iso | Ensure to select the xubuntu ISO we uploaded earlier. |
 | Network Adapter 1  | VM Network                                                  |                                                       |
 
-After this I booted on my `mgmt-01` VM, and ran through the installation process. I chose the default options for most of the entries, and set my username and password. After the install finished, I removed my ISO and powered on my VM.
-
+After this I booted on my `mgmt-01` VM, and ran through the installation process. I chose the default options for most of the entries, and set my username and password. After the install finished, I removed my ISO and powered on my VM. Once connected to my VM, I went to my IPv4 settings and gave it an IP address of `10.0.17.100`, a subnet mask of `24`, and default gateway of `10.0.17.2`, and a DNS of `1.1.1.1`.
 
 ## Deliverables
 
