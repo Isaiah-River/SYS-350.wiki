@@ -129,7 +129,17 @@ I started on configuring pfSense by disabling HTTPS only mode on Firefox by navi
 
 <img alt="image" src="https://github.com/user-attachments/assets/2969762d-dfdf-4af7-8408-1c661b6d586a" />
 
-I then navigated to `http://10.0.17.2` to pull up the pfSense web portal.
+I then navigated to `http://10.0.17.2` to pull up the pfSense web portal. I logged in with the default pfSense credentials, and ran through the wizard giving the following information:
+
+
+**Hostname**: `pf27`
+
+**Domain**: `isaiah.local`
+
+**Primary DNS Server**: `1.1.1.1`
+
+I also ensured to uncheck Unblock RFC1918 Private Networks, and secured the admin password.
+
 
 
 ## Deliverables
