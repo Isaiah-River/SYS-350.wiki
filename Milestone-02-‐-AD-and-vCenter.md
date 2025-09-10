@@ -8,6 +8,9 @@
 ### Part 01 - Add Windows Server 19 and VCSA ISOs to DataStore 2
 To start this lab, I began by uploading the ISOs for Windows Server 2019 and vCenter to my datastore. To do so I navigated to `Storage > datastore2-super27 > Datastore Browser > ISOs > Upload`, I then uploaded my ISOs. 
 
+<img src="https://github.com/user-attachments/assets/22b0197e-83f4-45f7-895d-4fa6cd7278c1" />
+
+
 ### Part 02 - Setting up DC1-350
 
 ### Part 03 - Installing vCenter
