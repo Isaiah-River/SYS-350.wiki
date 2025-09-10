@@ -22,7 +22,7 @@ With my ISOs uploaded, I moved on to create my first domain controller. To do so
 | CPU               | 2                                                            |                                                       |
 | Memory            | 8192                                                         |                                                       |
 | Hard Disk         | 60                                                           | Ensure that thin provisioning is enabled.             |
-| CD/DVD            | [datastore2-super27] ISOs/WINDOWS_SERVER_EVAL_x64FRE_en-us_1 | Ensure to select the xubuntu ISO we uploaded earlier. |
+| CD/DVD            | [datastore2-super27] ISOs/WINDOWS_SERVER_EVAL_x64FRE_en-us_1 | Ensure to select the Windows Server 2019 ISO we uploaded earlier. |
 | Network Adapter 1 | VM Network                                                   |                                                       |
 
 ### Part 03 - Installing vCenter
