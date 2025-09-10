@@ -13,17 +13,17 @@ To start this lab, I began by uploading the ISOs for Windows Server 2019 and vCe
 
 ### Part 02 - Setting up DC1-350
 
-With my ISOs uploaded, I moved on to create my first domain controller. To do so, I went to `Virtual Machines > Create/Register VM`, I then went through the install wizard, 
+With my ISOs uploaded, I moved on to create my first domain controller. To do so, I went to `Virtual Machines > Create/Register VM`, I then went through the install wizard, giving it the following properties: 
 
-|     Component     |                            Value                            |                         Notes                         |
-|:-----------------:|:-----------------------------------------------------------:|:-----------------------------------------------------:|
-| Name              | dc01-isaiah                                                 |                                                       |
-| Guest OS Version  | Microsoft Windows Server 2019 (64-bit)                      |                                                       |
-| CPU               | 2                                                           |                                                       |
-| Memory            | 5120                                                        |                                                       |
-| Hard Disk         | 30                                                          | Ensure that thin provisioning is enabled.             |
-| CD/DVD            | [datastore2-super27] ISOs/xubuntu-22.04.1-desktop-amd64.iso | Ensure to select the xubuntu ISO we uploaded earlier. |
-| Network Adapter 1 | VM Network                                                  |                                                       |
+|     Component     |                             Value                            |                         Notes                         |
+|:-----------------:|:------------------------------------------------------------:|:-----------------------------------------------------:|
+| Name              | dc01-isaiah                                                  |                                                       |
+| Guest OS Version  | Microsoft Windows Server 2019 (64-bit)                       |                                                       |
+| CPU               | 2                                                            |                                                       |
+| Memory            | 8192                                                         |                                                       |
+| Hard Disk         | 60                                                           | Ensure that thin provisioning is enabled.             |
+| CD/DVD            | [datastore2-super27] ISOs/WINDOWS_SERVER_EVAL_x64FRE_en-us_1 | Ensure to select the xubuntu ISO we uploaded earlier. |
+| Network Adapter 1 | VM Network                                                   |                                                       |
 
 ### Part 03 - Installing vCenter
 
