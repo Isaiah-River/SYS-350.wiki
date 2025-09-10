@@ -82,7 +82,7 @@ I then uploaded a `pfsense` and a `xubuntu` ISO into this created directory. I t
 
 <img  alt="{090A07D7-1F99-458C-94EE-6D604AB20AD3}" src="https://github.com/user-attachments/assets/667023e2-d85f-4490-8858-0b2194943c70" />
 
-### Part 03 - Configuring vSwitches
+### Part 04 - Configuring vSwitches
 
 Next I went on to configure a new internal switch. To do so, I navigated to `Networking > Virtual switches > Add standard virtual switch`. Here I removed the `Uplink 1` entry, and set a name of `350-internal`
 
@@ -96,7 +96,7 @@ I then took a screenshot of my port group with its connected vSwitch for my thir
 
 <img alt="{F9612848-7026-4488-AAA8-A004036C7E4D}" src="https://github.com/user-attachments/assets/d4f27617-552b-41f7-9e26-3b26c7cd4b8b" />
 
-### Part 04 - Creating the pfSense VM
+### Part 05 - Creating the pfSense VM
 
 I went on to create the first VM on my host. To do so I navigated to `Host > Create/Register VM`. Here I chose to create a new virtual machine, and then gave it a name of `pf-super27`, and an `ESXI 7.0 virtual machine` compatibility, a guest OS family of `Other` and a Guest OS version of `FreeBSD 11 (64-bit)`.
 
@@ -129,7 +129,7 @@ After this I configured the LAN interface, selecting not to configure it through
 
 At this point, I took a pause from configuring my pfSense box, to configure my MGMT box so I'd be able to access the web portal.
 
-### Part 05 - Creating the MGMT VM
+### Part 06 - Creating the MGMT VM
 
 I went on to create my MGMT box. To do so I once again went to `Host > Create/Register VM`. Here I chose to create a new virtual machine, and then gave it a name of `mgmt-01`, and an `ESXI 7.0 virtual machine compatibility`, a guest OS family of `Linux` and a Guest OS version of `Ubuntu Linux (64-bit)`. Once again, I selected to put it on `datastore2-super27`, and I gave the VM the following specs:
 
@@ -145,7 +145,7 @@ After this I booted on my `mgmt-01` VM, and ran through the installation process
 
 With my MGMT box networked, I was able to finish my configuration on pfSense.
 
-### Part 06 - Finish configuring pfSense
+### Part 07 - Finish configuring pfSense
 
 I started on configuring pfSense by disabling HTTPS only mode on Firefox by navigating to `Settings > Privacy & Security > Disable HTTPS only`.
 
