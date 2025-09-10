@@ -25,7 +25,13 @@ With my ISOs uploaded, I moved on to create my first domain controller. To do so
 | CD/DVD            | [datastore2-super27] ISOs/WINDOWS_SERVER_EVAL_x64FRE_en-us_1 | Ensure to select the Windows Server 2019 ISO we uploaded earlier. |
 | Network Adapter 1 | VM Network                                                   |                                                       |
 
+After creating my VM, I powered it on, and went to boot off the the CD. Here I opted to install the GUI version.
+
+<img src="https://github.com/user-attachments/assets/a7833aa4-903e-4063-8e0b-746c60e6b1b8" />
+
+
 ### Part 03 - Installing vCenter
+
 
 ### Part 04 - SSO Integration
 
