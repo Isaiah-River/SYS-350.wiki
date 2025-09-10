@@ -56,7 +56,7 @@ Upon completion of the course, students will be able to:
 
 ### Module 02:
 #### [Milestone 02 ‐ AD and vCenter](https://github.com/Isaiah-River/SYS-350/wiki/Milestone-02-%E2%80%90-AD-and-vCenter)
-> Overview:
+> **Overview:**
 >
 > In this lab,
 
