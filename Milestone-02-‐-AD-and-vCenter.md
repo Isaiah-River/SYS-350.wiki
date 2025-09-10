@@ -13,6 +13,8 @@ To start this lab, I began by uploading the ISOs for Windows Server 2019 and vCe
 
 ### Part 02 - Setting up DC1-350
 
+With my ISOs uploaded, I moved on to create my first domain controller. To do so, I went to `Virtual Machines > Create/Register VM`, I then went through the install wizard, 
+
 ### Part 03 - Installing vCenter
 
 ### Part 04 - SSO Integration
