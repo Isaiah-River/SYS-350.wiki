@@ -29,6 +29,8 @@ After creating my VM, I powered it on, and went to boot off the the CD. Here I o
 
 <img src="https://github.com/user-attachments/assets/a7833aa4-903e-4063-8e0b-746c60e6b1b8" />
 
+Once reaching the password screen, I pressed `control+shift+f3` to skip past setting a password. Once on my desktop, I ignored the sys-prep window for the time being, and booted into Powershell, and ran the command `sconfig` to adjust some system settings. Here I selected `6` for `Download and Install Updates`
+
 
 ### Part 03 - Installing vCenter
 
