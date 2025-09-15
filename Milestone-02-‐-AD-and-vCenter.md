@@ -87,6 +87,7 @@ I then ran the sys-prep tool, and ensured my VM was powered off. I then went to 
 
 <img src="https://github.com/user-attachments/assets/905c64ed-9a1d-4982-89c0-d9fd484ed44a" />
 
+I then took a snapshot of `dc-01`, naming it `Base`, and then booted up my VM. Upon trying to log in, I was asked to set my default administrator password, which I did.
 ### Part 03 - Installing vCenter
 
 
