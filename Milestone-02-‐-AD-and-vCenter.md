@@ -58,7 +58,8 @@ Next I selected `9` for `Date and Time`, and then selected `Change time zone`, s
 With my time set correctly, I then installed VMware tools by navigating to `ESXI > Virtual Machines > DC-01 > Actions > Guest OS > Install VMware tools`.
 
 <img width="1219" height="415" alt="image" src="https://github.com/user-attachments/assets/f0b98d4b-5ec1-4458-a2c7-c2fe4be66e31" />
- 
+
+I then navigated to the newly mounted drive from `dc-01` and ran the `setup.exe` file, and ran through the installer.
 
 ### Part 03 - Installing vCenter
 
