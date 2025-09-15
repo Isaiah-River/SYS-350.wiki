@@ -110,6 +110,24 @@ After finishing my user creation, I went on and added the following DNS records 
 
 <img src="https://github.com/user-attachments/assets/29553202-8749-4c43-ab0e-291b6e62ef0d" />
 
+I then logged into my `isaiah-adm` account, booted up an elevated PowerShell window, and ran the following commands:
+
+```
+# Pull the current user
+whoami
+
+# Pull isaiah-adm's group memberships
+Get-ADUser isaiah-adm | Get-ADPrincipalGroupMembership | select-object name
+
+# Pull the A records within the isaiah.local zone
+Get-DnsServerResourceRecord -ZoneName isaiah.local -RRType A
+```
+
+I took a screenshot for my first deliverable:
+
+<img width="938" height="579" alt="image" src="https://github.com/user-attachments/assets/cc01ed5a-bc28-4669-8a48-ddc47bedba15" />
+
+
 ### Part 03 - Installing vCenter
 
 
