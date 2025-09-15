@@ -130,6 +130,14 @@ I took a screenshot for my first deliverable:
 
 ### Part 03 - Installing vCenter
 
+With my AD infrastructure in place I could move on to install vCenter. I began by first taking care of some prerequisites. I started by going to `mgmt-01` and adjusting its IPv4 settings to use `dc-01` as its name server and `isaiah.local` in the search domain:
+
+<img src="https://github.com/user-attachments/assets/0c385469-4102-470f-9200-3539601b3d25" />
+
+I then restarted my networking, and ensured I was getting DNS responses by running the command `nslookup dc-01`. 
+
+<img width="425" height="159" alt="image" src="https://github.com/user-attachments/assets/783add56-ff4a-4592-8526-d8dd50e9db5f" />
+
 
 ### Part 04 - SSO Integration
 
