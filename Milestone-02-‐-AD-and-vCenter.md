@@ -37,12 +37,23 @@ Once reaching the password screen, I pressed `control+shift+f3` to skip past set
 | Default gateway     | 10.0.17.2     |
 | Prefered DNS server | 10.0.17.2     |
 
-<img width="392" height="449" alt="{63566851-2C50-4D44-A843-ABA9AE236320}" src="https://github.com/user-attachments/assets/1a094fff-fe7f-4d62-b1ec-247d58aa9a39" />
+<img src="https://github.com/user-attachments/assets/1a094fff-fe7f-4d62-b1ec-247d58aa9a39" />
 
 After connecting to the internet, booted into Powershell, and ran the command `sconfig` to adjust some system settings. Here I selected `6` for `Download and Install Updates`, opting to install all updates.
 
-<img width="562" height="495" alt="{A07D1B34-307B-4736-B774-823ADAD02FA8}" src="https://github.com/user-attachments/assets/7e111663-e252-45a9-a2f6-78675dca7e61" />
+<img src="https://github.com/user-attachments/assets/7e111663-e252-45a9-a2f6-78675dca7e61" />
 
+I ran through the installation process, and ensured that I had finished installing all system updates before moving forward.
+
+<img src="https://github.com/user-attachments/assets/891bb07c-da9b-4acf-afbd-87a921f15371" />
+
+With my updates squared away, I selected `5` for `Windows Update Settings`. I then selected `M` for to set the VM to use manual updates instead.
+
+<img width="832" height="486" alt="image" src="https://github.com/user-attachments/assets/71b14e07-4eed-44fb-9ee4-ceb0b66ae882" />
+
+Next I selected `9` for `Date and Time`, and then selected `Change time zone`, setting it to Eastern Time.
+
+<img src="https://github.com/user-attachments/assets/5c4a6717-469d-4183-ae95-5fa026c969f8" />
 
 ### Part 03 - Installing vCenter
 
