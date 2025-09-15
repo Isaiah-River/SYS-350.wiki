@@ -57,9 +57,35 @@ Next I selected `9` for `Date and Time`, and then selected `Change time zone`, s
 
 With my time set correctly, I then installed VMware tools by navigating to `ESXI > Virtual Machines > DC-01 > Actions > Guest OS > Install VMware tools`.
 
-<img width="1219" height="415" alt="image" src="https://github.com/user-attachments/assets/f0b98d4b-5ec1-4458-a2c7-c2fe4be66e31" />
+<img src="https://github.com/user-attachments/assets/f0b98d4b-5ec1-4458-a2c7-c2fe4be66e31" />
 
 I then navigated to the newly mounted drive from `dc-01` and ran the `setup.exe` file, and ran through the installer.
+
+<img src="https://github.com/user-attachments/assets/89c5e46d-6c9c-47c3-808a-c24e7b2451df" />
+
+After completing a restart, I booted Powershell as an administrator, and ran the following commands:
+
+```
+Add-WindowsCapability -Online -Name OpenSSH.Server~~~~0.0.1.0
+Start-Service sshd
+# a good time to complete via remote ssh
+Set-Service -Name sshd -StartupType 'Automatic'
+Set-ItemProperty "HKLM:\Software\Microsoft\Powershell\1\ShellIds" -Name ConsolePrompting -Value $true
+New-ItemProperty -Path HKLM:\SOFTWARE\OpenSSH -Name DefaultShell -Value "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" -PropertyType String -Force
+Write-Host "Create a deployer user: Enter Password"
+$pw = Read-Host -AsSecureString
+New-LocalUser -Name deployer -Password $pw -AccountNeverExpires -PasswordNeverExpires:$true
+Add-LocalGroupMember -Group Administrators -Member deployer
+Write-Host "Pull down unattend.xml and then sysprep the box"
+wget https://raw.githubusercontent.com/gmcyber/480share/master/unattend.xml -Outfile C:\Unattend.xml
+C:\Windows\System32\Sysprep\sysprep.exe /oobe /generalize /unattend:C:\unattend.xml
+Write-Host "Set Power to High Performance"
+powercfg -setactive 8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c
+```
+
+I then ran the sys-prep tool, and ensured my VM was powered off. I then went to `dc-01 > Edit settings > Network Adapter 1` and set it to use the `350-internal` network, and I also adjusted `CD/DVD 1` to use `Host device`.
+
+<img src="https://github.com/user-attachments/assets/905c64ed-9a1d-4982-89c0-d9fd484ed44a" />
 
 ### Part 03 - Installing vCenter
 
