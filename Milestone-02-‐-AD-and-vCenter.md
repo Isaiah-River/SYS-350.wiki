@@ -53,7 +53,12 @@ With my updates squared away, I selected `5` for `Windows Update Settings`. I th
 
 Next I selected `9` for `Date and Time`, and then selected `Change time zone`, setting it to Eastern Time.
 
-<img src="https://github.com/user-attachments/assets/5c4a6717-469d-4183-ae95-5fa026c969f8" />
+<img src="https://github.com/user-attachments/assets/5e2242f9-388e-4368-b516-184f4f4b73ce" />
+
+With my time set correctly, I then installed VMware tools by navigating to `ESXI > Virtual Machines > DC-01 > Actions > Guest OS > Install VMware tools`.
+
+<img width="1219" height="415" alt="image" src="https://github.com/user-attachments/assets/f0b98d4b-5ec1-4458-a2c7-c2fe4be66e31" />
+ 
 
 ### Part 03 - Installing vCenter
 
