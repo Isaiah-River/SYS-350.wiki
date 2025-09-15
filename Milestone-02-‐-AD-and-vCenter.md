@@ -87,7 +87,11 @@ I then ran the sys-prep tool, and ensured my VM was powered off. I then went to 
 
 <img src="https://github.com/user-attachments/assets/905c64ed-9a1d-4982-89c0-d9fd484ed44a" />
 
-I then took a snapshot of `dc-01`, naming it `Base`, and then booted up my VM. Upon trying to log in, I was asked to set my default administrator password, which I did.
+I then took a snapshot of `dc-01`, naming it `Base`, and then booted up my VM. Upon trying to log in, I was asked to set my default administrator password, which I did. I then once again adjusted my network settings.
+
+<img width="479" height="562" alt="image" src="https://github.com/user-attachments/assets/65a9f0f0-12be-48b4-8e64-4f2be701a028" />
+
+Next I went to my system settings and gave my VM a name of `dc-01`, and restarted the computer.
 ### Part 03 - Installing vCenter
 
 
