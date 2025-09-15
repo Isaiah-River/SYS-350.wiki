@@ -91,7 +91,15 @@ I then took a snapshot of `dc-01`, naming it `Base`, and then booted up my VM. U
 
 <img width="479" height="562" alt="image" src="https://github.com/user-attachments/assets/65a9f0f0-12be-48b4-8e64-4f2be701a028" />
 
-Next I went to my system settings and gave my VM a name of `dc-01`, and restarted the computer.
+Next I went to my system settings and gave my VM a name of `dc-01`, and restarted the computer. After rebooting I went to `Server Manager > Manage > Add roles and features > Server roles`, and enabled DNS and AD DS services.
+
+<img src="https://github.com/user-attachments/assets/725a4630-eb21-45fb-9e4a-6d6ba0962707" />
+
+After installing these, I went to `Server Manager > Flags > Promote this server to a domain controller`. Here I selected to create a new forest which I named `isaiah.local`, and ran through the rest of the installer. After finishing the wizard and restarting my VM, I went to `Active Directory Users and Computers` and created a new user named `isaiah-adm`. I then added them to the `Enterprise Admins` and `Domain Admins` groups.
+
+<img src="https://github.com/user-attachments/assets/5dcaf0d6-6b50-43b7-93f2-8fa77afe5249" />
+
+
 ### Part 03 - Installing vCenter
 
 
