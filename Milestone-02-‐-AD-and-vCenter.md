@@ -99,6 +99,16 @@ After installing these, I went to `Server Manager > Flags > Promote this server 
 
 <img src="https://github.com/user-attachments/assets/5dcaf0d6-6b50-43b7-93f2-8fa77afe5249" />
 
+After finishing my user creation, I went on and added the following DNS records within DNS manager, ensuring to create reverse lookups for them as well:
+
+| VM Name | IP            |
+|---------|---------------|
+| fw-01   | 10.0.17.2     |
+| mgmt-01 | 10.0.17.100   |
+| Super27 | 192.168.3.227 |
+| vCenter | 10.0.17.3     |
+
+<img src="https://github.com/user-attachments/assets/29553202-8749-4c43-ab0e-291b6e62ef0d" />
 
 ### Part 03 - Installing vCenter
 
