@@ -146,7 +146,19 @@ I then navigated to `Manage > Services` and found the NTP service and started it
 
 <img src="https://github.com/user-attachments/assets/4b76e739-05ed-43cf-9d6e-2c34a884ab7c" />
 
-Next up, I went to mount the VSCA .iso file I uploaded earlier to `mgmt-01` by navigating to `Virtual Machines > mgmt-01 > Edit settings` and changing the mounted disk to use the ISO file from before. After this I went to `mgmt-01` and opened a terminal and ran `/media/isaiah/VMWare VCSA/vcsa-ui-installer/lin64/installer`. Here I found the installer was too big for my display, so I increased my display size. Going through the wizard, I set the ESXI host to `super27.isaiah.local`, providing the root user account and password.
+Next up, I went to mount the VSCA .iso file I uploaded earlier to `mgmt-01` by navigating to `Virtual Machines > mgmt-01 > Edit settings` and changing the mounted disk to use the ISO file from before. After this I went to `mgmt-01` and opened a terminal and ran `/media/isaiah/VMWare VCSA/vcsa-ui-installer/lin64/installer`. Here I found the installer was too big for my display, so I increased my display size. Going through the wizard, I set the ESXI host to `super27.isaiah.local`, providing the root user account and password. I continued, and set the VM name to `vcenter`. I continued, and set the deployment size to `Small`. I continued, and selected my database I created earlier, and ensured to enable thin provisioning. I continued and configured the network settings as follows:
+
+| Network                      | 350-internal         |
+|------------------------------|----------------------|
+| IP version                   | IPv4                 |
+| IP assignment                | static               |
+| FQDN                         | vcenter.isaiah.local |
+| IP address                   | 10.0.17.3            |
+| Subnet mask or prefix length | 24                   |
+| Default gateway              | 10.0.17.2            |
+| DNS server                   | 10.0.17.4            |
+
+I then hit "Finish", and waited for my installation to finish.
 
 ### Part 04 - SSO 
 
