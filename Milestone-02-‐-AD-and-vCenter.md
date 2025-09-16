@@ -146,6 +146,7 @@ I then navigated to `Manage > Services` and found the NTP service and started it
 
 <img src="https://github.com/user-attachments/assets/4b76e739-05ed-43cf-9d6e-2c34a884ab7c" />
 
-Next up, I went to mount the VSCA .iso file I uploaded earlier to `mgmt-01` by navigating to `Virtual Machines > mgmt-01 > Edit settings` and changing the mounted disk. After this I 
-### Part 04 - SSO Integration
+Next up, I went to mount the VSCA .iso file I uploaded earlier to `mgmt-01` by navigating to `Virtual Machines > mgmt-01 > Edit settings` and changing the mounted disk to use the ISO file from before. After this I went to `mgmt-01` and opened a terminal and ran `/media/isaiah/VMWare VCSA/vcsa-ui-installer/lin64/installer`. Here I found the installer was too big for my display, so I increased my display size. Going through the wizard, I set the ESXI host to `super27.isaiah.local`, providing the root user account and password.
+
+### Part 04 - SSO 
 
