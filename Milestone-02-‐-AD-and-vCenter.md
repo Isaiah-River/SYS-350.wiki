@@ -138,6 +138,11 @@ I then restarted my networking, and ensured I was getting DNS responses by runni
 
 <img width="425" height="159" alt="image" src="https://github.com/user-attachments/assets/783add56-ff4a-4592-8526-d8dd50e9db5f" />
 
+After this I went to adjust my ESXI's date and time. To do so I went to `ESXI web portal > Manage > System > Date & Time`. Here I adjusted the NTP settings to use `pool.ntp.org` as its NTP server. 
+
+<img width="900" height="386" alt="image" src="https://github.com/user-attachments/assets/20b8b144-11be-4e7c-b449-7f17e81a32b2" />
+
+I then navigated to 
 
 ### Part 04 - SSO Integration
 
