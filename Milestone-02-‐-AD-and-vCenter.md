@@ -160,5 +160,8 @@ Next up, I went to mount the VSCA .iso file I uploaded earlier to `mgmt-01` by n
 
 I then hit "Finish", and waited for my installation to finish.
 
+<img width="1122" height="374" alt="image" src="https://github.com/user-attachments/assets/8105e6cb-7e81-4351-8a47-7e162449f9ff" />
+
+
 ### Part 04 - SSO 
 
