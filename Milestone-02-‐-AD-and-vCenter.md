@@ -136,13 +136,16 @@ With my AD infrastructure in place I could move on to install vCenter. I began b
 
 I then restarted my networking, and ensured I was getting DNS responses by running the command `nslookup dc-01`. 
 
-<img width="425" height="159" alt="image" src="https://github.com/user-attachments/assets/783add56-ff4a-4592-8526-d8dd50e9db5f" />
+<img src="https://github.com/user-attachments/assets/783add56-ff4a-4592-8526-d8dd50e9db5f" />
 
 After this I went to adjust my ESXI's date and time. To do so I went to `ESXI web portal > Manage > System > Date & Time`. Here I adjusted the NTP settings to use `pool.ntp.org` as its NTP server. 
 
-<img width="900" height="386" alt="image" src="https://github.com/user-attachments/assets/20b8b144-11be-4e7c-b449-7f17e81a32b2" />
+<img  src="https://github.com/user-attachments/assets/20b8b144-11be-4e7c-b449-7f17e81a32b2" />
 
-I then navigated to 
+I then navigated to `Manage > Services` and found the NTP service and started it.
 
+<img src="https://github.com/user-attachments/assets/4b76e739-05ed-43cf-9d6e-2c34a884ab7c" />
+
+Next up, I went to mount the VSCA .iso file I uploaded earlier to `mgmt-01` by navigating to `Virtual Machines > mgmt-01 > Edit settings` and changing the mounted disk. After this I 
 ### Part 04 - SSO Integration
 
