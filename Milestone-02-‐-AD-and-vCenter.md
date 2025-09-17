@@ -162,6 +162,25 @@ I then hit "Finish", and waited for my installation to finish.
 
 <img width="1122" height="374" alt="image" src="https://github.com/user-attachments/assets/8105e6cb-7e81-4351-8a47-7e162449f9ff" />
 
+After this I was prompted with the final set up which I completed, and I attempted to sign into my vSphere environment at `vsphere.isaiah.local`. Upon doing so, I found I was unable to log into the administrator account. In order to diagnose this, I went to `vsphere.isaiah.local:5480`, and I signed into `root`, here I went to `Access` and enabled `SSH login`. After doing so I SSHed into my vSphere VM. I then ran the following commands to pull the administrator user information and reset the password.
+
+```
+# Enter a shell
+shell
+
+# List users
+/usr/lib/vmware-vmafd/bin/dir-cli tenant list
+
+# Reset the administrator password
+/usr/lib/vmware-vmafd/bin/dir-cli password reset --account administrator@vsphere.isaiah.local
+```
+
+<img width="827" height="264" alt="image" src="https://github.com/user-attachments/assets/a9e2835c-0489-40aa-9218-65b6ef43a608" />
+
+I was then able to log into my vCenter frontend with my newly set credentials. 
+
+<img width="1349" height="295" alt="image" src="https://github.com/user-attachments/assets/67450f38-e1b9-43a1-a63d-c146943b56f2" />
+
 
 ### Part 04 - SSO 
 
