@@ -52,8 +52,22 @@ I also created my `isaiah-adm` account.
 <img width="1000" height="340" alt="{D57A0E2F-F4DB-45B5-AC5D-59C2BCD01462}" src="https://github.com/user-attachments/assets/c4a52f30-57b8-4894-b625-d5ccb6054290" />
 
 I then selected `Begin installation`, and waited for the process to finish. 
-### Part 03 - Create new Ubuntu server: `Backup01-isaiah`
+### Part 03 - Create new Ubuntu server: `backup01-isaiah`
+
+In this next part, I went to create my `backup01-isaiah` virtual machine. I went to `Virtual Machines > Create/Register VM`. Here I set the following information:
+| Name of setting   | Value                 | Notes                                       |
+|-------------------|-----------------------|---------------------------------------------|
+| Name              | backup01-isaiah       |                                             |
+| Guest OS family   | Linux                 |                                             |
+| Guest OS version  | Ubuntu Linux (64-bit) |                                             |
+| Datastore         | datastore2-super27    |                                             |
+| CPU               | 1                     |                                             |
+| Memory            | 2048                  |                                             |
+| Hard Disk         | 40                    | Ensure to thin provision                    |
+| Network Adapter 1 | MGMT                  |                                             |
+| CD/DVD Drive 1    | Datastore ISO file    | Downloaded and uploaded an Ubuntu server VM |
 
 ### Part 04 - Configure Firewall settings
+
 
 ### Part 05 - Capturing deliverables
