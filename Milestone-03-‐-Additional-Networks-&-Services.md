@@ -21,7 +21,7 @@ Next I rebooted my`pf-super27` VM, and upon rebooting I selected `1` to assign m
 | vmx2       | opt1 (MGMT) |
 | vmx3       | opt2 (DMZ)  |
 
-Next I selected `2` to `Assign interface(s) IP address`, Here I gave `MGMT` an address of `10.0.17.10`, and I gave `DMZ` an address of `10.0.17.20`.
+Next I selected `2` to `Assign interface(s) IP address`, Here I gave `MGMT` an address of `10.0.20.2`, and I gave `DMZ` an address of `10.0.30.2`.
 
 ### Part 02 - Create a new VM: `web01-isaiah`
 
