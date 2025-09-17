@@ -175,12 +175,28 @@ shell
 /usr/lib/vmware-vmafd/bin/dir-cli password reset --account administrator@vsphere.isaiah.local
 ```
 
-<img width="827" height="264" alt="image" src="https://github.com/user-attachments/assets/a9e2835c-0489-40aa-9218-65b6ef43a608" />
+<img src="https://github.com/user-attachments/assets/a9e2835c-0489-40aa-9218-65b6ef43a608" />
 
 I was then able to log into my vCenter frontend with my newly set credentials. 
 
-<img width="1349" height="295" alt="image" src="https://github.com/user-attachments/assets/67450f38-e1b9-43a1-a63d-c146943b56f2" />
+<img src="https://github.com/user-attachments/assets/67450f38-e1b9-43a1-a63d-c146943b56f2" />
 
+I then right clicked within the datacenter area, and created a new datacenter which I named `SYS350`.
 
-### Part 04 - SSO 
+<img src="https://github.com/user-attachments/assets/f260444b-aa4d-458a-9947-10616009b9c8" />
 
+I then right-clicked my `SYS-350` datacenter, and added a new host. Here I added `Super27.isaiah.local` and then provided a log in.
+
+<img src="https://github.com/user-attachments/assets/442414c9-839a-4041-bc18-06fbf71de3cc" />
+
+After adding my host, I went to my vCenter summary, and took a screenshot for my second deliverable.
+
+<img src="https://github.com/user-attachments/assets/826d5a73-b30f-4605-a4c0-45adb9b77222" />
+
+### Part 04 - SSO Integration
+
+Next up I went to connect vSphere to my active directory, I started by confirming that my time was synced to `ntp.pool.org`.
+
+<img width="1261" height="489" alt="image" src="https://github.com/user-attachments/assets/84f0ff74-6a29-4264-b466-bbe66a79762e" />
+
+Next I went to `Menu > Administration` and went underneath `Single Sign On > Configuration > Active Directory Domain `. 
