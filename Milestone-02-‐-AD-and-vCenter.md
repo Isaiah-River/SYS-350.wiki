@@ -197,6 +197,18 @@ After adding my host, I went to my vCenter summary, and took a screenshot for my
 
 Next up I went to connect vSphere to my active directory, I started by confirming that my time was synced to `ntp.pool.org`.
 
-<img width="1261" height="489" alt="image" src="https://github.com/user-attachments/assets/84f0ff74-6a29-4264-b466-bbe66a79762e" />
+<img src="https://github.com/user-attachments/assets/84f0ff74-6a29-4264-b466-bbe66a79762e" />
 
-Next I went to `Menu > Administration` and went underneath `Single Sign On > Configuration > Active Directory Domain `. 
+Next I went to `Menu > Administration` and went underneath `Single Sign On > Configuration > Identity Sources`. Here I added a new `Active directory over LDAP` which I populated with the following information:
+
+<img src="https://github.com/user-attachments/assets/1c8f254f-b86e-414d-97c7-f976d21ac673" />
+
+After this I went to `vsphere.isaiah.local:5840` and gave my system a reboot. After coming back up, I navigated once again back to `Menu > Administration`, and then to `Users & Groups > Groups`, and I chose to edit the `Administrator` group. Here I selected `isaiah.local` from the dropdown, and added my `isaiah-adm` account. 
+
+<img src="https://github.com/user-attachments/assets/4843dadb-5c81-4e0f-aaaa-b6c2fb2ee486" />
+
+I then logged out of my current session, and chose to log into my `isaiah-adm@isaiah.local` account. I then took a screenshot for my third deliverable:
+
+<img src="https://github.com/user-attachments/assets/f88817e2-b8cc-48d9-8874-343a763f4666" />
+
+
