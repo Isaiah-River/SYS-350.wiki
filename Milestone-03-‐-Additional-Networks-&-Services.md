@@ -25,6 +25,22 @@ Next I selected `2` to `Assign interface(s) IP address`, Here I gave `MGMT` an a
 
 ### Part 02 - Create a new VM: `web01-isaiah`
 
+With my general network set up, I went to create my web server. I went to `Virtual Machines > Create/Register VM`. Here I set the following information:
+
+| Name of setting   | Value              | Notes                              |
+|-------------------|--------------------|------------------------------------|
+| Name              | web01-isaiah       |                                    |
+| Guest OS family   | Linux              |                                    |
+| Guest OS version  | Rocky Linux        |                                    |
+| Datastore         | datastore2-super27 |                                    |
+| CPU               | 1                  |                                    |
+| Memory            | 2048               |                                    |
+| Hard Disk         | 20                 | Ensure to thin provision           |
+| Network Adapter 1 | DMZ                |                                    |
+| CD/DVD Drive 1    | Datastore ISO file | Downloaded and uploaded a Rocky VM |
+
+
+
 ### Part 03 - Create new Ubuntu server: `Backup01-isaiah`
 
 ### Part 04 - Configure Firewall settings
