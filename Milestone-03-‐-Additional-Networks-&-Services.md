@@ -87,6 +87,20 @@ I then ensured to save and apply my changes. After this I went to adjust my fire
 | Log | Yes |
 | Description | Block DMZ from accessing LAN |
 
+**Rule: Block DMZ from accessing MGMT Network**
+
+| Field | Value |
+|-------|-------|
+| Action | Block |
+| Interface | DMZ |
+| Address Family | IPv4 |
+| Protocol | Any |
+| Source | DMZ net (10.0.30.0/24) |
+| Destination | MGMT net (10.0.20.0/24) |
+| Log | Yes |
+| Description | Block DMZ from accessing MGMT network |
+
+
 **Rule 4: Allow Inbound Web Traffic to DMZ (WAN Interface)**
 
 | Field | Value |
