@@ -71,6 +71,12 @@ Upon completion of the course, students will be able to:
 >
 > In this lab, I implemented network segmentation by creating and configuring multiple virtual networks within a vSphere environment. The lab focused on establishing proper network isolation between different functional zones while maintaining appropriate access controls through pfSense firewall rules. I created three distinct network segments: LAN for general user access, DMZ for publicly accessible services, and MGMT for administrative functions. Each network was configured with specific firewall rules to enforce security policies and control inter-network communication.
 
+### Module 04:
+#### Milestone 04 - 
+> **Overview:**
+>
+>
+
 <!--Back to Top button-->
 <p align="center";>
 <a href="#"><img alt="Static Badge" src="https://img.shields.io/badge/Back%20to%20Top%20-%20Back%20to%20Top?style=flat&color=%23555"></a>
