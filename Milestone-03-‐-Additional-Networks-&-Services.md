@@ -1,7 +1,24 @@
 # Navigation
+- [Overview](#overview)
+- [Objectives](#objectives)
+- [Completing the lab](#completing-the-lab)
+  - [Part 01 - Add 2 new virtual networks on your host - DMZ and MGMT](#part-01---add-2-new-virtual-networks-on-your-host---dmz-and-mgmt)
+  - [Part 02 - Create a new VM: web01-isaiah](#part-02---create-a-new-vm-web01-isaiah)
+  - [Part 03 - Create new Ubuntu server: backup01-isaiah](#part-03---create-new-ubuntu-server-backup01-isaiah)
+  - [Part 04 - Additional configuration and capturing deliverables](#part-04---additional-configuration-and-capturing-deliverables)
+
 ## Overview
-In this lab,
+In this lab, I implemented network segmentation by creating and configuring multiple virtual networks within a vSphere environment. The lab focused on establishing proper network isolation between different functional zones while maintaining appropriate access controls through pfSense firewall rules. I created three distinct network segments: LAN for general user access, DMZ for publicly accessible services, and MGMT for administrative functions. Each network was configured with specific firewall rules to enforce security policies and control inter-network communication.
+
 ## Objectives
+- Create and configure DMZ and MGMT virtual networks in vCenter
+- Configure pfSense firewall with multiple network interfaces and appropriate routing
+- Implement comprehensive firewall rules for network segmentation and security
+- Deploy a Rocky Linux web server (web01-isaiah) in the DMZ network
+- Deploy an Ubuntu backup server (backup01-isaiah) in the MGMT network  
+- Configure network connectivity and test inter-network access controls
+- Validate security policies through connectivity testing and firewall rule verification
+- Document network topology and demonstrate proper network segmentation functionality
 ## Completing the lab
 ### Part 01 - Add 2 new virtual networks on your host - DMZ and MGMT
 I started this lab by creating two new virtual networks within vCenter. I did this by going to `Networking > Port groups > Add port group`. Here I added two new port groups, `MGMT` and `DMZ`, both of which are under the `350-internal` vSwitch.
@@ -309,6 +326,10 @@ With `backup01-isaiah` configured, I set my `mgmt01-isaiah` VM to use the new MG
 
 <img src="https://github.com/user-attachments/assets/b975df47-80ce-447c-8447-2c7c1dabedf8" />
 
-
-
-### Part 05 - Capturing deliverables
+After this I recorded a video showcasing the following for my deliverable:
+1. Networks
+* Web01 has an IP on DMZ and can ping the Internet
+* Backup01 and MGMT01 have IPs on MGMT and can ping the Internet
+2. Firewall settings
+* Use pings to show DMZ can't connect to LAN/MGMT servers
+* Use curl or browser to show MGMT can get to web01 webpage
