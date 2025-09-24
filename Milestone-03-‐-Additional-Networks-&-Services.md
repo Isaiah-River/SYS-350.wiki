@@ -251,7 +251,14 @@ In this next part, I went to create my `backup01-isaiah` virtual machine. I went
 | Network Adapter 1 | MGMT                  |                                             |
 | CD/DVD Drive 1    | Datastore ISO file    | Downloaded and uploaded an Ubuntu server VM |
 
-### Part 04 - Configure Firewall settings
+After creating my VM, I started it and ran through the Ubuntu Server setup. 
+
+### Part 04 - Additional configuration and capturing deliverables
+
+With `backup01-isaiah` configured, I set my `mgmt01-isaiah` VM to use the new MGMT network:
+
+<img src="https://github.com/user-attachments/assets/b975df47-80ce-447c-8447-2c7c1dabedf8" />
+
 
 
 ### Part 05 - Capturing deliverables
