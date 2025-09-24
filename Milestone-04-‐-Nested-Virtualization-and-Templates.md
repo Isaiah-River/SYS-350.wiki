@@ -18,5 +18,17 @@ Next, I opened up a PowerShell terminal and I ran the command `Get-DNSServerReso
 <img width="723" height="258" alt="{B38C5C21-6A99-4B1B-BF2B-73F017A586F0}" src="https://github.com/user-attachments/assets/bfd69b61-1555-468d-850e-bb3b57f84c88" />
 
 ### Part 02 - ESXi Auto-Start
+
+Next I went to enable auto-start on `pf-super27`, `dc-01`, `mgmt-01`, and `vCenter`. To do so I went to `Virtual machines > Select a host > Actions > Autostart > Enable`. Next I went to adjust my auto-start order by navigating to `Host > Manage > Autostart`, and then setting it so that the boot order would be as follows:
+
+| Name       | Boot order |
+|------------|------------|
+| pf-super27 | 1          |
+| mgmt01     | 2          |
+| dc-01      | 3          |
+| vcenter    | 4          |
+
+<img src="https://github.com/user-attachments/assets/904fee30-b215-40fe-9728-4343e129dde6" />
+
 ### Part 03 - Three ESXi Virtual Appliances
 ### Part 04 - Adding Nested 1, 2, 3 to the sys350 datacenter
