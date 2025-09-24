@@ -9,7 +9,10 @@
 - [Deliverables](#deliverables)
 
 ## Overview
-In this lab, I worked to expand my infrastructure by deploying and integrating Active Directory Domain Services with VMware vCenter Server. The lab focused on creating a Windows Server 2019 domain controller deployment, followed by vCenter Server Appliance installation and configuration. The final integration step involved configuring Single Sign-On (SSO) between vCenter and Active Directory.
+In this [lab](https://github.com/user-attachments/files/22515140/Milestone.2.-.AD.vCenter.and.SSO.Integration.FA25.pdf), I worked to expand my infrastructure by deploying and integrating Active Directory Domain Services with VMware vCenter Server. The lab focused on creating a Windows Server 2019 domain controller deployment, followed by vCenter Server Appliance installation and configuration. The final integration step involved configuring Single Sign-On (SSO) between vCenter and Active Directory.
+
+
+
 
 ## Objectives
 - Deploy and configure a Windows Server 2019 domain controller (dc01-isaiah)
