@@ -38,6 +38,24 @@ Next, I started by uploading the `nested_ESXi8…_ova-dl` to my datastore files.
 
 Here I provided the following information:
 
+| Key                         | Value                                   |
+|-----------------------------|-----------------------------------------|
+| Name                        | nested1                                 |
+| Template Name               | Nested_ESXI8.0_IA_Appliance_Template_v2 |
+| Folder                      | SYS350                                  |
+| Resource                    | super27.isaiah.local                    |
+| Disk Format                 | Thin provision                          |
+| VM Network                  | 350-internal                            |
+| Hostname                    | nested1                                 |
+| IP Address                  | 10.0.17.20                              |
+| Netmask                     | 255.255.255.0                           |
+| Gateway                     | 10.0.17.2                               |
+| DNS                         | 10.0.17.4                               |
+| DNS Domain                  | isaiah.local                            |
+| SSH                         | True                                    |
+| VMFS                        | True                                    |
+| Follow Hardware MAC Address | True                                    |
+
 <img src="https://github.com/user-attachments/assets/0ac9192f-710a-4b51-8df1-cbe270048768" />
 
 
