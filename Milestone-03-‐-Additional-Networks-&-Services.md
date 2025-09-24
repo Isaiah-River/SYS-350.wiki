@@ -265,7 +265,43 @@ In this next part, I went to create my `backup01-isaiah` virtual machine. I went
 | Network Adapter 1 | MGMT                  |                                             |
 | CD/DVD Drive 1    | Datastore ISO file    | Downloaded and uploaded an Ubuntu server VM |
 
-After creating my VM, I started it and ran through the Ubuntu Server setup. 
+After creating my VM, I started it and ran through the Ubuntu Server setup. After finishing my install, I removed my bootable disk, and waited until I got into the VM. Here I ran the command `sudo nano /etc/netplan/00-installer-config.yaml`, and I populated it with the following content:
+
+```
+network:
+  version: 2
+  renderer: networkd
+  ethernets:
+    ens34:
+      addresses:
+        - 10.0.20.20/24
+      routes:
+        - to: default
+          via: 10.0.20.2
+      nameservers:
+        addresses:
+          - 10.0.20.2
+          - 8.8.8.8
+```
+
+I then ran the following commands to turn my interface on, and change the permissions of my netplan and apply it :
+
+```
+# Turn the ens34 interface on
+sudo ip link set ens34 up
+
+# Change permissions on the netplan config
+sudo chmod 600 /etc/netplan/00-installer-config.yaml
+
+# Apply the netplan
+sudo netplan apply
+
+# Ensure the interface has an IP
+ip a
+
+# Check that there is connectivity
+ping google.com
+```
 
 ### Part 04 - Additional configuration and capturing deliverables
 
