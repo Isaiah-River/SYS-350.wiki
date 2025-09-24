@@ -1,9 +1,25 @@
 # Navigation
-* [Overview](#overview)
-* [Objectives](#objectives)
-* [Completing the lab](#completing-the-lab)
+- [Overview](#overview)
+- [Objectives](#objectives)
+- [Completing the lab](#completing-the-lab)
+  - [Part 01 - Add Windows Server 19 and VCSA ISOs to DataStore 2](#part-01---add-windows-server-19-and-vcsa-isos-to-datastore-2)
+  - [Part 02 - Setting up DC1-350](#part-02---setting-up-dc1-350)
+  - [Part 03 - Installing vCenter](#part-03---installing-vcenter)
+  - [Part 04 - SSO Integration](#part-04---sso-integration)
+- [Deliverables](#deliverables)
+
 ## Overview
+In this lab, I worked to expand my infrastructure by deploying and integrating Active Directory Domain Services with VMware vCenter Server. The lab focused on creating a Windows Server 2019 domain controller deployment, followed by vCenter Server Appliance installation and configuration. The final integration step involved configuring Single Sign-On (SSO) between vCenter and Active Directory.
+
 ## Objectives
+- Deploy and configure a Windows Server 2019 domain controller (dc01-isaiah)
+- Create and configure the isaiah.local Active Directory domain
+- Install and configure DNS services with appropriate forward and reverse lookup zones
+- Create administrative users and configure proper group memberships
+- Deploy VMware vCenter Server Appliance with proper network configuration
+- Configure vCenter with ESXi host integration and datacenter creation
+- Implement Active Directory integration with vCenter Single Sign-On
+
 ## Completing the lab
 ### Part 01 - Add Windows Server 19 and VCSA ISOs to DataStore 2
 To start this lab, I began by uploading the ISOs for Windows Server 2019 and vCenter to my datastore. To do so I navigated to `Storage > datastore2-super27 > Datastore Browser > ISOs > Upload`, I then uploaded my ISOs. 
