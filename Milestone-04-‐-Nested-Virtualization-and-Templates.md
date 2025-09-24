@@ -13,7 +13,9 @@ To start this lab, I went to `DC-01`, and I navigated to `DNS Manager`. Here I n
 
 <img src="https://github.com/user-attachments/assets/1871eaf8-5937-4dde-bac2-3636e7c40a10" />
 
-Next, I opened up a PowerShell terminal and I ran the command `Get-DNSServerResourceRecord -ZoneName isaiah.local -RRType A`
+Next, I opened up a PowerShell terminal and I ran the command `Get-DNSServerResourceRecord -ZoneName isaiah.local -RRType A`, and took a screenshot for my first deliverable:
+
+<img width="723" height="258" alt="{B38C5C21-6A99-4B1B-BF2B-73F017A586F0}" src="https://github.com/user-attachments/assets/bfd69b61-1555-468d-850e-bb3b57f84c88" />
 
 ### Part 02 - ESXi Auto-Start
 ### Part 03 - Three ESXi Virtual Appliances
