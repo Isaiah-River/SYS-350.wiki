@@ -31,4 +31,7 @@ Next I went to enable auto-start on `pf-super27`, `dc-01`, `mgmt-01`, and `vCent
 <img src="https://github.com/user-attachments/assets/904fee30-b215-40fe-9728-4343e129dde6" />
 
 ### Part 03 - Three ESXi Virtual Appliances
+
+Next, I started by uploading the `nested_ESXi8…_ova-dl` to my datastore files
+
 ### Part 04 - Adding Nested 1, 2, 3 to the sys350 datacenter
