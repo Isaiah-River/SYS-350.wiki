@@ -29,9 +29,23 @@ Next I selected `2` to `Assign interface(s) IP address`, Here I gave `MGMT` an a
 
 Next I navigated to `Services > DNS Resolver > General Settings`. Here I went under `Outgoing Network Interfaces`, and selected `WAN` to allow all outgoing DNS queries to be forwarded outside of the local network.
 
-<img width="1301" height="803" alt="image" src="https://github.com/user-attachments/assets/084cb764-5f55-475b-ae35-3f65d0edbcf5" />
+<img src="https://github.com/user-attachments/assets/084cb764-5f55-475b-ae35-3f65d0edbcf5" />
 
 I then ensured to save and apply my changes. After this I went to adjust my firewall rules by navigating to `Firewall > Rules`, Here I created the following rules for each of my devices:
+
+#### LAN Interface Rules
+**Rule 1: Allow LAN Web Access to DMZ Server**
+
+| Field | Value |
+|-------|-------|
+| Action | Pass |
+| Interface | LAN |
+| Address Family | IPv4 |
+| Protocol | TCP |
+| Source | LAN net (10.0.17.0/24) |
+| Destination | Single host (10.0.30.100) |
+| Destination Port Range | HTTP (80), HTTPS (443) |
+| Description | Allow LAN access to DMZ web server |
 
 #### DMZ Interface Rules
 
@@ -199,15 +213,27 @@ sudo yum install httpd
 # Install wGet
 sudo yum install wget
 
-# Start Apache
-sudo systemctl start httpd
-
 # Navigate to the Apache folder
 cd /var/www/html
 
 # Pull webpage
 wget https://raw.githubusercontent.com/Isaiah-River/SYS-350/refs/heads/main/vSphere/web01/apache/index.html
+
+# Start Apache
+sudo systemctl start httpd
+
+# Open ports 80 & 443 
+sudo firewall-cmd --add-port=80/tcp --permanent
+sudo firewall-cmd --add-port=443/tcp --permanent
+
+# Reload the firewall
+sudo firewall-cmd --reload
 ```
+
+Next I navigated to my webpage from my MGMT VM, ensuring I had connectivity:
+
+<img src="https://github.com/user-attachments/assets/3a0e42b8-78cb-4e88-b5f2-2dfe561df39f" />
+
 
 ### Part 03 - Create new Ubuntu server: `backup01-isaiah`
 
