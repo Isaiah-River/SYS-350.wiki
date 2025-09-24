@@ -23,7 +23,7 @@ YKHGYFQCHX
     * [Module 02](#module-02)
         * [Milestone 02 ‐ AD and vCenter](#milestone-02--ad-and-vcenter)
     * [Module 03](#module-03)
-        * [https://github.com/Isaiah-River/SYS-350/wiki/Milestone-03-%E2%80%90-Additional-Networks-&-Services]()
+        * [Milestone 03 ‐ Additional Networks & Services](#milestone-03--additional-networks--services)
 
 ## Course Description:
 
