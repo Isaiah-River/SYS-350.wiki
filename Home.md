@@ -58,7 +58,14 @@ Upon completion of the course, students will be able to:
 #### [Milestone 02 ‐ AD and vCenter](https://github.com/Isaiah-River/SYS-350/wiki/Milestone-02-%E2%80%90-AD-and-vCenter)
 > **Overview:**
 >
-> In this lab,
+> In this lab, I worked to expand my infrastructure by deploying and integrating Active Directory Domain Services with VMware vCenter Server. The lab focused on creating a Windows Server 2019 domain controller deployment, followed by vCenter Server Appliance installation and configuration. The final integration step involved configuring Single Sign-On (SSO) between vCenter and Active Directory.
+
+
+### Module 03:
+#### [Milestone 03 ‐ Additional Networks & Services](https://github.com/Isaiah-River/SYS-350/wiki/Milestone-03-%E2%80%90-Additional-Networks-&-Services)
+> **Overview:**
+>
+> In this lab, I implemented network segmentation by creating and configuring multiple virtual networks within a vSphere environment. The lab focused on establishing proper network isolation between different functional zones while maintaining appropriate access controls through pfSense firewall rules. I created three distinct network segments: LAN for general user access, DMZ for publicly accessible services, and MGMT for administrative functions. Each network was configured with specific firewall rules to enforce security policies and control inter-network communication.
 
 <!--Back to Top button-->
 <p align="center";>
