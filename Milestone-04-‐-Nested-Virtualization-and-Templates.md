@@ -32,6 +32,13 @@ Next I went to enable auto-start on `pf-super27`, `dc-01`, `mgmt-01`, and `vCent
 
 ### Part 03 - Three ESXi Virtual Appliances
 
-Next, I started by uploading the `nested_ESXi8…_ova-dl` to my datastore files. I then went to my `mgmt-01` VM and navigated to my ESXI host, here I downloaded the `nested_ESXi8…_ova-dl` file I just uploaded (essentially just transferring it over to the VM)
+Next, I started by uploading the `nested_ESXi8…_ova-dl` to my datastore files. I then went to my `dc-01` VM and navigated to my ESXI host, here I downloaded the `nested_ESXi8…_ova-dl` file I just uploaded (essentially just transferring it over to the VM). Next I navigated to `vcenter.isaiah.local`, and then navigated to `VMs > vcenter.isaiah.local > right-click SYS350 > Deploy OVF template`.
+
+<img src="https://github.com/user-attachments/assets/74dd06cd-574f-4462-9468-bb1bed488c0e" />
+
+Here I provided the following information:
+
+<img src="https://github.com/user-attachments/assets/0ac9192f-710a-4b51-8df1-cbe270048768" />
+
 
 ### Part 04 - Adding Nested 1, 2, 3 to the sys350 datacenter
