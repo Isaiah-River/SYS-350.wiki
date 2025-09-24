@@ -62,4 +62,6 @@ I then repeated this for `nested2` and `nested3`, replacing the IP address and h
 
 <img src="https://github.com/user-attachments/assets/2bf6a955-63e6-40ea-9687-d07c45c14bfa" />
 
-### Part 04 - Adding Nested 1, 2, 3 to the sys350 datacenter
+### Part 04 - Adding `nested1-3` to the sys350 datacenter
+
+Next I went to add my `nested1-3` VMs to the datacenter. To do so, I started the VMs, ensuring to wait for them to fully come on. After this I navigated to `Datacenter > SYS-350 > Add-Host`, and I provided the proper information for each host.
