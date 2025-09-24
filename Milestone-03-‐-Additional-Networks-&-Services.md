@@ -196,6 +196,9 @@ After ensuring I had network connectivity I ran the following commands to downlo
 # Install Apache
 sudo yum install httpd
 
+# Install wGet
+sudo yum install wget
+
 # Start Apache
 sudo systemctl start httpd
 
@@ -203,7 +206,7 @@ sudo systemctl start httpd
 cd /var/www/html
 
 # Pull webpage
-
+wget https://raw.githubusercontent.com/Isaiah-River/SYS-350/refs/heads/main/vSphere/web01/apache/index.html
 ```
 
 ### Part 03 - Create new Ubuntu server: `backup01-isaiah`
