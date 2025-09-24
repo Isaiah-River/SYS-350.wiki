@@ -23,6 +23,123 @@ Next I rebooted my`pf-super27` VM, and upon rebooting I selected `1` to assign m
 
 Next I selected `2` to `Assign interface(s) IP address`, Here I gave `MGMT` an address of `10.0.20.2`, and I gave `DMZ` an address of `10.0.30.2`.
 
+> **NOTE:**
+> 
+> Upon a reboot, I found some of my interfaces had changed, so I had to reassign the various interfaces as needed.
+
+Next I navigated to `Services > DNS Resolver > General Settings`. Here I went under `Outgoing Network Interfaces`, and selected `WAN` to allow all outgoing DNS queries to be forwarded outside of the local network.
+
+<img width="1301" height="803" alt="image" src="https://github.com/user-attachments/assets/084cb764-5f55-475b-ae35-3f65d0edbcf5" />
+
+I then ensured to save and apply my changes. After this I went to adjust my firewall rules by navigating to `Firewall > Rules`, Here I created the following rules for each of my devices:
+
+#### DMZ Interface Rules
+
+**Rule 1: Allow DMZ to ping pfSense (DMZ Gateway)**
+
+| Field | Value |
+|-------|-------|
+| Action | Pass |
+| Interface | DMZ |
+| Address Family | IPv4 |
+| Protocol | ICMP |
+| ICMP Type | Any |
+| Source | DMZ net (10.0.30.0/24) |
+| Destination | This firewall (self) |
+| Description | Allow DMZ hosts to ping gateway |
+
+**Rule 2: Allow DMZ Outbound Internet Access**
+
+| Field | Value |
+|-------|-------|
+| Action | Pass |
+| Interface | DMZ |
+| Address Family | IPv4 |
+| Protocol | Any |
+| Source | DMZ net (10.0.30.0/24) |
+| Destination | Any |
+| Description | Allow DMZ outbound internet access |
+
+**Rule 3: Block DMZ from accessing LAN (Security)**
+
+| Field | Value |
+|-------|-------|
+| Action | Block |
+| Interface | DMZ |
+| Address Family | IPv4 |
+| Protocol | Any |
+| Source | DMZ net (10.0.30.0/24) |
+| Destination | LAN net (10.0.17.0/24) |
+| Log | Yes |
+| Description | Block DMZ from accessing LAN |
+
+**Rule 4: Allow Inbound Web Traffic to DMZ (WAN Interface)**
+
+| Field | Value |
+|-------|-------|
+| Action | Pass |
+| Interface | WAN |
+| Address Family | IPv4 |
+| Protocol | TCP |
+| Source | Any |
+| Destination | Single host (10.0.30.100) |
+| Destination Port Range | HTTP (80), HTTPS (443) |
+| Description | Allow web traffic to DMZ web server |
+
+#### MGMT Interface Rules
+
+**Rule 1: Allow MGMT to ping pfSense**
+
+| Field | Value |
+|-------|-------|
+| Action | Pass |
+| Interface | MGMT |
+| Address Family | IPv4 |
+| Protocol | ICMP |
+| ICMP Type | Any |
+| Source | MGMT net (10.0.20.0/24) |
+| Destination | This firewall (self) |
+| Description | Allow MGMT hosts to ping gateway |
+
+**Rule 2: Allow MGMT to access pfSense Web Interface**
+
+| Field | Value |
+|-------|-------|
+| Action | Pass |
+| Interface | MGMT |
+| Address Family | IPv4 |
+| Protocol | TCP |
+| Source | MGMT net (10.0.20.0/24) |
+| Destination | This firewall (self) |
+| Destination Port Range | HTTP (80), HTTPS (443) |
+| Description | Allow MGMT access to pfSense web interface |
+
+**Rule 3: Allow MGMT Limited Internet Access**
+
+| Field | Value |
+|-------|-------|
+| Action | Pass |
+| Interface | MGMT |
+| Address Family | IPv4 |
+| Protocol | Any |
+| Source | MGMT net (10.0.20.0/24) |
+| Destination | Any |
+| Description | Allow MGMT outbound access |
+
+**Rule 4: Allow MGMT to Access LAN Network**
+
+| Field | Value |
+|-------|-------|
+| Action | Pass |
+| Interface | MGMT |
+| Address Family | IPv4 |
+| Protocol | Any |
+| Source | MGMT net (10.0.20.0/24) |
+| Destination | LAN net (10.0.17.0/24) |
+| Description | Allow MGMT to access LAN for administration |
+
+With my firewall in a good state, I moved on to set up my additional VMs.
+
 ### Part 02 - Create a new VM: `web01-isaiah`
 
 With my general network set up, I went to create my web server. I went to `Virtual Machines > Create/Register VM`. Here I set the following information:
@@ -51,7 +168,43 @@ I also created my `isaiah-adm` account.
 
 <img width="1000" height="340" alt="{D57A0E2F-F4DB-45B5-AC5D-59C2BCD01462}" src="https://github.com/user-attachments/assets/c4a52f30-57b8-4894-b625-d5ccb6054290" />
 
-I then selected `Begin installation`, and waited for the process to finish, and gave it a restart. Once into my VM, I ran `nmtui`, and gave my system a hostname of `web01-isaiah`
+I then selected `Begin installation`, and waited for the process to finish, and gave it a restart. Once into my VM, I ran `nmtui`, and gave my system a hostname of `web01-isaiah`. I also configured my network adapter, giving it the following information:
+
+| Setting | Value |
+|---------|-------|
+| Profile name | ens34 |
+| IPv4 Configuration | Manual |
+| Addresses | 10.0.30.100/24 |
+| Gateway | 10.0.30.2 |
+| DNS servers | 10.0.30.2 |
+
+<img src="https://github.com/user-attachments/assets/3383e75a-1ec5-4f99-bb0b-b858aa01cdbe" />
+
+After this I deactivated and then reactivated my network connection to ensure it updated. I then ran the following commands to ensure I had network connectivity:
+
+```
+# Check IP config
+ip a 
+
+# Ping google.com to ensure the DMZ network can reach out to the WAN
+ping google.com
+```
+
+After ensuring I had network connectivity I ran the following commands to download, and get my web server up and running.
+
+```
+# Install Apache
+sudo yum install httpd
+
+# Start Apache
+sudo systemctl start httpd
+
+# Navigate to the Apache folder
+cd /var/www/html
+
+# Pull webpage
+
+```
 
 ### Part 03 - Create new Ubuntu server: `backup01-isaiah`
 
