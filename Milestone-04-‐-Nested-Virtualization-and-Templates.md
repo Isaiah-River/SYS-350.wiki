@@ -58,6 +58,10 @@ Here I provided the following information:
 
 <img src="https://github.com/user-attachments/assets/0ac9192f-710a-4b51-8df1-cbe270048768" />
 
+I then repeated this for `nested2` and `nested3`, replacing the IP address and hostname as necessary. After this I went to my ESXI web GUI, and I navigated to `Networking > 350-internal > Edit settings > Security` and I enabled `Promiscuous mode` and `Forged transmits`.
+
+<img src="https://github.com/user-attachments/assets/2bf6a955-63e6-40ea-9687-d07c45c14bfa" />
+
 
 
 ### Part 04 - Adding Nested 1, 2, 3 to the sys350 datacenter
