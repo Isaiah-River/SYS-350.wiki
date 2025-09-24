@@ -62,6 +62,4 @@ I then repeated this for `nested2` and `nested3`, replacing the IP address and h
 
 <img src="https://github.com/user-attachments/assets/2bf6a955-63e6-40ea-9687-d07c45c14bfa" />
 
-
-
 ### Part 04 - Adding Nested 1, 2, 3 to the sys350 datacenter
