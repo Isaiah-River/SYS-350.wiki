@@ -122,3 +122,15 @@ Next I went into vCenter, renaming the folders appropriately, and then moving th
 
 ### Part 07 - Sys-prepping `rocky`
 ### Part 08 - Sys-prepping `ubuntu-server`
+### Part 09 - Creating VM Custom Specifications
+<img width="1265" height="710" alt="image" src="https://github.com/user-attachments/assets/6ecea1ab-ece1-4d0d-8dc3-11c8654c8aca" />
+
+### Part 10 - Creating VMs
+<img width="1274" height="677" alt="image" src="https://github.com/user-attachments/assets/5ead229c-fe8f-46d4-ad45-7ed070a56e69" />
+
+
+<img width="1848" height="545" alt="image" src="https://github.com/user-attachments/assets/63bfcdc1-e029-4b75-a2a3-14a406aaf2af" />
+
+
+
+<img width="900" height="620" alt="image" src="https://github.com/user-attachments/assets/3a4e84d8-8101-4ae7-8048-948501ac8d70" />
