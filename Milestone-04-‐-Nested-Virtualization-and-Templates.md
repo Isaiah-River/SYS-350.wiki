@@ -79,6 +79,35 @@ For the next part, I went to configure DHCP services. To do so, I went to `dc-01
 | Default Gateway  | 10.0.20.2    |
 | Parent Domain    | isaiah.local |
 
+Next I navigated to my pfSense firewall, and I created the following rules:
+
+**Rule 1: MGMT to DHCP Server**
+|          Field         |                  Value                 |
+|:----------------------:|:--------------------------------------:|
+| Action                 | Pass                                   |
+| Interface              | MGMT                                   |
+| Address Family         | IPv4                                   |
+| Protocol               | UDP                                    |
+| Source                 | MGMT net (10.0.20.0/24)                |
+| Source Port Range      | bootpc (68)                            |
+| Destination            | Single host (10.0.17.4)                |
+| Destination Port Range | bootps (67)                            |
+| Description            | Allow MGMT DHCP requests to LAN server |
+
+**Rule 2: DHCP Server to MGMT**
+
+|          Field         |                  Value                  |
+|:----------------------:|:---------------------------------------:|
+| Action                 | Pass                                    |
+| Interface              | LAN                                     |
+| Address Family         | IPv4                                    |
+| Protocol               | UDP                                     |
+| Source                 | Single host (10.0.17.4)                 |
+| Source Port Range      | bootps (67)                             |
+| Destination            | MGMT net (10.0.20.0/24)                 |
+| Destination Port Range | bootpc (68)                             |
+| Description            | Allow LAN DHCP server responses to MGMT |
+
 ### Part 06 - Creating new VMs for templating
 
 For this next part, I needed to create some new Linux VMs to template. Fortunately, I already had an Ubuntu Server and a Rocky VM from our last lab, so I just went to clone this VMs. To do so, I navigated to the Datastore browser where these VMs were stored, and I created a new temporary folder. 
