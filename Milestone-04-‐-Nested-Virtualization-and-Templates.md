@@ -72,4 +72,12 @@ Next I went to add my `nested1-3` VMs to the datacenter. To do so, I started the
 
 For the next part, I went to configure DHCP services. To do so, I went to `dc-01`, and opened `Server Manager`. Here I went to `Add Roles and Features > Server Roles > Add DHCP Server`.
 
+### Part 06 - Creating new VMs for templating
 
+For this next part, I needed to create some new Linux VMs to template. Fortunately, I already had an Ubuntu Server and a Rocky VM from our last lab, so I just went to clone this VMs. To do so, I navigated to the Datastore browser where these VMs were stored, and I created a new temporary folder. 
+
+<img width="1055" height="434" alt="image" src="https://github.com/user-attachments/assets/b3972992-030e-454c-ac45-119c520fcda0" />
+
+Next, I selected `web01-isaiah`, and then `Copy`, browsing to my newly created folder. I repeated this for `backup-isaiah` as well.
+
+<img width="941" height="448" alt="image" src="https://github.com/user-attachments/assets/6cb8a417-6ef2-4cee-b435-a01d0b5ac480" />
