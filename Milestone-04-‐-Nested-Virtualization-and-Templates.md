@@ -81,3 +81,8 @@ For this next part, I needed to create some new Linux VMs to template. Fortunate
 Next, I selected `web01-isaiah`, and then `Copy`, browsing to my newly created folder. I repeated this for `backup-isaiah` as well.
 
 <img width="941" height="448" alt="image" src="https://github.com/user-attachments/assets/6cb8a417-6ef2-4cee-b435-a01d0b5ac480" />
+
+Next I went into vCenter, renaming the folders appropriately, and then moving them to my datastore top folder. Next, I navigated to the `.vmx` files, and selected `Register VM`. Here I set the appropriate names for the VMs, and put them on the `super27` datastore. I then went to sys-prep each of the VMs.
+
+### Part 07 - Sys-prepping `rocky`
+### Part 08 - Sys-prepping `ubuntu-server`
