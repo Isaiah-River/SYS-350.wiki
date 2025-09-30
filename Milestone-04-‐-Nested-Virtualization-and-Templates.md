@@ -70,7 +70,9 @@ Next I went to add my `nested1-3` VMs to the datacenter. To do so, I started the
 
 ### Part 05 - Configuring DHCP on the 350-Internal Network
 
-For the next part, I went to configure DHCP services. To do so, I went to `dc-01`, and opened `Server Manager`. Here I went to `Add Roles and Features > Server Roles > Add DHCP Server`.
+For the next part, I went to configure DHCP services. To do so, I went to `dc-01`, and opened `Server Manager`. Here I went to `Add Roles and Features > Server Roles > Add DHCP Server`. Next I opened up the `DHCP` application, and navigated to `IPv4 > New Scope`, here I created a scope with the following configuration:
+
+
 
 ### Part 06 - Creating new VMs for templating
 
