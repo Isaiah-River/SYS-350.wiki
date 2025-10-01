@@ -63,7 +63,7 @@ Upon completion of the course, students will be able to:
 #### [Milestone 02 ‐ AD and vCenter](https://github.com/Isaiah-River/SYS-350/wiki/Milestone-02-%E2%80%90-AD-and-vCenter)
 > **Overview:**
 >
-> In this lab, I worked to expand my infrastructure by deploying and integrating Active Directory Domain Services with VMware vCenter Server. The lab focused on creating a Windows Server 2019 domain controller deployment, followed by vCenter Server Appliance installation and configuration. The final integration step involved configuring Single Sign-On (SSO) between vCenter and Active Directory.
+> In this [lab](https://github.com/user-attachments/files/22515140/Milestone.2.-.AD.vCenter.and.SSO.Integration.FA25.pdf), I worked to expand my infrastructure by deploying and integrating Active Directory Domain Services with VMware vCenter Server. The lab focused on creating a Windows Server 2019 domain controller deployment, followed by vCenter Server Appliance installation and configuration. The final integration step involved configuring Single Sign-On (SSO) between vCenter and Active Directory.
 
 
 ### Module 03:
