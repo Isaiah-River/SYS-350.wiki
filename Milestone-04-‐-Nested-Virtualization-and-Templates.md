@@ -108,6 +108,8 @@ Next I navigated to my pfSense firewall, and I created the following rules:
 | Destination Port Range | bootpc (68)                             |
 | Description            | Allow LAN DHCP server responses to MGMT |
 
+Next I went to my pfSense web portal, and navigated to `Services > DHCP Forwarder`. Here I added a pointer towards `DC01` (`10.0.17.4`). With this configured, I was ready to move forward with creating some new VMs.
+
 ### Part 06 - Creating new VMs for templating
 
 For this next part, I needed to create some new Linux VMs to template. Fortunately, I already had an Ubuntu Server and a Rocky VM from our last lab, so I just went to clone this VMs. To do so, I navigated to the Datastore browser where these VMs were stored, and I created a new temporary folder. 
@@ -120,8 +122,25 @@ Next, I selected `web01-isaiah`, and then `Copy`, browsing to my newly created f
 
 Next I went into vCenter, renaming the folders appropriately, and then moving them to my datastore top folder. Next, I navigated to the `.vmx` files, and selected `Register VM`. Here I set the appropriate names for the VMs, and put them on the `super27` datastore. I then went to sys-prep each of the VMs.
 
-### Part 07 - Sys-prepping `rocky`
-### Part 08 - Sys-prepping `ubuntu-server`
+### Part 07 - Sys-prepping `rocky` & `ubuntu-server`
+
+```
+# Create deployer account, and set password
+sudo adduser deployer
+sudo passwd deployer
+
+# Update and install perl
+sudo apt-get update
+sudo apt-get install perl
+
+# Set hostname + change to use DHCP
+nmtui
+
+# Ensure VM is getting DHCP IP & test connectivity
+ip a
+ping google.com
+```
+
 ### Part 09 - Creating VM Custom Specifications
 <img width="1265" height="710" alt="image" src="https://github.com/user-attachments/assets/6ecea1ab-ece1-4d0d-8dc3-11c8654c8aca" />
 
