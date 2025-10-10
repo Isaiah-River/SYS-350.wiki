@@ -198,7 +198,8 @@ aboutInfo = si.content.about
 print(aboutInfo)
 ```
 
-<img src="placeholder-aboutinfo-output.png" alt="Screenshot showing aboutInfo object output" />
+<img width="1106" height="683" alt="image" src="https://github.com/user-attachments/assets/f0cc1c47-b49d-4718-b74e-2b96f52dc1eb" />
+
 
 To demonstrate a specific piece of information from the aboutInfo object, I printed the full vCenter version string:
 
@@ -208,9 +209,9 @@ print(aboutInfo.fullName)
 
 This output showed me the exact vCenter Server version and build number, confirming my connection was working properly.
 
-<img src="placeholder-fullname-output.png" alt="Screenshot showing vCenter fullName output" />
+<img width="490" height="75" alt="image" src="https://github.com/user-attachments/assets/1bcd8ea3-5357-4285-9cfb-af2278268d35" />
 
-I exited the Python interactive session:
+I then exited the Python interactive session:
 
 ```python
 exit()
@@ -230,8 +231,8 @@ I populated it with my vCenter connection details:
 
 ```json
 {
-    "vcenter_host": "vcenter.yourname.local",
-    "username": "administrator@vsphere.local"
+    "vcenter_host": "vcenter.isaiah.local",
+    "username": "isaiah-adm@isaiah.local"
 }
 ```
 
@@ -337,63 +338,25 @@ def get_vm_info(self, vm):
     }
 ```
 
-I saved the complete program and made it executable:
-
-```bash
-chmod +x vcenter_vm_manager.py
-```
-
-<img src="placeholder-program-code.png" alt="Screenshot showing the complete Python program in VS Code" />
-
 ### Part 06 - Testing and validation
 
 With my program complete, I needed to thoroughly test all functionality to ensure each requirement was met properly.
 
-I started by running the program:
+I started by running the program, which then prompted me for my vCenter password, which I entered. Upon successful connection, it automatically displayed the session information, satisfying Requirement 2:
 
-```bash
-python3 vcenter_vm_manager.py
-```
-
-The program prompted me for my vCenter password, which I entered. Upon successful connection, it automatically displayed the session information, satisfying Requirement 2:
-
-<img src="placeholder-session-info.png" alt="Screenshot showing session information display" />
-
-The output showed:
-- **User:** VSPHERE.LOCAL\Administrator (domain/username format)
-- **vCenter Server:** vcenter.yourname.local
-- **Source IP:** 10.0.17.100
-- **Session Key:** A unique session identifier
-
-Next, I tested the main menu functionality. I selected option 1 to display session information again:
-
-<img src="placeholder-menu-option1.png" alt="Screenshot showing menu option 1 output" />
+<img width="702" height="409" alt="image" src="https://github.com/user-attachments/assets/30de34bf-6ae7-4006-a71d-68ea9927c9a9" />
 
 I then tested option 2 to list all VMs. This validated both Requirement 3 (returning all VMs when no filter is specified) and Requirement 4 (displaying all required metadata):
 
-<img src="placeholder-all-vms.png" alt="Screenshot showing all VMs listed with metadata" />
+<img width="1027" height="611" alt="image" src="https://github.com/user-attachments/assets/842df735-dc43-4c25-8f6d-a5c55d2bd7c3" />
 
-The output displayed a well-formatted table showing:
-- VM names
-- Power states (poweredOn, poweredOff)
-- CPU counts
-- Memory in GB
-- IP addresses (with appropriate messages for VMs without VMware Tools running)
+To test Requirement 3's filtering capability, I selected option 3 and searched for VMs containing "web" in their name, which returned the only VMs whose names contained the search term:
 
-To test Requirement 3's filtering capability, I selected option 3 and searched for VMs containing "web" in their name:
+<img width="1014" height="442" alt="image" src="https://github.com/user-attachments/assets/f5b75159-355a-4cd2-a2bb-92c74c17ff89" />
 
-<img src="placeholder-search-vms.png" alt="Screenshot showing filtered VM search results" />
+Finally, I tested option 4 to exit the program:
 
-The search function correctly filtered the results using case-insensitive regex matching, returning only VMs whose names contained the search term.
-
-I verified that the program handled edge cases properly:
-- Searching for a non-existent VM name returned "No VMs found"
-- VMs without VMware Tools showed appropriate status messages instead of blank IP addresses
-- Powered off VMs correctly showed "poweredOff" status
-
-Finally, I tested option 4 to cleanly exit the program:
-
-<img src="placeholder-program-exit.png" alt="Screenshot showing clean program exit" />
+<img width="745" height="278" alt="image" src="https://github.com/user-attachments/assets/56884db4-bc76-4aff-b8b2-ca19f1fe745f" />
 
 After testing all functionality, I committed my changes to Git and pushed them to my repository:
 
@@ -402,7 +365,7 @@ After testing all functionality, I committed my changes to Git and pushed them t
 git add .
 
 # Commit with descriptive message
-git commit -m "Complete Milestone 4.1 - vCenter VM Manager with pyvmomi"
+git commit -m "Milestone 4.1 - vCenter VM Manager with pyvmomi"
 
 # Push to GitHub
 git push origin main
