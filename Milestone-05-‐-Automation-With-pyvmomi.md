@@ -69,10 +69,6 @@ Next, I installed Visual Studio Code, which would serve as my integrated develop
 sudo snap install code --classic
 ```
 
-> **NOTE:**
-> 
-> The `--classic` flag is required because VS Code needs access to certain system resources that confined snap packages cannot access by default.
-
 Once the installation completed, I verified VS Code was accessible by launching it from the terminal:
 
 ```bash
@@ -114,7 +110,7 @@ I verified my Git configuration was set correctly:
 git config --list
 ```
 
-<img src="placeholder-git-config.png" alt="Screenshot showing Git configuration output" />
+<img width="389" height="74" alt="image" src="https://github.com/user-attachments/assets/630234c4-315f-46f3-b8d1-dce41319ac61" />
 
 With Git configured, I navigated to my home directory and cloned my SYS-350 course repository:
 
@@ -129,17 +125,9 @@ git clone https://github.com/yourusername/SYS-350.git
 cd SYS-350
 ```
 
-I confirmed the repository was cloned successfully by listing its contents:
-
-```bash
-ls -la
-```
-
-<img width="389" height="74" alt="image" src="https://github.com/user-attachments/assets/630234c4-315f-46f3-b8d1-dce41319ac61" />
-
 ### Part 03 - Configuring Visual Studio Code
 
-Now that I had my repository cloned locally, I needed to configure Visual Studio Code to work seamlessly with Git and my Python development workflow.
+Now that I had my repository cloned locally, I needed to configure Visual Studio Code to work with Git.
 
 I opened VS Code and navigated to the repository directory:
 
@@ -201,13 +189,8 @@ s.verify_mode = ssl.CERT_NONE
 Now I was ready to establish a connection to vCenter. I used the SmartConnect function with my credentials:
 
 ```python
-si = SmartConnect(host="vcenter.yourname.local", user="administrator@vsphere.local", pwd=passw, sslContext=s)
+si = SmartConnect(host="vcenter.isaiah.local", user="isaiah.river-adm@isaiah.local", pwd=passw, sslContext=s)
 ```
-
-> **NOTE:**
-> 
-> Replace "vcenter.yourname.local" with your actual vCenter hostname and adjust the username if you're using a different account.
-
 With the connection established, I retrieved the aboutInfo object to confirm successful authentication:
 
 ```python
