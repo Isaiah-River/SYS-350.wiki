@@ -24,7 +24,7 @@ In this milestone, I implemented automation for vCenter Server operations using 
 - Validate program functionality against all milestone requirements
 - Document development process and reflect on implementation challenges
 
-## Completing the milestone
+## Completing the Lab
 
 ### Part 01 - Installing dependencies on mgmt01
 
@@ -61,7 +61,7 @@ After running these commands, I verified the installations were successful by ch
 pip3 list | grep -E 'pyvmomi|pyvim'
 ```
 
-<img src="placeholder-pip-list-output.png" alt="Screenshot showing successful pyvmomi and pyvim installation" />
+<img width="529" height="62" alt="image" src="https://github.com/user-attachments/assets/b8f09b46-d52e-4c0a-8849-4760b898ee58" />
 
 Next, I installed Visual Studio Code, which would serve as my integrated development environment (IDE) for writing and testing Python code. I used the snap package manager for this installation:
 
@@ -79,7 +79,7 @@ Once the installation completed, I verified VS Code was accessible by launching 
 code .
 ```
 
-<img src="placeholder-vscode-launch.png" alt="Screenshot showing VS Code opening successfully" />
+<img width="1310" height="583" alt="image" src="https://github.com/user-attachments/assets/fafc52a7-2c09-41e7-bbba-e62daa7030d7" />
 
 ### Part 02 - Setting up Git and cloning course repository
 
@@ -108,6 +108,8 @@ git config --global user.email "your.email@example.com"
 
 I verified my Git configuration was set correctly:
 
+
+
 ```bash
 git config --list
 ```
@@ -133,7 +135,7 @@ I confirmed the repository was cloned successfully by listing its contents:
 ls -la
 ```
 
-<img src="placeholder-repo-contents.png" alt="Screenshot showing cloned repository contents" />
+<img width="389" height="74" alt="image" src="https://github.com/user-attachments/assets/630234c4-315f-46f3-b8d1-dce41319ac61" />
 
 ### Part 03 - Configuring Visual Studio Code
 
@@ -146,15 +148,9 @@ cd ~/SYS-350
 code .
 ```
 
-Once VS Code opened, I needed to integrate it with my Git repository for easy version control operations. I clicked on the Source Control icon in the left sidebar (the branch icon) to access Git functionality.
+Once VS Code opened, I needed to integrate it with my Git repository for easy version control operations. I clicked on the Source Control icon in the left sidebar (the branch icon) to access Git functionality. To ensure VS Code could properly sync with GitHub, I needed to authenticate. I clicked on the "Sign in to sync settings" option in the Source Control panel and followed the authentication prompts. After authenticating, I verified that VS Code could see my repository's current state by checking the Source Control panel. Any uncommitted changes would appear here.
 
-<img src="placeholder-vscode-source-control.png" alt="Screenshot showing VS Code Source Control panel" />
-
-To ensure VS Code could properly sync with GitHub, I needed to authenticate. I clicked on the "Sign in to sync settings" option in the Source Control panel and followed the authentication prompts.
-
-<img src="placeholder-vscode-github-auth.png" alt="Screenshot showing GitHub authentication in VS Code" />
-
-After authenticating, I verified that VS Code could see my repository's current state by checking the Source Control panel. Any uncommitted changes would appear here.
+<img width="267" height="596" alt="image" src="https://github.com/user-attachments/assets/a67cdfb2-dddb-4a06-b9ec-3e1ebd171912" />
 
 Next, I installed the Python extension for VS Code to enable better Python development features like syntax highlighting, IntelliSense, and debugging. I opened the Extensions panel (Ctrl+Shift+X) and searched for "Python". I installed the official Python extension by Microsoft.
 
@@ -169,7 +165,7 @@ hostname -I
 
 This showed me both my current directory path and my mgmt01 IP address (10.0.17.100), which I would need for my video demonstration.
 
-<img src="placeholder-vscode-terminal.png" alt="Screenshot showing VS Code terminal with pwd and IP address output" />
+<img width="717" height="177" alt="image" src="https://github.com/user-attachments/assets/28ceeebb-81ff-40b1-92d6-3fecfe61b5c9" />
 
 ### Part 04 - Interactive pyvmomi session
 
