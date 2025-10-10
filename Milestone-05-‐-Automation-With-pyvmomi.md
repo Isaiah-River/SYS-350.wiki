@@ -429,15 +429,11 @@ git push origin main
 
 ## Reflection
 
-The biggest challenge I encountered during this milestone was understanding the pyvmomi object hierarchy and how to navigate from the ServiceInstance to specific VM properties. Initially, I struggled with accessing the IP addresses because I wasn't checking if VMware Tools was installed and running. After studying the getallvms.py sample more carefully, I realized I needed to check `summary.guest.toolsStatus` before attempting to access the IP address property.
+The biggest challenge was understanding how to navigate the pyvmomi object hierarchy to access VM properties. I initially struggled with getting IP addresses because I wasn't checking if VMware Tools was running before trying to access the IP property.
 
-Where I burned the most time was debugging why some of my VMs weren't showing IP addresses even though they were powered on. I discovered that VMware Tools needed to be not just installed, but actively running and reporting back to vCenter. This led me to implement proper error handling that displays meaningful messages like "VMware Tools not running" instead of just showing "N/A" for everything.
-
-My breakthrough moment came when I found the sessions_list.py sample in the community repository. I had been trying to figure out how to get the source IP address for Requirement 2, and I kept looking at the wrong session properties. When I saw that the sample used `currentSession.ipAddress`, everything clicked. This taught me that the community samples are essentially a roadmap - instead of struggling with documentation, I should search the samples first for working examples.
-
-What I learned most from this milestone is the value of code reuse and following established patterns. The pyvmomi-community-samples repository provided proven solutions to common vCenter automation tasks. By studying and adapting these patterns rather than trying to figure everything out from scratch, I was able to build a functional program much more efficiently. I also gained a deeper appreciation for the importance of proper error handling - especially when dealing with external systems like vCenter where many things can go wrong (network issues, authentication failures, missing VMware Tools, etc.).
-
-If I were to approach this milestone again, I would start by thoroughly reading through all the relevant community samples before writing any code. Understanding the patterns and best practices upfront would have saved me significant debugging time. I would also set up a more comprehensive test environment with various VM states (some powered on, some off, some with Tools, some without) to ensure my program handles all scenarios gracefully from the beginning.
+I burned the most time debugging why VMs weren't showing IP addresses. I learned that VMware Tools needs to be actively running, not just installed. This led me to add better error handling to show meaningful messages instead of just "N/A".
+My breakthrough came when I found the sessions_list.py community sample. I was struggling to get the source IP address for Requirement 2 until I saw the sample used currentSession.ipAddress. This taught me to check the community samples first instead of only reading documentation.
+The main takeaway is that the pyvmomi-community-samples repository is extremely valuable. By adapting proven code patterns instead of starting from scratch, I built the program much more efficiently. If I did this again, I'd study the relevant community samples thoroughly before writing any code.
 
 <!--Back to Top button-->
 <p align="center";>
