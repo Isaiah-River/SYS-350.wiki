@@ -371,15 +371,11 @@ git commit -m "Milestone 4.1 - vCenter VM Manager with pyvmomi"
 git push origin main
 ```
 
-<img src="placeholder-git-push.png" alt="Screenshot showing successful Git push" />
-
 ## Reflection
 
-The biggest challenge was understanding how to navigate the pyvmomi object hierarchy to access VM properties. I initially struggled with getting IP addresses because I wasn't checking if VMware Tools was running before trying to access the IP property.
+The biggest challenge was understanding how to navigate the pyvmomi object hierarchy to access VM properties. Initially I was trying to avoid using community samples to help me understand pyvmomi, so I was entirely going off documentation. The issue here is that the documentation was not particularly clear, and a bit abstracted. This made it incredibly difficult to make sense of how to pull various information.
 
-I burned the most time debugging why VMs weren't showing IP addresses. I learned that VMware Tools needs to be actively running, not just installed. This led me to add better error handling to show meaningful messages instead of just "N/A".
-My breakthrough came when I found the sessions_list.py community sample. I was struggling to get the source IP address for Requirement 2 until I saw the sample used currentSession.ipAddress. This taught me to check the community samples first instead of only reading documentation.
-The main takeaway is that the pyvmomi-community-samples repository is extremely valuable. By adapting proven code patterns instead of starting from scratch, I built the program much more efficiently. If I did this again, I'd study the relevant community samples thoroughly before writing any code.
+The biggest breakthroughs I had were when I began looking over the community scripts, as it set up some major groundwork for me to actually start to build my program. It provided context to better understand the pyvmomi documentation, which allowed me to better understand how the background structure, and how to pull information.
 
 <!--Back to Top button-->
 <p align="center";>
