@@ -136,8 +136,6 @@ def wait_for_task(self, task):
 
 This helper method polls the task state until it reaches either success or error, then raises an exception if the task failed.
 
-<img src="placeholder-power-operations-code.png" alt="Screenshot showing power operation methods in VS Code" />
-
 ### Part 03 - Implementing snapshot operations
 
 With power operations working, I moved on to snapshot functionality. I reviewed both `create_snapshot.py` and `snapshot_operations.py` to understand the snapshot API.
@@ -219,8 +217,6 @@ def revert_to_snapshot(self, vms):
 ```
 
 I added a confirmation prompt since reverting can cause data loss. The key learning here was using `vm.snapshot.currentSnapshot` to get the most recent snapshot reference.
-
-<img src="placeholder-snapshot-operations-code.png" alt="Screenshot showing snapshot operation methods" />
 
 ### Part 04 - Implementing VM configuration changes
 
@@ -355,8 +351,6 @@ def get_network(self, network_name):
     return None
 ```
 
-<img src="placeholder-config-operations-code.png" alt="Screenshot showing configuration change methods" />
-
 ### Part 05 - Implementing VM deletion
 
 The final action was VM deletion. This required careful implementation with safety checks, as deletion is permanent. I based this on `destroy_vm.py`:
@@ -444,55 +438,9 @@ def actions_submenu(self, vms):
         elif choice == '7':
             self.delete_vms(vms)
         elif choice == '8':
-            break
+            brea
         else:
             print("Invalid choice. Please enter 1-8.")
 ```
 
 Finally, I modified the main menu and `run()` method to integrate the new actions submenu. I changed option 3 to "Search and Perform Actions" which would display filtered VMs and then enter the actions submenu.
-
-<img src="placeholder-delete-and-menu-code.png" alt="Screenshot showing delete method and menu system" />
-
-### Part 06 - Testing and validation
-
-With all actions implemented, I needed to thoroughly test each one against different VM configurations and scenarios.
-
-First, I tested the basic workflow - connecting and filtering VMs:
-
-```bash
-python3 vcenter_vm_manager.py
-```
-
-After entering my password and seeing the session information, I selected option 3 "Search and Perform Actions" and filtered for VMs containing "web":
-
-<img src="placeholder-filter-and-actions-menu.png" alt="Screenshot showing filtered VMs and actions menu" />
-
-**Testing Power Operations (Actions 1):**
-
-I tested power on by selecting option 1 from the actions menu. The program correctly identified which VMs were already powered on and only attempted to power on those that were off:
-
-<img src="placeholder-power-on-test.png" alt="Screenshot showing power on operation" />
-
-I then tested power off with option 2, which successfully powered off the VMs I had just powered on:
-
-<img src="placeholder-power-off-test.png" alt="Screenshot showing power off operation" />
-
-**Testing Snapshot Operations (Actions 2-3):**
-
-I created a snapshot using option 3, providing the name "test-milestone-52" when prompted:
-
-<img src="placeholder-create-snapshot.png" alt="Screenshot showing snapshot creation" />
-
-To test snapshot reversion, I first made a change to one of the VMs (changed its description), then used option 4 to revert. The VM was successfully restored to its snapshot state:
-
-<img src="placeholder-revert-snapshot.png" alt="Screenshot showing snapshot revert" />
-
-**Testing Resource Changes (Action 4):**
-
-I tested changing CPU and memory by powering off a VM, then using option 5. I changed the CPU count from 1 to 2 and memory from 2GB to 4GB:
-
-<img src="placeholder-change-resources.png" alt="Screenshot showing resource changes" />
-
-I verified the changes by checking the VM properties in option 2 (List All VMs):
-
-<img src="placeholder-verify-resources.png" alt="Screenshot showing updated VM r
