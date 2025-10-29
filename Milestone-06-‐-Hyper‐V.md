@@ -68,4 +68,9 @@ With my vSwitches I navigated to `Server Manager > Local Server` and took a scre
 
 ### Part 03 - Installing Windows Admin Center
 
+Next up I went to install Windows Admin Center. I started by grabbing the installer from [https://aka.ms/WACDownload](https://aka.ms/WACDownload), and running it, walking through the installation wizard, opting to create a self signed certificate. After finishing the installation, I ran `Windows Admin Center` to open WAC within the default browser. Here I logged in with my `Administrator` account.
+
+<img width="984" height="697" alt="{94C8E680-6698-426B-843A-7422B16FD17F}" src="https://github.com/user-attachments/assets/d47ca4fd-15b3-4e00-9c2c-547213b3b9e1" />
+
+
 ### Part 04 - Setting up Hyper V VMs
