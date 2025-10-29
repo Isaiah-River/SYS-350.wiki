@@ -32,9 +32,13 @@ With my OS installed, I went on to configure my Windows Server. I started by con
 
 <img width="758" height="457" alt="{59DD88CD-6281-4269-BBC9-40D8AE7E862D}" src="https://github.com/user-attachments/assets/f9772622-30a3-4771-a35d-9176d04a5088" />
 
-I then went and changed the name of my server to `HyperV-isaiah`. After this I went to partition my unused disk space. To do so, I went to `Disk Manager`, and assigned a new simple volume to my unassigned disk space.
+I then went and changed the name of my server to `super27`. After this I went to partition my unused disk space. To do so, I went to `Disk Manager`, and assigned a new simple volume to my unassigned disk space.
 
 <img width="760" height="225" alt="{35CEB2BF-7C9F-46BF-B0C7-55EC18461EAF}" src="https://github.com/user-attachments/assets/e57de76d-a1ba-411d-a5cc-39af5f41f3fa" />
+
+I enabled Remote Desktop by navigating to `This PC > Properties > Remote settings > Allow remote connections to this computer`. 
+
+<img width="401" height="463" alt="{190F0234-3EBC-49B3-82D6-4B0CE9C3FCD3}" src="https://github.com/user-attachments/assets/63e9b4fd-ef47-424e-8cf3-09fb8a242961" />
 
 I then went to install Hyper V. To do so I navigated to `Server Manager > Add roles and features > Server Roles > Hyper V > Add Features`, opting to restart the server after my installation.
 
@@ -57,3 +61,11 @@ I then repeated the process to create the `LAN-INTERNAL` vSwitch:
 | External Network | Internal Network |
 
 <img width="242" height="163" alt="{1D4C9605-F5E9-45E5-BAD3-D00CF4241288}" src="https://github.com/user-attachments/assets/b42a926b-7900-4421-9bb7-d286208d47a7" />
+
+With my vSwitches I navigated to `Server Manager > Local Server` and took a screenshot showing my status for my first deliverable:
+
+<img width="692" height="526" alt="image" src="https://github.com/user-attachments/assets/27bd0705-2606-4ab7-bf64-3f4060be3e81" />
+
+### Part 03 - Installing Windows Admin Center
+
+### Part 04 - Setting up Hyper V VMs
