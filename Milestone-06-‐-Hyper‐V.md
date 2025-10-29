@@ -17,7 +17,7 @@ I opted to install fresh, and deleted all my partitions on the drives, and selec
 
 After my install finished, I configured an Administrator password, and my Windows environment was ready.
 
-### Part 02 - Configuring Windows Server 2019
+### Part 02 - Configuring Windows Server 2019 & Installing Hyper V
 
 With my OS installed, I went on to configure my Windows Server. I started by configuring my IP address with the following information:
 
@@ -32,9 +32,9 @@ With my OS installed, I went on to configure my Windows Server. I started by con
 
 <img width="758" height="457" alt="{59DD88CD-6281-4269-BBC9-40D8AE7E862D}" src="https://github.com/user-attachments/assets/f9772622-30a3-4771-a35d-9176d04a5088" />
 
-
-After this I went to partition my unused disk space. To do so, I went to `Disk Manager`, and assigned a new simple volume to my unassigned disk space.
+I then went and changed the name of my server to `HyperV-isaiah`. After this I went to partition my unused disk space. To do so, I went to `Disk Manager`, and assigned a new simple volume to my unassigned disk space.
 
 <img width="760" height="225" alt="{35CEB2BF-7C9F-46BF-B0C7-55EC18461EAF}" src="https://github.com/user-attachments/assets/e57de76d-a1ba-411d-a5cc-39af5f41f3fa" />
 
+I then went to install Hyper V. To do so I navigated to `Server Manager > Add roles and features > Server Roles > Hyper V > Add Features`, opting to restart the server after my installation.
 
