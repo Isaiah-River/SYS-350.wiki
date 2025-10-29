@@ -14,3 +14,9 @@ After this I plugged this into my server, and booted off of it, choosing to inst
 I opted to install fresh, and deleted all my partitions on the drives, and selected the largest drive.
 
 <img width="631" height="472" alt="{DAE1698F-96B3-49D1-8529-73CC6A0A66D8}" src="https://github.com/user-attachments/assets/696c4a46-618f-47a1-8dd9-bb8142d33ca8" />
+
+After my install finished, I configured an Administrator password, and my Windows environment was ready.
+
+### Part 02 - Configuring Windows Server 2019
+
+With my OS installed, I went on to configure 
