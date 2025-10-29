@@ -19,4 +19,22 @@ After my install finished, I configured an Administrator password, and my Window
 
 ### Part 02 - Configuring Windows Server 2019
 
-With my OS installed, I went on to configure 
+With my OS installed, I went on to configure my Windows Server. I started by configuring my IP address with the following information:
+
+| Key                  | Value         |
+|----------------------|---------------|
+| IP Address           | 192.168.3.227 |
+| Subnet Mask          | 255.255.255.0 |
+| Default Gateway      | 192.168.3.250 |
+| Preferred DNS Server | 192.168.4.4   |
+| Alternate DNS Server | 192.168.4.5   |
+
+
+<img width="758" height="457" alt="{59DD88CD-6281-4269-BBC9-40D8AE7E862D}" src="https://github.com/user-attachments/assets/f9772622-30a3-4771-a35d-9176d04a5088" />
+
+
+After this I went to partition my unused disk space. To do so, I went to `Disk Manager`, and assigned a new simple volume to my unassigned disk space.
+
+<img width="760" height="225" alt="{35CEB2BF-7C9F-46BF-B0C7-55EC18461EAF}" src="https://github.com/user-attachments/assets/e57de76d-a1ba-411d-a5cc-39af5f41f3fa" />
+
+
