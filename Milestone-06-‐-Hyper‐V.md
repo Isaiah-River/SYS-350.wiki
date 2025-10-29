@@ -39,3 +39,21 @@ I then went and changed the name of my server to `HyperV-isaiah`. After this I w
 I then went to install Hyper V. To do so I navigated to `Server Manager > Add roles and features > Server Roles > Hyper V > Add Features`, opting to restart the server after my installation.
 
 <img width="788" height="556" alt="{A42955EC-4660-4C7E-BAE8-3B9047CCCC43}" src="https://github.com/user-attachments/assets/e836a389-bed2-4389-8606-354131f83946" />
+
+After restarting the computer, I navigated to `Hyper-V Manager > Virtual Switch Manager > Create Virtual Switch`. Here I created a new virtual switch with the following information:
+
+| Key              | Value                          |
+|------------------|--------------------------------|
+| Type of Switch   | External                       |
+| Name             | HyperV-WAN                     |
+| External Network | Currently Used Network Adapter |
+
+I then repeated the process to create the `LAN-INTERNAL` vSwitch: 
+
+| Key              | Value            |
+|------------------|------------------|
+| Type of Switch   | Internal         |
+| Name             | LAN-INTERNAL     |
+| External Network | Internal Network |
+
+<img width="242" height="163" alt="{1D4C9605-F5E9-45E5-BAD3-D00CF4241288}" src="https://github.com/user-attachments/assets/b42a926b-7900-4421-9bb7-d286208d47a7" />
