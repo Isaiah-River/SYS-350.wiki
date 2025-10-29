@@ -38,3 +38,4 @@ I then went and changed the name of my server to `HyperV-isaiah`. After this I w
 
 I then went to install Hyper V. To do so I navigated to `Server Manager > Add roles and features > Server Roles > Hyper V > Add Features`, opting to restart the server after my installation.
 
+<img width="788" height="556" alt="{A42955EC-4660-4C7E-BAE8-3B9047CCCC43}" src="https://github.com/user-attachments/assets/e836a389-bed2-4389-8606-354131f83946" />
