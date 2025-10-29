@@ -64,7 +64,7 @@ I then repeated the process to create the `LAN-INTERNAL` vSwitch:
 
 With my vSwitches I navigated to `Server Manager > Local Server` and took a screenshot showing my status for my first deliverable:
 
-<img width="692" height="526" alt="image" src="https://github.com/user-attachments/assets/27bd0705-2606-4ab7-bf64-3f4060be3e81" />
+<img width="692" height="526" alt="image" src="https://github.com/user-attachments/assets/5cc5bafc-06a4-4b10-bedf-fb27cd61e607" />
 
 ### Part 03 - Installing Windows Admin Center
 
