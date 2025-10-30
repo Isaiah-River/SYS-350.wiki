@@ -72,5 +72,10 @@ Next up I went to install Windows Admin Center. I started by grabbing the instal
 
 <img width="984" height="697" alt="{94C8E680-6698-426B-843A-7422B16FD17F}" src="https://github.com/user-attachments/assets/d47ca4fd-15b3-4e00-9c2c-547213b3b9e1" />
 
+After getting in, I navigated to `Super27`, and let it finish its updating. After this I navigated to `Tools > Virtual Machines`, and took a screenshot for my second deliverable:
+
+<img width="1273" height="514" alt="image" src="https://github.com/user-attachments/assets/3e5194a8-b03d-4220-9c4b-72a5af6c2ed6" />
+
 ### Part 04 - Setting up Hyper V VMs
 
+With WAC set up and ready, I moved on to set up some of my VMs. I began by setting up a pfSense box. To do so, I first grabbed a pfSense .iso 
