@@ -78,4 +78,11 @@ After getting in, I navigated to `Super27`, and let it finish its updating. Afte
 
 ### Part 04 - Setting up Hyper V VMs
 
-With WAC set up and ready, I moved on to set up some of my VMs. I began by setting up a pfSense box. To do so, I first grabbed a pfSense .iso 
+With WAC set up and ready, I moved on to set up some of my VMs. I began by setting up a pfSense box. To do so, I first grabbed a pfSense .iso, and navigated back to `Hyper V > Tools > Virtual Machines > Add > New`. Here I created a VM with the following information:
+
+|          Field          |      Value     |
+|:-----------------------:|:--------------:|
+| Name                    | pfSense-isaiah |
+| Virtual Processor Count | 2              |
+| Disk Space              | 32             |
+| Operating System        | pfSense.iso    |
