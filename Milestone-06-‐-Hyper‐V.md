@@ -87,5 +87,5 @@ With WAC set up and ready, I moved on to set up some of my VMs. I began by setti
 | Disk Space              | 32             |
 | Operating System        | pfSense.iso    |
 
-I then repeated the process for a Windows 11 VM:
+I then repeated the process for a Windows 11 VM, this time adding the provided virtual hard drive file as an attached drive.
 
