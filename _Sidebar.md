@@ -7,3 +7,8 @@
 * [Milestone 03 ‐ Additional Networks & Services](https://github.com/Isaiah-River/SYS-350/wiki/Milestone-03-%E2%80%90-Additional-Networks-&-Services)
 ### [Module 04]()
 * [Milestone 04 ‐ Nested Virtualization and Templates](https://github.com/Isaiah-River/SYS-350/wiki/Milestone-04-%E2%80%90-Nested-Virtualization-and-Templates)
+### [Module 05]()
+* [Milestone 05.1 - Automation With pyvmomi] (https://github.com/Isaiah-River/SYS-350/wiki/Milestone-05.1-%E2%80%90-Automation-With-pyvmomi)
+* [Milestone 05.2 - More Automation] (https://github.com/Isaiah-River/SYS-350/wiki/Milestone-05.2-%E2%80%90-More-Automation)
+### [Module 06]()
+* [Milestone 06 ‐ Hyper‐V](https://github.com/Isaiah-River/SYS-350/wiki/Milestone-06-%E2%80%90-Hyper%E2%80%90V)
