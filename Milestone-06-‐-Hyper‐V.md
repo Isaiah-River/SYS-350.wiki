@@ -86,3 +86,6 @@ With WAC set up and ready, I moved on to set up some of my VMs. I began by setti
 | Virtual Processor Count | 2              |
 | Disk Space              | 32             |
 | Operating System        | pfSense.iso    |
+
+I then repeated the process for a Windows 11 VM:
+
