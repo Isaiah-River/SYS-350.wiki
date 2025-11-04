@@ -17,3 +17,7 @@ Next I tested reverting a snapshot by creating a file on `ubuntu-isaiah`, and re
 For this next part I went to create a child disk. In order to do so, I navigated to `Hyper-V Manager > New > Hard Disk`. Here I navigated through the wizard, ensuring to select a differencing disk, and setting the selected parent disk to my `ubuntu-isaiah` .vhdx file. I then created a new VM, navigating through the wizard ensuring to create a second generation VM, and using my newly created difference disk as the existing virtual hard disk. After creating the VM, I turned off secure boot, and started the VM. I then took a screenshot of my VM running, with my difference disk properties for my second deliverable:
 
 <img width="979" height="775" alt="image" src="https://github.com/user-attachments/assets/39edba79-2564-4d61-a6df-d77a14864846" />
+
+### Part 03 - Automation in Hyper-V
+
+
