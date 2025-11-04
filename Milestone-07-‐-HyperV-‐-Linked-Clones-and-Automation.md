@@ -36,3 +36,20 @@ Start-VM -Name "sonofubuntu"
 Get-VMSwitch  # See available switches
 Connect-VMNetworkAdapter -VMName "sonofubuntu" -SwitchName "HyperV-LAN"
 ```
+
+Deliverable 03: 
+
+![deliverable3](https://github.com/user-attachments/assets/15046ca1-d5da-473d-b9f1-3f0d26768cae)
+
+Deliverable 04: 
+
+![deliverable4](https://github.com/user-attachments/assets/4fc306d5-c5e1-4268-9ee8-33a792808d1b)
+
+Deliverable 05: 
+
+![deliverable5](https://github.com/user-attachments/assets/49243ac3-a918-4a87-bd0a-91d75936d37c)
+
+Deliverable 06: 
+
+![deliverable6](https://github.com/user-attachments/assets/6cc18b93-f531-4ac2-b8af-e9ba5dadccbb)
+
