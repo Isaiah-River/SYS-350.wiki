@@ -10,4 +10,10 @@ I started this lab by downloading an ubuntu .iso file, and creating a new VM, on
 
 Next I tested reverting a snapshot by creating a file on `ubuntu-isaiah`, and reverting my snapshot to confirm the created file was gone. After this, I navigated to `C:\Users\Public\Documents\Hyper-V\Virtual Hard Disks` to find the virtual hard disk for `ubuntu-isaiah`. I right clicked it, and selected properties and took a screenshot for my first deliverable:
 
-<img width="895" height="707" alt="image" src="https://github.com/user-attachments/assets/2c8bf163-c206-4906-a88e-354eb0cf82c9" />
+<img width="890" height="669" alt="image" src="https://github.com/user-attachments/assets/ddae219c-9fba-4315-a6dc-30433e6851da" />
+
+### Part 02 - Creating a child disk
+
+For this next part I went to create a child disk. In order to do so, I navigated to `Hyper-V Manager > New > Hard Disk`. Here I navigated through the wizard, ensuring to select a differencing disk, and setting the selected parent disk to my `ubuntu-isaiah` .vhdx file. I then created a new VM, navigating through the wizard ensuring to create a second generation VM, and using my newly created difference disk as the existing virtual hard disk. After creating the VM, I turned off secure boot, and started the VM. I then took a screenshot of my VM running, with my difference disk properties for my second deliverable:
+
+<img width="979" height="775" alt="image" src="https://github.com/user-attachments/assets/39edba79-2564-4d61-a6df-d77a14864846" />
