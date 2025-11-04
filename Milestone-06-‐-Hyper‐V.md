@@ -87,4 +87,14 @@ With WAC set up and ready, I moved on to set up some of my VMs. I began by setti
 | Disk Space              | 32             |
 | Operating System        | pfSense.iso    |
 
-I then repeated the process for a Windows 11 VM, this time adding the provided virtual hard drive file as an attached drive. After setting up my VMs, I used [the following steps](https://github.com/Isaiah-River/SYS-350/wiki/Milestone-01-%E2%80%90-ESXi--and-Basic-Networking#part-05---creating-the-pfsense-vm) to finish configuring my pfSense VM.
+I then repeated the process for a Windows 11 VM, this time adding the provided virtual hard drive file as an attached drive. After setting up my VMs, I used [the following steps](https://github.com/Isaiah-River/SYS-350/wiki/Milestone-01-%E2%80%90-ESXi--and-Basic-Networking#part-05---creating-the-pfsense-vm) to finish configuring my pfSense VM. Afterwards, I connected to my pfSense web portal via my `win11-isaiah` VM, and finished my configuration. After this, I ran the following commands for my final deliverable:
+
+```
+# Show LAN connection
+ipconfig
+
+# Check connectivity
+ping google.com
+```
+
+<img width="706" height="641" alt="image" src="https://github.com/user-attachments/assets/52095ebc-c763-4ced-b60f-e7b4c2001000" />
