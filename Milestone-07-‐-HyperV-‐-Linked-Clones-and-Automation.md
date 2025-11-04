@@ -20,4 +20,19 @@ For this next part I went to create a child disk. In order to do so, I navigated
 
 ### Part 03 - Automation in Hyper-V
 
+For this next part, I had four deliverables to complete through Powershell. One for stopping `sonofubuntu`, one for creating a checkpoint of it, another one for shutting it off, and a final one for swapping the attatched network. To do so I took videos of myself running the following commands:
 
+```powershell
+# Deliverable 3: Stop VM
+Stop-VM -Name "sonofubuntu"
+
+# Deliverable 4: Create checkpoint
+Checkpoint-VM -Name "sonofubuntu" -SnapshotName "snapshot1"
+
+# Deliverable 5: Start VM
+Start-VM -Name "sonofubuntu"
+
+# Deliverable 6: Switch network
+Get-VMSwitch  # See available switches
+Connect-VMNetworkAdapter -VMName "sonofubuntu" -SwitchName "HyperV-LAN"
+```
