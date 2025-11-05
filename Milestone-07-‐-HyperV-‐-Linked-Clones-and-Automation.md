@@ -8,7 +8,7 @@
 - [Deliverables](#deliverables)
 
 ## Overview
-In this lab, I explored advanced Hyper-V disk management and automation techniques focused on virtual machine cloning and PowerShell scripting. The lab emphasized efficient virtual machine deployment through the use of differencing disks (also known as linked clones), which allow multiple virtual machines to share a common parent disk while maintaining individual changes. I created sealed base images of Ubuntu and Rocky Linux systems, generated child VMs using differencing disks, and developed PowerShell scripts to automate common Hyper-V management tasks including VM lifecycle operations and network configuration changes. This approach demonstrates enterprise-level virtualization practices for rapid deployment and resource optimization.
+In this [lab](https://github.com/user-attachments/files/23363267/SYS-350.Milestone.7.-.HyperV.-.Linked.Clones.and.Automation.pdf), I explored advanced Hyper-V disk management and automation techniques focused on virtual machine cloning and PowerShell scripting. The lab emphasized efficient virtual machine deployment through the use of differencing disks (also known as linked clones), which allow multiple virtual machines to share a common parent disk while maintaining individual changes. I created sealed base images of Ubuntu and Rocky Linux systems, generated child VMs using differencing disks, and developed PowerShell scripts to automate common Hyper-V management tasks including VM lifecycle operations and network configuration changes. This approach demonstrates enterprise-level virtualization practices for rapid deployment and resource optimization.
 
 ## Objectives
 - Deploy and configure an Ubuntu virtual machine as a base image template
