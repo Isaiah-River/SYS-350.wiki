@@ -6,6 +6,7 @@
   - [Part 02 - Create a new VM: web01-isaiah](#part-02---create-a-new-vm-web01-isaiah)
   - [Part 03 - Create new Ubuntu server: backup01-isaiah](#part-03---create-new-ubuntu-server-backup01-isaiah)
   - [Part 04 - Additional configuration and capturing deliverables](#part-04---additional-configuration-and-capturing-deliverables)
+- [Deliverables](#deliverables)
 
 ## Overview
 In this [lab](https://github.com/user-attachments/files/23362827/Milestone.3.-.Additional.Networks.Services.pdf), I implemented network segmentation by creating and configuring multiple virtual networks within a vSphere environment. The lab focused on establishing proper network isolation between different functional zones while maintaining appropriate access controls through pfSense firewall rules. I created three distinct network segments: LAN for general user access, DMZ for publicly accessible services, and MGMT for administrative functions. Each network was configured with specific firewall rules to enforce security policies and control inter-network communication.
@@ -333,6 +334,10 @@ After this I recorded a video showcasing the following for my deliverable:
 2. Firewall settings
 * Use pings to show DMZ can't connect to LAN/MGMT servers
 * Use curl or browser to show MGMT can get to web01 webpage
+
+## Deliverables
+
+My submission for this lab can be viewed [here](https://drive.google.com/file/d/1FHSgitEcMZVv1Q0T6Vpfl1sR1pf4l7Nq/view?usp=sharing).
 
 
 <!--Back to Top button-->
