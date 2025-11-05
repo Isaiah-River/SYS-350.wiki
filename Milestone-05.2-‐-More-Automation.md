@@ -449,3 +449,8 @@ Finally, I modified the main menu and `run()` method to integrate the new action
 ## Deliverables
 
 My submission for this lab can be viewed [here](https://drive.google.com/file/d/1oBem-np5PPrvTKQ8aGJSwfLcsp6PUdCj/view?usp=sharing).
+
+<!--Back to Top button-->
+<p align="center";>
+<a href="#"><img alt="Static Badge" src="https://img.shields.io/badge/Back%20to%20Top%20-%20Back%20to%20Top?style=flat&color=%23555"></a>
+</p>
