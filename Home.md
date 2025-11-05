@@ -78,6 +78,30 @@ Upon completion of the course, students will be able to:
 >
 >
 
+### Module 05:
+#### [Milestone 05.1 ‐ Automation With pyvmomi](https://github.com/Isaiah-River/SYS-350/wiki/Milestone-05.1-%E2%80%90-Automation-With-pyvmomi)
+> **Overview:**
+>
+>
+
+#### [Milestone 05.2 ‐ More Automation](https://github.com/Isaiah-River/SYS-350/wiki/Milestone-05.2-%E2%80%90-More-Automation)
+> **Overview:**
+>
+>
+
+### Module 06:
+#### [Milestone 06 ‐ Hyper‐V](https://github.com/Isaiah-River/SYS-350/wiki/Milestone-06-%E2%80%90-Hyper%E2%80%90V)
+> **Overview:**
+>
+>
+
+### Module 07:
+#### [Milestone 07 ‐ HyperV ‐ Linked Clones and Automation](https://github.com/Isaiah-River/SYS-350/wiki/Milestone-07-%E2%80%90-HyperV-%E2%80%90-Linked-Clones-and-Automation)
+> **Overview:**
+>
+>
+
+
 <!--Back to Top button-->
 <p align="center";>
 <a href="#"><img alt="Static Badge" src="https://img.shields.io/badge/Back%20to%20Top%20-%20Back%20to%20Top?style=flat&color=%23555"></a>
