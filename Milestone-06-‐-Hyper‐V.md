@@ -121,3 +121,33 @@ ping google.com
 ```
 
 <img width="706" height="641" alt="image" src="https://github.com/user-attachments/assets/52095ebc-c763-4ced-b60f-e7b4c2001000" />
+
+## Deliverables
+
+My submission for this lab can be viewed [here](https://github.com/user-attachments/files/23364302/Milestone.06.-.Hyper-V.1.pdf).
+
+#### Deliverable 01: Server Manager Configuration
+**Provide a screenshot of server manager with the following information: hostname, vSwitch settings for: LAN-INTERNAL, & Hyper-V-WAN, RDP Enabled**
+
+> Below is a screenshot of my server manager information section running on Super27:
+> 
+> <img width="692" height="526" alt="image" src="https://github.com/user-attachments/assets/7aad4647-afa2-4190-8b3a-5d67dc423286" />
+
+#### Deliverable 02: Windows Admin Center Installation
+**Provide a screenshot that illustrates that you have installed WAC and the extensions.**
+
+> Below is a screenshot of WAC installed on Super27 with the Virtual Machine extension:
+> 
+> <img width="1273" height="514" alt="image" src="https://github.com/user-attachments/assets/85e6b3a1-ca84-4f98-8a28-8cbe7857962f" />
+
+#### Deliverable 03: Network Connectivity Verification
+**Provide a screenshot similar to the one below that shows connectivity from INTERNAL->WAN->GOOGLE Similar to the one below.**
+
+> Below is a screenshot of me running the ipconfig and the ping google.com commands from my win11 VM, showcasing an IP on my LAN network, with outward connectivity:
+> 
+> <img width="706" height="641" alt="image" src="https://github.com/user-attachments/assets/ab4ebaa5-3795-4a83-8037-fd535c26f484" />
+
+<!--Back to Top button-->
+<p align="center";>
+<a href="#"><img alt="Static Badge" src="https://img.shields.io/badge/Back%20to%20Top%20-%20Back%20to%20Top?style=flat&color=%23555"></a>
+</p>
