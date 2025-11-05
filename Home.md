@@ -26,6 +26,13 @@ YKHGYFQCHX
         * [Milestone 03 ‐ Additional Networks & Services](#milestone-03--additional-networks--services)
     * [Module 04](#module-04)
         * [Milestone 04 ‐ Nested Virtualization and Templates](#milestone-04--nested-virtualization-and-templates)
+    * [Module 05](#module-05)
+        * [Milestone 05.1 ‐ Automation With pyvmomi](#milestone-051--automation-with-pyvmomi)
+        * [Milestone 05.2 ‐ More Automation](#milestone-052--more-automation)
+    * [Module 06](#module-06)
+        * [Milestone 06 ‐ Hyper‐V](#milestone-06--hyperv)
+    * [Module 07](#module-07)
+        * [Milestone 07 ‐ HyperV ‐ Linked Clones and Automation](#milestone-07--hyperv--linked-clones-and-automation)
 ## Course Description:
 
 This advanced course will concentrate on current server based virtualization solutions used in
