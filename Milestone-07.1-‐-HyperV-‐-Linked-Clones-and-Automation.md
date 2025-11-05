@@ -79,4 +79,62 @@ Deliverable 06:
 Moving on, I downloaded a Rocky Linux .iso file, and created a new VM from it. I ran through the installer, opting to create a standard account. After this I created another difference desk of that VM. Next I created a PowerShell script to automate the process of creating linked clones, ran the script, and took a video for my final deliverable: 
 
 
+## Deliverables
 
+My submission for this lab can be viewed [here](https://docs.google.com/document/d/1qtjtTr0uNBxPniLC8zH7ms6JcxTGG2TCCEXVJlXOHo8/edit?usp=sharing).
+
+#### Deliverable 01: Base Image Read-Only Configuration
+**Hunt down the VHD file associated with your Ubuntu Base Image and give that file read only permissions.**
+
+> Below is a screenshot of my Ubuntu base image virtual hard drive with read only attributes.
+> 
+> <img width="890" height="669" alt="image" src="https://github.com/user-attachments/assets/8846f11d-09bc-44d8-b520-1bf2fa3f4e73" />
+
+#### Deliverable 02: Differencing Disk Verification
+**Provide a screenshot that shows 'sonofubuntu' running as well as the very tiny difference disk attributes.**
+
+> Below is a screenshot of my sonofubuntu VM running in the background with my difference disk properties.
+> 
+> <img width="979" height="775" alt="image" src="https://github.com/user-attachments/assets/0f071606-7b38-4309-ac2d-0699a555aa94" />
+
+#### Deliverable 03: PowerShell VM Stop Command
+**Screenshot of command to: stop sonofubuntu**
+
+> Below is a .gif showing me running the command `Stop-VM -Name "sonofubuntu"` to stop my sonofubuntu VM.
+> 
+> <img width="1149" height="816" alt="image" src="https://github.com/user-attachments/assets/486eb2db-3630-463f-a57a-1d190e389499" />
+
+#### Deliverable 04: PowerShell Checkpoint Creation
+**Screenshot of command to: take a checkpoint of sonofubuntu called snapshot1**
+
+> Below is a .gif of me running the `Checkpoint-VM -Name "sonofubuntu" -SnapshotName "snapshot1"` command to create a checkpoint.
+> 
+> <img width="1149" height="816" alt="image" src="https://github.com/user-attachments/assets/d85648f2-ce01-4357-bc15-0d58bdc45037" />
+
+#### Deliverable 05: PowerShell VM Start Command
+**Screenshot of command to: start sonofubuntu**
+
+> Below is a .gif of me running the command `Start-VM -Name "sonofubuntu"` to start my sonofubuntu VM.
+> 
+> <img width="1149" height="816" alt="image" src="https://github.com/user-attachments/assets/5874c76e-484d-4d6e-9951-93a10bc79cd5" />
+
+#### Deliverable 06: PowerShell Network Adapter Switch
+**Screenshot of command to: switch sonofubuntu to another network**
+
+> Below is a .gif of me running the command `Connect-VMNetworkAdapter -VMName "sonofubuntu" -SwitchName "INTERNAL-LAN"` to set my network adapter to my INTERNAL-LAN virtual switch.
+> 
+> <img width="1149" height="816" alt="image" src="https://github.com/user-attachments/assets/999a0abe-f906-4c94-b09d-588c1317b5a9" />
+
+#### Deliverable 07: Automated Linked Clone Script
+**Create a new Base VM using an OS that is not Ubuntu. Research & write a script to automate the creation of a Linked Clone of your new OS base image using Powershell. Provide a screenshot of your successful script/command(s) and a screenshot of your running OS and the virtual properties of your child disk.**
+
+> Below is a .gif of me running a script I created to automate the process of creating a linked clone of my created rocky-isaiah VM.
+> 
+> [Screenshot/GIF placeholder - script execution]
+
+> [Screenshot placeholder - VM running with disk properties]
+
+<!--Back to Top button-->
+<p align="center";>
+<a href="#"><img alt="Static Badge" src="https://img.shields.io/badge/Back%20to%20Top%20-%20Back%20to%20Top?style=flat&color=%23555"></a>
+</p>
