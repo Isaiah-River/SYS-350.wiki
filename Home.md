@@ -86,6 +86,7 @@ Upon completion of the course, students will be able to:
 >
 
 ### Module 05:
+* [Automation for VMware](https://github.com/user-attachments/files/23362893/SYS-350.Lecture.4.1.-.Automation.for.VMware.-.FA24.pdf)
 #### [Milestone 05.1 ‐ Automation With pyvmomi](https://github.com/Isaiah-River/SYS-350/wiki/Milestone-05.1-%E2%80%90-Automation-With-pyvmomi)
 > **Overview:**
 >
