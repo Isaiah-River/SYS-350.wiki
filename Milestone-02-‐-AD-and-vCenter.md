@@ -230,6 +230,30 @@ I then logged out of my current session, and chose to log into my `isaiah-adm@is
 
 <img src="https://github.com/user-attachments/assets/f88817e2-b8cc-48d9-8874-343a763f4666" />
 
+## Deliverables
+
+My submission for this lab can be viewed [here](https://github.com/user-attachments/files/23364095/Milestone.2.-.AD.vCenter.and.SSO.Integration.1.pdf).
+
+#### Deliverable 01: Active Directory Administrator Access
+**SSH session from mgmt1 to yourname-adm@yourdomain@10.0.17.4. With your session show the logged in user, their primary ad groups, and the A records for your primary zone.**
+
+> This screenshot shows me running the whoami command, before pulling my AD user's groups, and the DNS created DNS records.
+> 
+> <img alt="image" src="https://github.com/user-attachments/assets/376d3bd4-3649-4503-9e8d-08a544aa4263" />
+
+#### Deliverable 02: vCenter Version Verification
+**Provide Screenshots that shows your current vCenter summary including version (your's should show an 8.X version)**
+
+> This screenshot shows my updated vCenter.
+> 
+> <img alt="image" src="https://github.com/user-attachments/assets/8ff5eba4-d4bb-43e9-9261-d1fd12db458e" />
+
+#### Deliverable 03: SSO Integration Success
+**Provide a screenshot showing your named domain administrator login in the upper right of the vCenter UI.**
+
+> This screenshot shows me logged into vSphere with my isaiah-adm@isaiah.local account.
+> 
+> <img src="https://github.com/user-attachments/assets/92965277-a240-449b-bf08-abc632cfd59a" />
 
 <!--Back to Top button-->
 <p align="center";>
