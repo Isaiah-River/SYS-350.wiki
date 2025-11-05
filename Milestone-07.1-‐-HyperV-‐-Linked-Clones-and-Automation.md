@@ -78,6 +78,7 @@ Deliverable 06:
 
 Moving on, I downloaded a Rocky Linux .iso file, and created a new VM from it. I ran through the installer, opting to create a standard account. After this I created another difference desk of that VM. Next I created a PowerShell script to automate the process of creating linked clones, ran the script, and took a video for my final deliverable: 
 
+![deliverable7 (1)](https://github.com/user-attachments/assets/52de5ff6-3c2d-4651-bb15-4d4388e9635e)
 
 ## Deliverables
 
@@ -130,7 +131,7 @@ My submission for this lab can be viewed [here](https://docs.google.com/document
 
 > Below is a .gif of me running a script I created to automate the process of creating a linked clone of my created rocky-isaiah VM.
 > 
-> <img src="https://lh3.googleusercontent.com/d/1pWjd21_fKdz_ZtXM0f8m_OY-Cnt2yEW2" alt="">
+> ![deliverable7 (1)](https://github.com/user-attachments/assets/52de5ff6-3c2d-4651-bb15-4d4388e9635e)
 
 <!--Back to Top button-->
 <p align="center";>
