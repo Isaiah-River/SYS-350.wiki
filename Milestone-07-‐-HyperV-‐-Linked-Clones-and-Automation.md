@@ -1,6 +1,29 @@
 # Navigation
+- [Overview](#overview)
+- [Objectives](#objectives)
+- [Completing the lab](#completing-the-lab)
+  - [Part 01 - Creating an Ubuntu VM](#part-01---creating-an-ubuntu-vm)
+  - [Part 02 - Creating a child disk](#part-02---creating-a-child-disk)
+  - [Part 03 - Automation in Hyper-V](#part-03---automation-in-hyper-v)
+- [Deliverables](#deliverables)
+
 ## Overview
+In this lab, I explored advanced Hyper-V disk management and automation techniques focused on virtual machine cloning and PowerShell scripting. The lab emphasized efficient virtual machine deployment through the use of differencing disks (also known as linked clones), which allow multiple virtual machines to share a common parent disk while maintaining individual changes. I created sealed base images of Ubuntu and Rocky Linux systems, generated child VMs using differencing disks, and developed PowerShell scripts to automate common Hyper-V management tasks including VM lifecycle operations and network configuration changes. This approach demonstrates enterprise-level virtualization practices for rapid deployment and resource optimization.
+
 ## Objectives
+- Deploy and configure an Ubuntu virtual machine as a base image template
+- Prepare VMs for cloning using system sealing scripts to remove unique identifiers
+- Create and manage Hyper-V checkpoints (snapshots) for VM state preservation
+- Understand virtual hard disk properties and disk space utilization
+- Create differencing disks (linked clones) that reference parent virtual hard disks
+- Deploy child VMs using differencing disk technology for efficient storage
+- Automate VM management tasks using PowerShell cmdlets
+- Perform VM lifecycle operations including start, stop, and checkpoint creation via PowerShell
+- Modify VM network adapter configurations programmatically
+- Develop PowerShell scripts for automated linked clone deployment
+- Deploy Rocky Linux as an alternative base image for cloning
+- Document the complete cloning workflow and automation processes
+
 ## Completing the lab
 ### Part 01 - Creating an Ubuntu VM
 
