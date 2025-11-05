@@ -53,5 +53,4 @@ Deliverable 06:
 
 ![deliverable6](https://github.com/user-attachments/assets/6cc18b93-f531-4ac2-b8af-e9ba5dadccbb)
 
-Moving on, I downloaded a Rocky Linux .iso file, and created a new VM from it. I ran through the installer, opting to create a standard account.
-
+Moving on, I downloaded a Rocky Linux .iso file, and created a new VM from it. I ran through the installer, opting to create a standard account. After this I created another difference desk of that VM.
