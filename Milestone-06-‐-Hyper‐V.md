@@ -1,6 +1,29 @@
 # Navigation
+- [Overview](#overview)
+- [Objectives](#objectives)
+- [Completing the lab](#completing-the-lab)
+  - [Part 01 - Installing Windows Server](#part-01---installing-windows-server)
+  - [Part 02 - Configuring Windows Server 2019 & Installing Hyper V](#part-02---configuring-windows-server-2019--installing-hyper-v)
+  - [Part 03 - Installing Windows Admin Center](#part-03---installing-windows-admin-center)
+  - [Part 04 - Setting up Hyper V VMs](#part-04---setting-up-hyper-v-vms)
+- [Deliverables](#deliverables)
+
 ## Overview
+In this lab, I deployed and configured a bare-metal Windows Server 2019 host as a virtualization platform using Microsoft Hyper-V. The lab focused on building a complete hypervisor environment from the ground up, starting with physical server installation and progressing through network configuration, Hyper-V role deployment, and virtual machine creation. I established both external and internal virtual network switches to enable proper network segmentation, installed Windows Admin Center for web-based management, and deployed virtual machines including a pfSense firewall and Windows 11 client to demonstrate a functional virtualized network environment.
+
 ## Objectives
+- Create a bootable Windows Server 2019 installation media using Rufus
+- Perform a clean installation of Windows Server 2019 with Desktop Experience on physical hardware
+- Configure static network settings and hostname for the physical server
+- Partition and format additional storage volumes for virtual machine data
+- Enable Remote Desktop for remote server administration
+- Install and configure the Hyper-V role and management tools
+- Create external and internal virtual switches for network connectivity
+- Deploy and configure Windows Admin Center for web-based server management
+- Create and configure virtual machines including pfSense firewall and Windows 11 client
+- Establish network connectivity between virtual machines and validate internet access
+- Document the complete Hyper-V infrastructure configuration and VM deployment
+
 ## Completing the lab
 ### Part 01 - Installing Windows Server
 To start this lab, I used Rufus to create a bootable USB drive with Windows Server on it.
