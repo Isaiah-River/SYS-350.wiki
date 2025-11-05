@@ -8,6 +8,7 @@
   - [Part 04 - Interactive pyvmomi session](#part-04---interactive-pyvmomi-session)
   - [Part 05 - Building the VM management program](#part-05---building-the-vm-management-program)
   - [Part 06 - Testing and validation](#part-06---testing-and-validation)
+- [Deliverables](#deliverables)
 
 ## Overview
 In this [lab](https://github.com/user-attachments/files/23362732/SYS-350.Milestone.5.1.-.Automation.with.pyvmomi.-.FA25.pdf), I implemented automation for vCenter Server operations using Python and the pyvmomi library. The project focused on creating a command-line tool to retrieve and display virtual machine information from vCenter without manual point-and-click administration. I developed a Python program that connects to vCenter, retrieves session information, searches for virtual machines by name, and displays comprehensive metadata including CPU, memory, power state, and IP addresses. The implementation leveraged code patterns from the pyvmomi-community-samples repository to ensure best practices and proper API usage.
@@ -376,6 +377,10 @@ git push origin main
 The biggest challenge was understanding how to navigate the pyvmomi object hierarchy to access VM properties. Initially I was trying to avoid using community samples to help me understand pyvmomi, so I was entirely going off documentation. The issue here is that the documentation was not particularly clear, and a bit abstracted. This made it incredibly difficult to make sense of how to pull various information.
 
 The biggest breakthroughs I had were when I began looking over the community scripts, as it set up some major groundwork for me to actually start to build my program. It provided context to better understand the pyvmomi documentation, which allowed me to better understand how the background structure, and how to pull information.
+
+## Deliverables
+
+My submission for this lab can be viewed [here](https://drive.google.com/file/d/1x99FaOvYYKXIDZD0EtEPZyDEa60WuNRw/view?usp=sharing).
 
 <!--Back to Top button-->
 <p align="center";>
