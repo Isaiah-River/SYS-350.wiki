@@ -130,7 +130,7 @@ My submission for this lab can be viewed [here](https://docs.google.com/document
 
 > Below is a .gif of me running a script I created to automate the process of creating a linked clone of my created rocky-isaiah VM.
 > 
-> <img src="https://i.imgur.com/UbaHyAv.gif" />
+> <img src="https://lh3.googleusercontent.com/d/1pWjd21_fKdz_ZtXM0f8m_OY-Cnt2yEW2" alt="">
 
 <!--Back to Top button-->
 <p align="center";>
