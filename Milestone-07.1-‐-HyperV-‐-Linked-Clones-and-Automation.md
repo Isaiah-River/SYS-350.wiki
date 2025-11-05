@@ -103,28 +103,28 @@ My submission for this lab can be viewed [here](https://docs.google.com/document
 
 > Below is a .gif showing me running the command `Stop-VM -Name "sonofubuntu"` to stop my sonofubuntu VM.
 > 
-> <img width="1149" height="816" alt="image" src="https://github.com/user-attachments/assets/486eb2db-3630-463f-a57a-1d190e389499" />
+> ![deliverable3](https://github.com/user-attachments/assets/15046ca1-d5da-473d-b9f1-3f0d26768cae)
 
 #### Deliverable 04: PowerShell Checkpoint Creation
 **Screenshot of command to: take a checkpoint of sonofubuntu called snapshot1**
 
 > Below is a .gif of me running the `Checkpoint-VM -Name "sonofubuntu" -SnapshotName "snapshot1"` command to create a checkpoint.
 > 
-> <img width="1149" height="816" alt="image" src="https://github.com/user-attachments/assets/d85648f2-ce01-4357-bc15-0d58bdc45037" />
+> ![deliverable4](https://github.com/user-attachments/assets/4fc306d5-c5e1-4268-9ee8-33a792808d1b)
 
 #### Deliverable 05: PowerShell VM Start Command
 **Screenshot of command to: start sonofubuntu**
 
 > Below is a .gif of me running the command `Start-VM -Name "sonofubuntu"` to start my sonofubuntu VM.
 > 
-> <img width="1149" height="816" alt="image" src="https://github.com/user-attachments/assets/5874c76e-484d-4d6e-9951-93a10bc79cd5" />
+> ![deliverable5](https://github.com/user-attachments/assets/49243ac3-a918-4a87-bd0a-91d75936d37c)
 
 #### Deliverable 06: PowerShell Network Adapter Switch
 **Screenshot of command to: switch sonofubuntu to another network**
 
 > Below is a .gif of me running the command `Connect-VMNetworkAdapter -VMName "sonofubuntu" -SwitchName "INTERNAL-LAN"` to set my network adapter to my INTERNAL-LAN virtual switch.
 > 
-> <img width="1149" height="816" alt="image" src="https://github.com/user-attachments/assets/999a0abe-f906-4c94-b09d-588c1317b5a9" />
+> ![deliverable6](https://github.com/user-attachments/assets/6cc18b93-f531-4ac2-b8af-e9ba5dadccbb)
 
 #### Deliverable 07: Automated Linked Clone Script
 **Create a new Base VM using an OS that is not Ubuntu. Research & write a script to automate the creation of a Linked Clone of your new OS base image using Powershell. Provide a screenshot of your successful script/command(s) and a screenshot of your running OS and the virtual properties of your child disk.**
