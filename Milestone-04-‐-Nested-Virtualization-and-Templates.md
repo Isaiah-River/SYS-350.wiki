@@ -321,3 +321,39 @@ Once the VM powered on, I verified the configuration by logging in and checking 
 
 I repeated this process with my Ubuntu template, creating `ubuntu-clone-isaiah` with similar custom settings. The deployment process was identical, and the Ubuntu customization specification automatically configured the system during first boot.
 
+## Deliverables
+
+My submission for this lab can be viewed [here](https://github.com/user-attachments/files/23364148/Milestone.04.-.Nested.Virtualization.Templates.pdf).
+
+#### Deliverable 01: DNS Records for Nested ESXi Hosts
+**Provide a screenshot showing the A records for nested 1-3.**
+
+> This screenshot shows my created DNS records for my nested1-3 VMs.
+> 
+> <img width="723" height="258" alt="image" src="https://github.com/user-attachments/assets/aa97eb04-be9e-4d39-a2ba-87b35b0a0ae0" />
+
+#### Deliverable 02: Four Hypervisors in Datacenter
+**Provide a screenshot that shows your 4 hypervisors (the nested ones are virtual)**
+
+> This screenshot shows my 4 hypervisors within vCenter.
+> 
+> <img width="1275" height="385" alt="image" src="https://github.com/user-attachments/assets/b1609363-2a1d-4e90-9688-aab07ae8edec" />
+
+#### Deliverable 03: Ubuntu Template Clone Task
+**Find the Cloning Task in the vCenter Task Console and provide a screenshot of the successful deployment.**
+
+> Below is a screenshot of my completed task of cloning of my ubuntu-server template.
+> 
+> <img width="900" height="620" alt="image" src="https://github.com/user-attachments/assets/dddfb3b0-80c1-437b-868d-20d62acbf11d" />
+
+#### Deliverable 04: Rocky Template Clone with Custom IP
+**Create another VM and Custom specification for Rocky 8. Deploy the template with a custom IP address. Provide a screenshot of both the cloning task as seen in Deliverable 3. As well as a screenshot of the VMs powered on IP address that should match the one entered during New VM Creation.**
+
+> This screenshot shows my completed task for cloning my rocky template
+> 
+> <img width="900" height="620" alt="image" src="https://github.com/user-attachments/assets/fa1a435b-44b3-4a01-9edc-e57c0115737f" />
+
+> This screenshot shows my ubuntu server on with the IP I set in my parameters (10.0.17.99)
+> 
+> <img width="1010" height="371" alt="image" src="https://github.com/user-attachments/assets/210dac9a-24b0-46ad-b36c-8d68dddbfa5c" />
+
