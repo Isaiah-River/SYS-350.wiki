@@ -10,7 +10,7 @@
   - [Part 06 - Testing and validation](#part-06---testing-and-validation)
 
 ## Overview
-In this milestone, I implemented automation for vCenter Server operations using Python and the pyvmomi library. The project focused on creating a command-line tool to retrieve and display virtual machine information from vCenter without manual point-and-click administration. I developed a Python program that connects to vCenter, retrieves session information, searches for virtual machines by name, and displays comprehensive metadata including CPU, memory, power state, and IP addresses. The implementation leveraged code patterns from the pyvmomi-community-samples repository to ensure best practices and proper API usage.
+In this [lab](https://github.com/user-attachments/files/23362732/SYS-350.Milestone.5.1.-.Automation.with.pyvmomi.-.FA25.pdf), I implemented automation for vCenter Server operations using Python and the pyvmomi library. The project focused on creating a command-line tool to retrieve and display virtual machine information from vCenter without manual point-and-click administration. I developed a Python program that connects to vCenter, retrieves session information, searches for virtual machines by name, and displays comprehensive metadata including CPU, memory, power state, and IP addresses. The implementation leveraged code patterns from the pyvmomi-community-samples repository to ensure best practices and proper API usage.
 
 ## Objectives
 - Install and configure Python development environment on mgmt01
