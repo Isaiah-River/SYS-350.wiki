@@ -15,7 +15,7 @@
 - [Deliverables](#deliverables)
 
 ## Overview
-In this lab, I implemented nested virtualization and template-based virtual machine deployment within a vCenter environment. The lab consisted of two major components: first, deploying ESXi hypervisors as virtual machines (nested virtualization) to simulate a multi-host datacenter environment; and second, creating reusable VM templates for Ubuntu and Rocky Linux systems to enable rapid, standardized virtual machine provisioning. I configured DHCP services to support automated IP addressing, created customization specifications for personalized VM deployment, and used vCenter's cloning capabilities to deploy multiple virtual machines from templates with custom configurations.
+In this [lab](https://github.com/user-attachments/files/23367179/SYS-350.Milestone.4.-.Nested.Virtualization.and.Templates.FA24.1.pdf), I implemented nested virtualization and template-based virtual machine deployment within a vCenter environment. The lab consisted of two major components: first, deploying ESXi hypervisors as virtual machines (nested virtualization) to simulate a multi-host datacenter environment; and second, creating reusable VM templates for Ubuntu and Rocky Linux systems to enable rapid, standardized virtual machine provisioning. I configured DHCP services to support automated IP addressing, created customization specifications for personalized VM deployment, and used vCenter's cloning capabilities to deploy multiple virtual machines from templates with custom configurations.
 
 ## Objectives
 - Create DNS A and PTR records for nested ESXi hosts in Active Directory
