@@ -34,7 +34,7 @@ Start-VM -Name "sonofubuntu"
 
 # Deliverable 6: Switch network
 Get-VMSwitch  # See available switches
-Connect-VMNetworkAdapter -VMName "sonofubuntu" -SwitchName "HyperV-LAN"
+Connect-VMNetworkAdapter -VMName "sonofubuntu" -SwitchName "INTERNAL-LAN"
 ```
 
 Deliverable 03: 
