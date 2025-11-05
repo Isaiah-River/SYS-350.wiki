@@ -1,6 +1,37 @@
 # Navigation
+- [Overview](#overview)
+- [Objectives](#objectives)
+- [Completing the lab](#completing-the-lab)
+  - [Part 01 - DNS Entries on DC-01](#part-01---dns-entries-on-dc-01)
+  - [Part 02 - ESXi Auto-Start](#part-02---esxi-auto-start)
+  - [Part 03 - Three ESXi Virtual Appliances](#part-03---three-esxi-virtual-appliances)
+  - [Part 04 - Adding nested1-3 to the sys350 datacenter](#part-04---adding-nested1-3-to-the-sys350-datacenter)
+  - [Part 05 - Configuring DHCP on the 350-Internal Network](#part-05---configuring-dhcp-on-the-350-internal-network)
+  - [Part 06 - Creating new VMs for templating](#part-06---creating-new-vms-for-templating)
+  - [Part 07 - Sys-prepping rocky & ubuntu-server](#part-07---sys-prepping-rocky--ubuntu-server)
+  - [Part 08 - Converting VMs to Templates](#part-08---converting-vms-to-templates)
+  - [Part 09 - Creating VM Custom Specifications](#part-09---creating-vm-custom-specifications)
+  - [Part 10 - Creating VMs from Templates](#part-10---creating-vms-from-templates)
+- [Deliverables](#deliverables)
+
 ## Overview
+In this lab, I implemented nested virtualization and template-based virtual machine deployment within a vCenter environment. The lab consisted of two major components: first, deploying ESXi hypervisors as virtual machines (nested virtualization) to simulate a multi-host datacenter environment; and second, creating reusable VM templates for Ubuntu and Rocky Linux systems to enable rapid, standardized virtual machine provisioning. I configured DHCP services to support automated IP addressing, created customization specifications for personalized VM deployment, and used vCenter's cloning capabilities to deploy multiple virtual machines from templates with custom configurations.
+
 ## Objectives
+- Create DNS A and PTR records for nested ESXi hosts in Active Directory
+- Configure ESXi auto-start settings for critical infrastructure VMs
+- Deploy three nested ESXi virtual appliances using OVA template files
+- Configure virtual switch security settings to support nested virtualization
+- Add nested ESXi hosts to the vCenter datacenter for centralized management
+- Configure DHCP services on the 350-Internal network via Active Directory or pfSense
+- Prepare base Linux VMs (Ubuntu and Rocky) for template conversion
+- Install VMware Tools and necessary packages on template VMs
+- Convert configured VMs to reusable templates in vCenter
+- Create VM customization specifications for automated OS configuration
+- Deploy new virtual machines from templates using customization specifications
+- Validate automated VM deployment with custom hostnames and IP addresses
+- Document the complete nested virtualization and templating workflow
+
 ## Completing the lab
 ### Part 01 - DNS Entries on `DC-01`
 To start this lab, I went to `DC-01`, and I navigated to `DNS Manager`. Here I navigated to `DC-01 > Forward Lookup Zone > isaiah.local > Action > New host (A or AAAA)`, and I created the following records, ensuring to create PTR records as well:
@@ -124,32 +155,169 @@ Next I went into vCenter, renaming the folders appropriately, and then moving th
 
 ### Part 07 - Sys-prepping `rocky` & `ubuntu-server`
 
-```
-# Create deployer account, and set password
+With my base VMs ready to be templated, I needed to prepare them by creating a deployer account and ensuring they were configured to use DHCP. I started with my Rocky VM by running the following commands:
+
+```bash
+# Create deployer account and set password
 sudo adduser deployer
 sudo passwd deployer
 
-# Update and install perl
-sudo apt-get update
-sudo apt-get install perl
+# Add deployer to sudoers group
+sudo usermod -aG wheel deployer
 
-# Set hostname + change to use DHCP
-nmtui
+# Update system and install perl (required for VMware customization)
+sudo dnf update -y
+sudo dnf install perl -y
 
-# Ensure VM is getting DHCP IP & test connectivity
+# Use nmtui to set hostname and configure DHCP
+sudo nmtui
+```
+
+Within `nmtui`, I:
+1. Selected `Set system hostname` and changed it to `rocky`
+2. Selected `Edit a connection` and configured my network interface:
+   - Changed IPv4 configuration from Manual to Automatic (DHCP)
+   - Ensured DNS was set to Automatic
+   - Saved and exited
+
+After configuring the network, I verified connectivity:
+
+```bash
+# Ensure VM is getting DHCP IP
 ip a
+
+# Test connectivity
 ping google.com
 ```
 
+For my Ubuntu VM, I followed a similar process:
+
+```bash
+# Create deployer account
+sudo adduser deployer
+# Follow prompts to set password and user information
+
+# Add deployer to sudo group
+sudo usermod -aG sudo deployer
+
+# Update and install perl
+sudo apt-get update
+sudo apt-get install perl -y
+
+# Edit netplan configuration for DHCP
+sudo nano /etc/netplan/00-installer-config.yaml
+```
+
+I modified the netplan configuration to use DHCP:
+
+```yaml
+network:
+  version: 2
+  renderer: networkd
+  ethernets:
+    ens160:
+      dhcp4: true
+```
+
+Then I applied the changes:
+
+```bash
+# Apply netplan changes
+sudo netplan apply
+
+# Verify IP address
+ip a
+
+# Test connectivity
+ping google.com
+```
+
+With both VMs properly configured with deployer accounts and DHCP networking, I powered them off in preparation for template conversion.
+
+### Part 08 - Converting VMs to Templates
+
+With my base VMs prepared, I converted them to templates in vCenter. Templates are read-only master copies that cannot be powered on but can be used to rapidly deploy new VMs.
+
+For the Rocky VM:
+1. I navigated to my `rocky` VM in vCenter
+2. Ensured the VM was powered off
+3. Right-clicked the VM and selected `Template > Convert to Template`
+4. Confirmed the conversion
+
+For the Ubuntu VM:
+1. I navigated to my `ubuntu-server` VM in vCenter
+2. Ensured the VM was powered off
+3. Right-clicked the VM and selected `Template > Convert to Template`
+4. Confirmed the conversion
+
+After conversion, I verified in the datastore browser that new `.vmtx` files had been created for each template. The VMs now appeared with a template icon in vCenter and could no longer be powered on directly, confirming successful conversion.
+
 ### Part 09 - Creating VM Custom Specifications
-<img width="1265" height="710" alt="image" src="https://github.com/user-attachments/assets/6ecea1ab-ece1-4d0d-8dc3-11c8654c8aca" />
 
-### Part 10 - Creating VMs
-<img width="1274" height="677" alt="image" src="https://github.com/user-attachments/assets/5ead229c-fe8f-46d4-ad45-7ed070a56e69" />
+Next, I created customization specifications to automate the configuration of VMs deployed from my templates. These specifications allow me to set unique hostnames, IP addresses, and other settings during deployment.
 
+**Creating Rocky Customization Specification:**
 
-<img width="1848" height="545" alt="image" src="https://github.com/user-attachments/assets/63bfcdc1-e029-4b75-a2a3-14a406aaf2af" />
+I navigated to `Menu > Policies and Profiles > VM Customization Specifications`, and clicked `New` to create a new specification:
 
+| Setting | Value |
+|---------|-------|
+| Name | rocky |
+| Description | Rocky Linux customization spec |
+| Target guest OS | Linux |
+| Computer name | Ask User |
+| Domain name | isaiah.local |
+| Time zone | US/Alaska |
+| Network type | Custom |
+| NIC1 IPv4 | Prompt user |
+| DNS servers | 10.0.17.4 (Primary) |
 
+The key configuration here was setting the computer name and IP address to "Ask User" or "Prompt user", which would allow me to specify these values during VM deployment.
 
-<img width="900" height="620" alt="image" src="https://github.com/user-attachments/assets/3a4e84d8-8101-4ae7-8048-948501ac8d70" />
+<img width="1265" height="710" alt="Rocky customization specification" src="https://github.com/user-attachments/assets/6ecea1ab-ece1-4d0d-8dc3-11c8654c8aca" />
+
+**Creating Ubuntu Customization Specification:**
+
+I repeated this process for Ubuntu, creating a specification with similar settings tailored for Ubuntu systems. The configuration was identical except for the specification name being set to `ubuntu`.
+
+### Part 10 - Creating VMs from Templates
+
+With my templates and customization specifications ready, I deployed new VMs to test the complete workflow.
+
+**Deploying Rocky VM:**
+
+I navigated to my `rocky` template, right-clicked and selected `New VM from This Template`. I went through the deployment wizard with the following configuration:
+
+| Setting | Value |
+|---------|-------|
+| Virtual machine name | rocky-clone-isaiah |
+| Folder | SYS350 |
+| Compute resource | super27.isaiah.local |
+| Storage | datastore2-super27 |
+| Clone options | Customize the operating system |
+| Customization spec | rocky |
+
+During the "Customize guest OS" step, I was prompted for:
+- Hostname: `rocky-clone-isaiah`
+- IP address: Custom IP on the MGMT network
+
+<img width="1274" height="677" alt="Rocky deployment configuration" src="https://github.com/user-attachments/assets/5ead229c-fe8f-46d4-ad45-7ed070a56e69" />
+
+After clicking Finish, vCenter began the cloning process. I monitored the task in the Recent Tasks panel at the bottom of vCenter, and then navigated to `Menu > Events` to view the detailed task information:
+
+<img width="1848" height="545" alt="Cloning task in progress" src="https://github.com/user-attachments/assets/63bfcdc1-e029-4b75-a2a3-14a406aaf2af" />
+
+The cloning task completed successfully, showing all the steps including:
+- Assigning new instance UUID
+- Assigning new BIOS UUID  
+- Deploying the template to the target host
+- Reconfiguring the VM with customization settings
+
+Once the VM powered on, I verified the configuration by logging in and checking the hostname and IP address matched what I specified during deployment:
+
+<img width="900" height="620" alt="Successfully deployed Rocky clone" src="https://github.com/user-attachments/assets/3a4e84d8-8101-4ae7-8048-948501ac8d70" />
+
+**Deploying Ubuntu VM:**
+
+I repeated this process with my Ubuntu template, creating `ubuntu-clone-isaiah` with similar custom settings. The deployment process was identical, and the Ubuntu customization specification automatically configured the system during first boot.
+
