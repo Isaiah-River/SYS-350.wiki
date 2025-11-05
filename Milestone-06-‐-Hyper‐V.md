@@ -9,7 +9,7 @@
 - [Deliverables](#deliverables)
 
 ## Overview
-In this lab, I deployed and configured a bare-metal Windows Server 2019 host as a virtualization platform using Microsoft Hyper-V. The lab focused on building a complete hypervisor environment from the ground up, starting with physical server installation and progressing through network configuration, Hyper-V role deployment, and virtual machine creation. I established both external and internal virtual network switches to enable proper network segmentation, installed Windows Admin Center for web-based management, and deployed virtual machines including a pfSense firewall and Windows 11 client to demonstrate a functional virtualized network environment.
+In this [lab](https://github.com/user-attachments/files/23363164/SYS-350.Milestone.6.-.Hyper.V.pdf), I deployed and configured a bare-metal Windows Server 2019 host as a virtualization platform using Microsoft Hyper-V. The lab focused on building a complete hypervisor environment from the ground up, starting with physical server installation and progressing through network configuration, Hyper-V role deployment, and virtual machine creation. I established both external and internal virtual network switches to enable proper network segmentation, installed Windows Admin Center for web-based management, and deployed virtual machines including a pfSense firewall and Windows 11 client to demonstrate a functional virtualized network environment.
 
 ## Objectives
 - Create a bootable Windows Server 2019 installation media using Rufus
