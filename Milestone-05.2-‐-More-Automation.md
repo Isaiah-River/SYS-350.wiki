@@ -8,7 +8,7 @@
   - [Part 04 - Implementing VM configuration changes](#part-04---implementing-vm-configuration-changes)
   - [Part 05 - Implementing VM deletion](#part-05---implementing-vm-deletion)
   - [Part 06 - Testing and validation](#part-06---testing-and-validation)
-
+- [Deliverables](#deliverables)
 
 ## Overview
 In this [lab](https://github.com/user-attachments/files/23362763/SYS-350.Milestone.5.2.-.More.Automation.with.pyvmomi.-.FA.24.pdf), I extended my Milestone 4.1 vCenter VM Manager program to perform actions on virtual machines rather than just reading information. The project focused on implementing six distinct actions that could be performed on filtered sets of VMs: power management (on/off), snapshot creation and restoration, resource modification (CPU/Memory), network changes, and VM deletion. I built upon the foundation from Milestone 4.1 by adding an actions submenu that allows users to filter VMs by name and then perform batch operations on the filtered results. The implementation continued to leverage code patterns from the pyvmomi-community-samples repository to ensure proper API usage and error handling.
@@ -445,3 +445,7 @@ def actions_submenu(self, vms):
 ```
 
 Finally, I modified the main menu and `run()` method to integrate the new actions submenu. I changed option 3 to "Search and Perform Actions" which would display filtered VMs and then enter the actions submenu.
+
+## Deliverables
+
+My submission for this lab can be viewed [here](https://drive.google.com/file/d/1oBem-np5PPrvTKQ8aGJSwfLcsp6PUdCj/view?usp=sharing).
