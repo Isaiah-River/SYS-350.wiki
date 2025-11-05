@@ -89,12 +89,14 @@ Upon completion of the course, students will be able to:
 #### [Milestone 05.1 ‐ Automation With pyvmomi](https://github.com/Isaiah-River/SYS-350/wiki/Milestone-05.1-%E2%80%90-Automation-With-pyvmomi)
 > **Overview:**
 >
->
+> In this [lab](https://github.com/user-attachments/files/23362732/SYS-350.Milestone.5.1.-.Automation.with.pyvmomi.-.FA25.pdf), I implemented automation for vCenter Server operations using Python and the pyvmomi library. The project focused on creating a command-line tool to retrieve and display virtual machine information from vCenter without manual point-and-click administration. I developed a Python program that connects to vCenter, retrieves session information, searches for virtual machines by name, and displays comprehensive metadata including CPU, memory, power state, and IP addresses. The implementation leveraged code patterns from the pyvmomi-community-samples repository to ensure best practices and proper API usage.
+
 
 #### [Milestone 05.2 ‐ More Automation](https://github.com/Isaiah-River/SYS-350/wiki/Milestone-05.2-%E2%80%90-More-Automation)
 > **Overview:**
 >
->
+> In this [lab](https://github.com/user-attachments/files/23362763/SYS-350.Milestone.5.2.-.More.Automation.with.pyvmomi.-.FA.24.pdf), I extended my Milestone 4.1 vCenter VM Manager program to perform actions on virtual machines rather than just reading information. The project focused on implementing six distinct actions that could be performed on filtered sets of VMs: power management (on/off), snapshot creation and restoration, resource modification (CPU/Memory), network changes, and VM deletion. I built upon the foundation from Milestone 4.1 by adding an actions submenu that allows users to filter VMs by name and then perform batch operations on the filtered results. The implementation continued to leverage code patterns from the pyvmomi-community-samples repository to ensure proper API usage and error handling.
+
 
 ### Module 06:
 #### [Milestone 06 ‐ Hyper‐V](https://github.com/Isaiah-River/SYS-350/wiki/Milestone-06-%E2%80%90-Hyper%E2%80%90V)
