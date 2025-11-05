@@ -76,7 +76,7 @@ Deliverable 06:
 
 ![deliverable6](https://github.com/user-attachments/assets/6cc18b93-f531-4ac2-b8af-e9ba5dadccbb)
 
-Moving on, I downloaded a Rocky Linux .iso file, and created a new VM from it. I ran through the installer, opting to create a standard account. After this I created another difference desk of that VM. Next I created a PowerShell script to automate the process of creating linked clones, ran the script, and took a video for my final deliverable: 
+Moving on, I downloaded a Rocky Linux .iso file, and created a new VM from it. I ran through the installer, opting to create a standard account. After this I created another difference desk of that VM. Next I created a [PowerShell script](https://github.com/Isaiah-River/SYS-350/blob/main/Hyper-V/Create-LinkedClone.ps1) to automate the process of creating linked clones, ran the script, and took a video for my final deliverable: 
 
 ![deliverable7 (1)](https://github.com/user-attachments/assets/52de5ff6-3c2d-4651-bb15-4d4388e9635e)
 
