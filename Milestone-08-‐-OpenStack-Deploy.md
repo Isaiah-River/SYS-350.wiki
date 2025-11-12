@@ -7,4 +7,4 @@ To start this lab, I created a bootable Xubuntu drive, and used it to install xu
 
 Next I went and downloaded the Chrome Remote Desktop package for Debian Linux, and installed it, and then ran the provided command to finish the installation. I then logged out, and attempted to access my VM via Chrome Remote Desktop. I then opened a terminal and ran the command `cat /etc/lsb-release` taking a screenshot for my first deliverable:
 
-<img width="938" height="681" alt="{A772295E-5EC4-4F44-9367-569245A459A8}" src="https://github.com/user-attachments/assets/8c28ddc4-9ed0-44d0-92af-d497f8ecd0b5" />
+<img alt="{C9ABBB04-2D66-40E7-A74B-CF212A5E1700}" src="https://github.com/user-attachments/assets/22ca0d20-23b7-4254-ac75-41037a0fe6e1" />
