@@ -8,3 +8,16 @@ To start this lab, I created a bootable Xubuntu drive, and used it to install xu
 Next I went and downloaded the Chrome Remote Desktop package for Debian Linux, and installed it, and then ran the provided command to finish the installation. I then logged out, and attempted to access my VM via Chrome Remote Desktop. I then opened a terminal and ran the command `cat /etc/lsb-release` taking a screenshot for my first deliverable:
 
 <img alt="{C9ABBB04-2D66-40E7-A74B-CF212A5E1700}" src="https://github.com/user-attachments/assets/22ca0d20-23b7-4254-ac75-41037a0fe6e1" />
+
+### Part 02 - Installing OpenStack
+
+For this next part I went to install OpenStack. To do so, I began by running the following commands:
+
+```bash
+# Update packages
+sudo snap refresh
+
+# Install OpenStack
+sudo snap install microstack --devmode --beta
+```
+
