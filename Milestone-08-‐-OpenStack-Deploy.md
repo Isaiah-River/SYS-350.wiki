@@ -71,4 +71,16 @@ I then took a screenshot of my VM access for my second deliverable:
 
 ### Part 04 - Launching a VM from the Horizon client
 
-For this next part I went to create a VM through the Horizon client. To do so, I navigated to my `OpenStack web portal > Instances`. 
+For this next part I went to create a VM through the Horizon client. To do so, I began by creating a new image by navigating to my `OpenStack web portal > Compute > Images > Create image`. Here I uploaded an Xubuntu image.
+
+<img width="897" height="372" alt="image" src="https://github.com/user-attachments/assets/ac6543ff-ca93-49ec-8ac9-d6e316855811" />
+
+I then navigated to `OpenStack web portal > Computer > Instances > Launch Instance`. I then navigated through the deployment wizard, providing the following information:
+
+|   Field  |                          Value                         |
+|:--------:|:------------------------------------------------------:|
+| Name     | my_instance_1                                          |
+| Source   | xubuntu                                                |
+| Flavor   | m1.tiny                                                |
+| Networks | external                                               |
+| Key Pair | Create a keypair: Name: milestone-08 Key Type: SSH Key |
