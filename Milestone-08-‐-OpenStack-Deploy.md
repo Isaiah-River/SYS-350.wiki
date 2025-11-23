@@ -69,3 +69,6 @@ I then took a screenshot of my VM access for my second deliverable:
 
 <img width="1011" height="297" alt="image" src="https://github.com/user-attachments/assets/b968bf70-9038-44ba-a4b1-5d46ead07fe0" />
 
+### Part 04 - Launching a VM from the Horizon client
+
+For this next part I went to create a VM through the Horizon client. To do so, I navigated to my `OpenStack web portal > Instances`. 
