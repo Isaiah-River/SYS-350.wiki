@@ -83,4 +83,9 @@ I then navigated to `OpenStack web portal > Computer > Instances > Launch Instan
 | Source   | xubuntu                                                |
 | Flavor   | m1.small                                               |
 | Networks | external                                               |
-| Key Pair | Create a keypair: Name: milestone-08 Key Type: SSH Key |
+| Key Pair | microstack                                             |
+
+I then took a screenshot of my newly created instance for my fourth deliverable: 
+
+<img width="906" height="466" alt="image" src="https://github.com/user-attachments/assets/dd03cc22-0cc2-4b8c-a84c-8ab2b5201138" />
+
