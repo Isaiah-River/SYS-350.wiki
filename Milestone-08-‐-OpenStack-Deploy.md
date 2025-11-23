@@ -17,7 +17,30 @@ For this next part I went to install OpenStack. To do so, I began by running the
 # Update packages
 sudo snap refresh
 
-# Install OpenStack
+# Use Snap to install MicroStack
 sudo snap install microstack --devmode --beta
+
+# Initialize MicroStack networks and databases
+sudo microstack init --auto --control
+
+# Add an alias for managing the MicroStack environment
+echo 'alias openstack="microstack.openstack"' >> ~/.bashrc source ~/.bashrc
 ```
+
+After this I was able to navigate to my MicroStack web portal via the address `10.20.20.1`.
+
+<img width="696" height="744" alt="image" src="https://github.com/user-attachments/assets/fb81ccef-ce82-4c45-8450-91f6d5d17ff4" />
+
+I then needed to grab the default `admin` account password. To do so I ran the following command:
+
+```bash
+# Get the default password
+sudo snap get microstack config.credentials.keystone-password
+```
+
+<img width="994" height="50" alt="image" src="https://github.com/user-attachments/assets/7486cf98-e2dc-49b3-89b1-674a4510d607" />
+
+I was then able to log into the MicroStack web portal.
+
+<img width="1187" height="697" alt="image" src="https://github.com/user-attachments/assets/2c22a334-3de7-449e-8ff8-6923a74cdbe9" />
 
