@@ -81,6 +81,6 @@ I then navigated to `OpenStack web portal > Computer > Instances > Launch Instan
 |:--------:|:------------------------------------------------------:|
 | Name     | my_instance_1                                          |
 | Source   | xubuntu                                                |
-| Flavor   | m1.tiny                                                |
+| Flavor   | m1.small                                               |
 | Networks | external                                               |
 | Key Pair | Create a keypair: Name: milestone-08 Key Type: SSH Key |
