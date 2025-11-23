@@ -40,7 +40,32 @@ sudo snap get microstack config.credentials.keystone-password
 
 <img width="994" height="50" alt="image" src="https://github.com/user-attachments/assets/7486cf98-e2dc-49b3-89b1-674a4510d607" />
 
-I was then able to log into the MicroStack web portal.
+I was then able to log into the MicroStack web portal's dashboard, which I took a screenshot for my second deliverable.
 
 <img width="1187" height="697" alt="image" src="https://github.com/user-attachments/assets/2c22a334-3de7-449e-8ff8-6923a74cdbe9" />
+
+### Part 03 - Launching an instance
+
+For this next part, I went to create an instance. To do so, I ran the following command:
+
+```bash
+# Launch VM
+microstack launch cirros -n test
+```
+
+<img width="1021" height="301" alt="image" src="https://github.com/user-attachments/assets/66bcf99d-2802-42c2-b53d-b9982c5d61d4" />
+
+I then went and opened up port 22 on my firewall before SSHing into my new instance. To do so I ran the following commands:
+
+```bash
+# Open up SSH on the firewall
+sudo ufw allow 22
+
+# SSH into the VM with the default password `gocubsgo`
+ssh -i /home/isaiah/snap/microstack/common/.ssh/id_microstack cirros@10.20.20.73
+```
+
+I then took a screenshot of my VM access for my second deliverable:
+
+<img width="1011" height="297" alt="image" src="https://github.com/user-attachments/assets/b968bf70-9038-44ba-a4b1-5d46ead07fe0" />
 
