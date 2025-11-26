@@ -2,8 +2,8 @@
 ## Overview
 ## Objectives
 ## Completing the lab
-### Part 01 - Installing Xubuntu
-To start this lab, I created a bootable Xubuntu drive, and used it to install xubuntu on to `super27`, opting for a minimal installation, choosing to `Erase disk and install Xubuntu`, selecting my disk I'd like to install to, and giving a username of `isaiah`, a password, and a hostname of `super27`.
+### Part 01 - Installing Ubuntu
+To start this lab, I created a bootable Ubuntu drive, and used it to install Ubuntu on to `super27`, opting for a minimal installation, choosing to `Erase disk and install Ubuntu`, selecting my disk I'd like to install to, and giving a username of `isaiah`, a password, and a hostname of `super27`.
 
 Next I went and downloaded the Chrome Remote Desktop package for Debian Linux, and installed it, and then ran the provided command to finish the installation. I then logged out, and attempted to access my VM via Chrome Remote Desktop. I then opened a terminal and ran the command `cat /etc/lsb-release` taking a screenshot for my first deliverable:
 
@@ -71,7 +71,7 @@ I then took a screenshot of my VM access for my second deliverable:
 
 ### Part 04 - Launching a VM from the Horizon client
 
-For this next part I went to create a VM through the Horizon client. To do so, I began by creating a new image by navigating to my `OpenStack web portal > Compute > Images > Create image`. Here I uploaded an Xubuntu image.
+For this next part I went to create a VM through the Horizon client. To do so, I began by creating a new image by navigating to my `OpenStack web portal > Compute > Images > Create image`. Here I uploaded an Ubuntu image.
 
 <img width="897" height="372" alt="image" src="https://github.com/user-attachments/assets/ac6543ff-ca93-49ec-8ac9-d6e316855811" />
 
@@ -80,7 +80,7 @@ I then navigated to `OpenStack web portal > Computer > Instances > Launch Instan
 |   Field  |                          Value                         |
 |:--------:|:------------------------------------------------------:|
 | Name     | my_instance_1                                          |
-| Source   | xubuntu                                                |
+| Source   | ubuntu.iso                                             |
 | Flavor   | m1.small                                               |
 | Networks | external                                               |
 | Key Pair | microstack                                             |
@@ -89,3 +89,4 @@ I then took a screenshot of my newly created instance for my fourth deliverable:
 
 <img width="906" height="466" alt="image" src="https://github.com/user-attachments/assets/dd03cc22-0cc2-4b8c-a84c-8ab2b5201138" />
 
+Next I navigated to `Computer > Instances > my_instance_1 > Console > Click here to show only the console`. I then took a screenshot of me logged into my Ubuntu VM.
