@@ -13,7 +13,7 @@
 - [Deliverables](#deliverables)
 
 ## Overview
-In this lab, I developed a comprehensive HyperV automation solution using PowerShell to manage virtual machines programmatically. The project required implementing eight core functions split into two categories: information gathering (read-only operations) and automation actions (state-modifying operations). I created both a traditional PowerShell module for scripting flexibility and an interactive menu-driven interface for user-friendly demonstrations. The implementation leveraged Microsoft's Hyper-V PowerShell cmdlets and followed PowerShell best practices for error handling, user feedback, and parameter validation. This lab provided hands-on experience with PowerShell module development, HyperV management APIs, and highlighted the differences between VMware's vCenter/pyvmomi approach and Microsoft's HyperV/PowerShell ecosystem.
+In this [lab](https://github.com/user-attachments/files/23889659/SYS-350.Milestone.7.2.-.HyperV.Automation.1.pdf), I created HyperV automation using PowerShell to manage virtual machines. The project required implementing eight core functions split into two categories: information gathering (read-only operations) and automation actions (state-modifying operations). I created a PowerShell module for scripting flexibility as well as an interactive interface. The implementation made use of Microsoft's Hyper-V PowerShell cmdlets and with various error handling, user feedback, and parameter validation.
 
 ## Objectives
 - Implement two information gathering functions for VM data retrieval
