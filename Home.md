@@ -117,7 +117,13 @@ Upon completion of the course, students will be able to:
 #### [Milestone 07.2 ‐ Hyper‐V - Automation Continued](https://github.com/Isaiah-River/SYS-350/wiki/Milestone-07.2-%E2%80%90-Hyper%E2%80%90V-%E2%80%90-Automation-Continued)
 > **Overview:**
 >
+> In this [lab](https://github.com/user-attachments/files/23889659/SYS-350.Milestone.7.2.-.HyperV.Automation.1.pdf), I created HyperV automation using PowerShell to manage virtual machines. The project required implementing eight core functions split into two categories: information gathering (read-only operations) and automation actions (state-modifying operations). I created a PowerShell module for scripting flexibility as well as an interactive interface. The implementation made use of Microsoft's Hyper-V PowerShell cmdlets and with various error handling, user feedback, and parameter validation.
+
+### Module 08:
+#### [Milestone 08 ‐ OpenStack Deploy](https://github.com/Isaiah-River/SYS-350/wiki/Milestone-08-%E2%80%90-OpenStack-Deploy)
+> **Overview:**
 >
+> 
 
 <!--Back to Top button-->
 <p align="center";>
