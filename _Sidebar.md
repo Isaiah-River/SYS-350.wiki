@@ -15,3 +15,5 @@
 ### [Module 07](https://github.com/Isaiah-River/SYS-350/wiki#module-07)
 * [Milestone 07.1 ‐ Hyper-V ‐ Linked Clones and Automation](https://github.com/Isaiah-River/SYS-350/wiki/Milestone-07.1-%E2%80%90-Hyper%E2%80%90V-%E2%80%90-Linked-Clones-and-Automation)
 * [Milestone 07.2 ‐ Hyper‐V - Automation Continued](https://github.com/Isaiah-River/SYS-350/wiki/Milestone-07.2-%E2%80%90-Hyper%E2%80%90V-%E2%80%90-Automation-Continued)
+### [Module 08](https://github.com/Isaiah-River/SYS-350/wiki#module-08)
+* [Milestone 08 ‐ OpenStack Deploy](https://github.com/Isaiah-River/SYS-350/wiki/Milestone-08-%E2%80%90-OpenStack-Deploy)
