@@ -34,6 +34,8 @@ YKHGYFQCHX
     * [Module 07](#module-07)
         * [Milestone 07.1 ‐ Hyper-V ‐ Linked Clones and Automation](#milestone-071--hyper-v--linked-clones-and-automation)
         * [Milestone 07.2 ‐ Hyper‐V - Automation Continued](#milestone-072--hyperv---automation-continued)
+    * [Module 08](#module-08)
+        * [Milestone 08 ‐ OpenStack Deploy](#milestone-08--openstack-deploy)
 ## Course Description:
 
 This advanced course will concentrate on current server based virtualization solutions used in
