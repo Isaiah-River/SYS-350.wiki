@@ -54,6 +54,7 @@ I decided on the following eight functions to meet the requirements:
 2. `Get-VMDetails` - Comprehensive information about a specific VM
 
 **Automation Functions:**
+
 3. `Restore-LatestCheckpoint` - Revert VM to most recent checkpoint
 4. `New-VMFullClone` - Create complete independent copy of VM
 5. `Set-VMResources` - Adjust CPU count and memory allocation
@@ -978,16 +979,7 @@ During development, I noticed several key differences between the HyperV/PowerSh
 
 ## Deliverables
 
-My submission for this lab includes:
-
-- **HyperV-Automation.psm1** - PowerShell module with all 8 functions plus bonus helpers
-- **HyperV-Automation-Menu.ps1** - Interactive menu-driven version for demonstrations
-- **Documentation** - Complete usage guides, troubleshooting tips, and comparison analysis
-- **Video demonstration** - Recording showing all 8 functions in action
-- **Tech journal entry** - This comprehensive documentation of the development process
-
-The complete package demonstrates professional PowerShell development skills, HyperV automation capabilities, and understanding of virtualization management concepts across different platforms.
-
+My submission for this lab can be viewed [here](https://drive.google.com/file/d/17QCbZhc-LJb_LVCavdnn3RMNjJzF1xu_/view?usp=sharing).
 <!--Back to Top button-->
 <p align="center";>
 <a href="#"><img alt="Static Badge" src="https://img.shields.io/badge/Back%20to%20Top%20-%20Back%20to%20Top?style=flat&color=%23555"></a>
